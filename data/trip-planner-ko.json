@@ -1,5 +1,31 @@
 [
   {
+    "title": "부산 관광 패스, 살까 말까: 비짓부산패스와 K-투어 패스 비교와 본전 계산",
+    "url": "2026-12-02-busan-tourist-pass-compare-ko.html",
+    "thumb": "assets/thumbs/trip-planner/busan-tourist-pass-compare.jpg",
+    "label": "여행 계획 · 공개중",
+    "alt": "광안대교와 해운대 바다를 배경으로 한 비짓부산 카드와 K-투어 패스 카드, 계산기와 동전",
+    "badge": null,
+    "like_id": "trip-planner/2026-12-02-busan-tourist-pass-compare-ko.html",
+    "date": "2026-12-02",
+    "kw": "부산 관광 패스 비짓부산패스 비짓부산 패스 K-투어 패스 케이투어패스 K-Tour Pass Visit Busan Pass 24시간권 48시간권 BIG3 BIG5 본전 계산 롯데월드 부산 송도해상케이블카 해운대 해변열차 부산엑스더스카이 스카이라인루지 스파랜드 센텀시티 부산시티투어버스 아르떼뮤지엄 뮤지엄 원 부산타워 씨라이프 부산아쿠아리움 와우패스 부산 KTX 할인 코레일패스 공항철도 클룩 키오스크 부산역 김해공항 외국인 전용",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "부산역 (비짓부산패스 공식 카운터, 키오스크)",
+        "address": "부산 동구 중앙대로 206",
+        "lat": 35.115225,
+        "lng": 129.042243
+      },
+      {
+        "name": "김해국제공항 국제선청사 (패스 키오스크)",
+        "address": "부산 강서구 공항진입로 108",
+        "lat": 35.172489,
+        "lng": 128.946786
+      }
+    ]
+  },
+  {
     "title": "경주 양동마을 가는 법, 203번 버스 시간과 입장료, 옥산서원까지 하루 코스",
     "url": "2026-11-23-gyeongju-yangdong-village-guide-ko.html",
     "thumb": "assets/thumbs/trip-planner/gyeongju-yangdong-village.jpg",

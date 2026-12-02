@@ -1,5 +1,31 @@
 [
   {
+    "title": "บัตรท่องเที่ยวปูซานคุ้มไหม? เทียบ Visit Busan Pass กับ K-Tour Pass",
+    "url": "2026-12-02-busan-tourist-pass-compare-th.html",
+    "thumb": "assets/thumbs/trip-planner/busan-tourist-pass-compare.jpg",
+    "label": "แผนเที่ยว · เผยแพร่แล้ว",
+    "alt": "บัตร Visit Busan Pass และ K-Tour Pass กับเครื่องคิดเลขและเหรียญ ฉากหลังเป็นสะพานควังอันและชายฝั่งแฮอุนแด",
+    "badge": null,
+    "like_id": "trip-planner/2026-12-02-busan-tourist-pass-compare-th.html",
+    "date": "2026-12-02",
+    "kw": "บัตรท่องเที่ยวปูซาน Visit Busan Pass K-Tour Pass บัตร 24 ชั่วโมง 48 ชั่วโมง BIG3 BIG5 คุ้มไหม ล็อตเต้เวิลด์ปูซาน กระเช้าซงโด กระเช้าลอยฟ้าซงโด รถไฟริมทะเลแฮอุนแด Busan X the Sky สกายไลน์ลูจ สปาแลนด์เซ็นทัมซิตี้ ซิตี้ทัวร์ Arte Museum Museum One หอคอยปูซาน ซีไลฟ์ WOWPASS KTX ปูซาน ส่วนลด Korail Pass AREX Klook ตู้คีออสก์ สถานีปูซาน สนามบินกิมแฮ",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "สถานีปูซาน (เคาน์เตอร์ Visit Busan Pass และตู้คีออสก์)",
+        "address": "206 Jungang-daero, Dong-gu, Busan",
+        "lat": 35.115225,
+        "lng": 129.042243
+      },
+      {
+        "name": "อาคารผู้โดยสารระหว่างประเทศ สนามบินกิมแฮ (ตู้คีออสก์)",
+        "address": "108 Gonghangjinip-ro, Gangseo-gu, Busan",
+        "lat": 35.172489,
+        "lng": 128.946786
+      }
+    ]
+  },
+  {
     "title": "วิธีไปหมู่บ้านยังดงในคย็องจู: เวลารถบัสสาย 203 ค่าเข้าชม และแผนเที่ยว 1 วัน",
     "url": "2026-11-23-gyeongju-yangdong-village-guide-th.html",
     "thumb": "assets/thumbs/trip-planner/gyeongju-yangdong-village.jpg",
