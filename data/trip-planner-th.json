@@ -1,5 +1,67 @@
 [
   {
+    "title": "เปรียบเทียบคลาสเวิร์กช็อปในปูซาน: ทำอาหารเกาหลี งานฝังมุก แหวนเงิน น้ำหอม คิมบับ เหล้าดอง และเทควันโด",
+    "url": "2026-12-10-busan-experience-classes-compare-th.html",
+    "thumb": "assets/thumbs/trip-planner/busan-experience-classes-compare.jpg",
+    "label": "แผนเที่ยว · เผยแพร่แล้ว",
+    "alt": "ผู้สอนสวมชุดเชฟสีขาวทอดแพนเค้กซีฟู้ด ขณะที่ผู้เรียนหั่นต้นหอม",
+    "badge": null,
+    "like_id": "trip-planner/2026-12-10-busan-experience-classes-compare-th.html",
+    "date": "2026-12-10",
+    "kw": "กิจกรรมปูซาน คลาสวันเดียว คลาสทำอาหาร อาหารเกาหลี บิบิมบับ มิลมยอน งานฝังมุก Saitgil แหวนเงิน Atelier Hosoo ทำน้ำหอม .NOTE FUTURUM คิมบับ เหล้าดอง Art Moiji เทควันโด วันฝนตก ในร่ม Klook KKday ควังอัลลี แฮอุนแด",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "Bapsang Cooking Class (ทำอาหารเกาหลี)",
+        "address": "37 Marine City 3-ro, Haeundae-gu, Busan",
+        "lat": 35.155437,
+        "lng": 129.146562
+      },
+      {
+        "name": "I Love Hansik (ทำอาหารเกาหลี)",
+        "address": "17 Uam-ro 362beon-gil, Nam-gu, Busan",
+        "lat": 35.133938,
+        "lng": 129.068063
+      },
+      {
+        "name": "Saitgil Busan (งานฝังมุก)",
+        "address": "119 Dongmyeong-ro, Nam-gu, Busan",
+        "lat": 35.120188,
+        "lng": 129.110062
+      },
+      {
+        "name": "Atelier Hosoo Gwangalli (แหวนเงิน)",
+        "address": "38 Gwanganhaebyeon-ro 284beon-gil, Suyeong-gu, Busan",
+        "lat": 35.153562,
+        "lng": 129.125313
+      },
+      {
+        "name": ".NOTE Haeundae (น้ำหอม)",
+        "address": "24 Haeundaehaebyeon-ro 298beon-gil, Haeundae-gu, Busan",
+        "lat": 35.160187,
+        "lng": 129.166562
+      },
+      {
+        "name": "FUTURUM (น้ำหอม)",
+        "address": "3-1 Jungang-daero 81beon-gil, Jung-gu, Busan",
+        "lat": 35.104812,
+        "lng": 129.035688
+      },
+      {
+        "name": "Art Moiji (คิมบับ, เหล้าดอง)",
+        "address": "26 Gwanganhaebyeon-ro 294beon-gil, Suyeong-gu, Busan",
+        "lat": 35.155313,
+        "lng": 129.126063
+      },
+      {
+        "name": "XT Daeyoung Taekwondo (เทควันโด)",
+        "address": "8 Hwangnyeong-daero 492beon-gil, Nam-gu, Busan",
+        "lat": 35.138063,
+        "lng": 129.107063
+      }
+    ]
+  },
+  {
     "title": "บัตรท่องเที่ยวปูซานคุ้มไหม? เทียบ Visit Busan Pass กับ K-Tour Pass",
     "url": "2026-12-02-busan-tourist-pass-compare-th.html",
     "thumb": "assets/thumbs/trip-planner/busan-tourist-pass-compare.jpg",

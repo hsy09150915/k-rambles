@@ -1,5 +1,67 @@
 [
   {
+    "title": "Busan Hands-On Classes Compared: Korean Cooking, Mother-of-Pearl, Silver Rings, Perfume, Kimbap, Infused Liquor and Taekwondo",
+    "url": "2026-12-10-busan-experience-classes-compare-en.html",
+    "thumb": "assets/thumbs/trip-planner/busan-experience-classes-compare.jpg",
+    "label": "Trip plan · live",
+    "alt": "An instructor in a white chef's jacket frying a seafood pancake while a participant chops green onions",
+    "badge": null,
+    "like_id": "trip-planner/2026-12-10-busan-experience-classes-compare-en.html",
+    "date": "2026-12-10",
+    "kw": "Busan experience one-day class cooking class Korean cooking bibimbap milmyeon mother-of-pearl najeonchilgi Saitgil silver ring workshop Atelier Hosoo perfume making .NOTE FUTURUM kimbap infused liquor damgeumju Art Moiji taekwondo Daeyoung rainy day indoor Klook KKday Gwangalli Haeundae",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "Bapsang Cooking Class (Korean cooking)",
+        "address": "37 Marine City 3-ro, Haeundae-gu, Busan",
+        "lat": 35.155437,
+        "lng": 129.146562
+      },
+      {
+        "name": "I Love Hansik (Korean cooking)",
+        "address": "17 Uam-ro 362beon-gil, Nam-gu, Busan",
+        "lat": 35.133938,
+        "lng": 129.068063
+      },
+      {
+        "name": "Saitgil Busan (mother-of-pearl craft)",
+        "address": "119 Dongmyeong-ro, Nam-gu, Busan",
+        "lat": 35.120188,
+        "lng": 129.110062
+      },
+      {
+        "name": "Atelier Hosoo Gwangalli (silver ring)",
+        "address": "38 Gwanganhaebyeon-ro 284beon-gil, Suyeong-gu, Busan",
+        "lat": 35.153562,
+        "lng": 129.125313
+      },
+      {
+        "name": ".NOTE Haeundae (perfume)",
+        "address": "24 Haeundaehaebyeon-ro 298beon-gil, Haeundae-gu, Busan",
+        "lat": 35.160187,
+        "lng": 129.166562
+      },
+      {
+        "name": "FUTURUM (perfume)",
+        "address": "3-1 Jungang-daero 81beon-gil, Jung-gu, Busan",
+        "lat": 35.104812,
+        "lng": 129.035688
+      },
+      {
+        "name": "Art Moiji (kimbap, infused liquor)",
+        "address": "26 Gwanganhaebyeon-ro 294beon-gil, Suyeong-gu, Busan",
+        "lat": 35.155313,
+        "lng": 129.126063
+      },
+      {
+        "name": "XT Daeyoung Taekwondo (taekwondo)",
+        "address": "8 Hwangnyeong-daero 492beon-gil, Nam-gu, Busan",
+        "lat": 35.138063,
+        "lng": 129.107063
+      }
+    ]
+  },
+  {
     "title": "Busan Tourist Pass, Is It Worth It? Visit Busan Pass vs K-Tour Pass",
     "url": "2026-12-02-busan-tourist-pass-compare-en.html",
     "thumb": "assets/thumbs/trip-planner/busan-tourist-pass-compare.jpg",

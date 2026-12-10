@@ -1,5 +1,67 @@
 [
   {
+    "title": "부산 체험 클래스 비교: 한국 요리, 자개 공예, 은반지, 향수, 김밥, 담금주, 태권도",
+    "url": "2026-12-10-busan-experience-classes-compare-ko.html",
+    "thumb": "assets/thumbs/trip-planner/busan-experience-classes-compare.jpg",
+    "label": "여행 계획 · 공개중",
+    "alt": "흰 조리복을 입은 강사가 해산물 파전을 부치고 참가자가 파를 써는 요리 교실",
+    "badge": null,
+    "like_id": "trip-planner/2026-12-10-busan-experience-classes-compare-ko.html",
+    "date": "2026-12-10",
+    "kw": "부산 체험 부산 원데이클래스 쿠킹클래스 한국 요리 비빔밥 밀면 자개 나전칠기 사잇길부산 은반지 반지공방 아뜰리에호수 향수 만들기 닷노트 퓨투룸 김밥 담금주 아트모이지 태권도 대영태권도 비 오는 날 실내 클룩 KKday 광안리 해운대",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "밥상 쿠킹클래스 (한국 요리)",
+        "address": "부산 해운대구 마린시티3로 37",
+        "lat": 35.155437,
+        "lng": 129.146562
+      },
+      {
+        "name": "아이러브한식 (한국 요리)",
+        "address": "부산 남구 우암로362번길 17",
+        "lat": 35.133938,
+        "lng": 129.068063
+      },
+      {
+        "name": "사잇길부산 (자개 공예)",
+        "address": "부산 남구 동명로 119",
+        "lat": 35.120188,
+        "lng": 129.110062
+      },
+      {
+        "name": "반지공방 아뜰리에호수 광안리 (은반지)",
+        "address": "부산 수영구 광안해변로284번길 38",
+        "lat": 35.153562,
+        "lng": 129.125313
+      },
+      {
+        "name": "닷노트 해운대 (향수)",
+        "address": "부산 해운대구 해운대해변로298번길 24",
+        "lat": 35.160187,
+        "lng": 129.166562
+      },
+      {
+        "name": "퓨투룸 (향수)",
+        "address": "부산 중구 중앙대로81번길 3-1",
+        "lat": 35.104812,
+        "lng": 129.035688
+      },
+      {
+        "name": "아트모이지 (김밥, 담금주)",
+        "address": "부산 수영구 광안해변로294번길 26",
+        "lat": 35.155313,
+        "lng": 129.126063
+      },
+      {
+        "name": "XT 대영태권도 (태권도)",
+        "address": "부산 남구 황령대로492번길 8",
+        "lat": 35.138063,
+        "lng": 129.107063
+      }
+    ]
+  },
+  {
     "title": "부산 관광 패스, 살까 말까: 비짓부산패스와 K-투어 패스 비교와 본전 계산",
     "url": "2026-12-02-busan-tourist-pass-compare-ko.html",
     "thumb": "assets/thumbs/trip-planner/busan-tourist-pass-compare.jpg",
