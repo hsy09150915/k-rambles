@@ -248,6 +248,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -426,6 +430,18 @@
       <p>여행 계획 보드의 다른 이야기들도 만나보세요.</p>
     </div>
     <a href="/ko/trip-planner/">여행 계획 보드 보기 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px"><use href="#i-arrow-right"/></svg></a>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/trip-planner/2026-09-02-gamcheon-culture-village.html"><strong>감천문화마을: 사진 명소와 가기 전에 알아둘 것</strong><span>사진 명소, 붐비는 시간, 사진에 안 나오는 것</span></a>
+    <a class="read-next-item" href="/ko/trip-planner/2026-10-04-nampo-gukje-market-guide-ko.html"><strong>남포동·국제시장 일대, 하루 안에 걷는 부산 원도심</strong><span>남포동, 국제시장, 용두산공원을 걷는 원도심 코스</span></a>
+    <a class="read-next-item" href="/ko/trip-planner/2026-11-06-busan-itinerary-builder-guide-ko.html"><strong>부산 1일, 2일, 3일 여행 코스, 내 일정에 맞게 짜는 법</strong><span>반나절 코스 8개로 1일, 2일, 3일 일정 짜기</span></a>
   </div>
 </section>
 

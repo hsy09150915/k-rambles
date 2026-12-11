@@ -343,6 +343,10 @@
   .route-cta svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.2; }
   /* keep-fit: 글자를 크게 하면 첫 칸도 줄바꿈 허용 */
   html[data-fs] table.data-table.keep td:first-child, html[data-fs] table.data-table.keep th { white-space: normal; word-break: keep-all; overflow-wrap: normal; }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -501,6 +505,18 @@
     <li><strong>"곰장어 소금구이 하나, 양념구이 하나 주세요"</strong>: 곰장어를 반반 주문할 때 써 보세요.</li>
   </ul>
 
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-link"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/taste/2026-10-23-busan-local-foods-guide-ko.html"><strong>부산 향토 음식 3가지, 복국(복어탕), 아구찜(아귀찜), 냉채족발 주문하고 먹는 법</strong><span>복국, 아구찜, 냉채족발 주문하고 먹는 법</span></a>
+    <a class="read-next-item" href="/ko/taste/2026-10-24-busan-nakji-guide-ko.html"><strong>부산 낙지와 주꾸미 요리 가이드, 낙지볶음부터 산낙지, 낙지탕탕이까지</strong><span>낙지와 주꾸미의 차이, 볶음과 탕 요리, 산낙지 먹는 법</span></a>
+    <a class="read-next-item" href="/ko/taste/2026-10-24-busan-seafood-soup-guide-ko.html"><strong>부산 해물탕과 재첩국(강 하구의 작은 조개 국), 국물 요리 주문하고 먹는 법</strong><span>해물탕과 재첩국 주문하고 먹는 법</span></a>
+  </div>
 </section>
 
 <section class="block section-gap">

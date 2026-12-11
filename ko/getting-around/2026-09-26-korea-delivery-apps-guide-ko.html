@@ -225,6 +225,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 <meta name="kr-city" content="korea">
 </head>
@@ -400,6 +404,18 @@
     </table>
   </div>
   <p class="body-text" style="margin-top: 24px;">짧게 온 여행객이라면 <strong>배민부터 먼저 켜보는 걸 추천</strong>해요 — 가입 없이 바로 메뉴 검색까지 넘어가고, 막히면 셔틀이나 요기요를 대안으로 시도해보세요.</p>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/taste/2026-11-16-korea-convenience-store-foods-ko.html"><strong>외국인이 한국 편의점에서 가장 많이 사는 음식, 한국인은 뭘 살까</strong><span>바나나우유, 삼각김밥 등 외국인이 가장 많이 사는 편의점 음식</span></a>
+    <a class="read-next-item" href="/ko/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-ko.html"><strong>한국 식당 예약과 줄서기, 현지 전화번호 없이 하는 법 (캐치테이블 글로벌 중심)</strong><span>한국 전화번호 없이 식당 예약하고 웨이팅 거는 법</span></a>
+    <a class="read-next-item" href="/ko/taste/2026-10-14-busan-restaurant-etiquette-questions-ko.html"><strong>한국 식당 이용법, 외국인이 가장 많이 묻는 12가지: 혼밥, 셀프, 계산, 팁</strong><span>혼밥, 셀프 물과 반찬, 계산하는 법, 팁</span></a>
+  </div>
 </section>
 
 <section class="block section-gap">

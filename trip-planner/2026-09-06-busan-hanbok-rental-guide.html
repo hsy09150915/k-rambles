@@ -252,6 +252,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -484,6 +488,18 @@
       <div><span class="order-term">Storing your bags</span> <span class="order-detail">— Most shops have free lockers, so you can leave your things and walk around hands-free.</span></div>
     </li>
   </ul>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-link"/></svg>
+    <h2 class="block-title">Read next</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/trip-planner/2026-09-02-gamcheon-culture-village.html"><strong>Gamcheon Culture Village: Photo Spots &amp; What to Know Before You Go</strong><span>Photo spots, crowded times, and what the photos do not show</span></a>
+    <a class="read-next-item" href="/trip-planner/2026-10-04-nampo-gukje-market-guide-en.html"><strong>Nampo-dong &amp; Gukje Market — A One-Day Walk Through Old Downtown Busan</strong><span>A walk through Busan's old downtown: Nampo-dong, Gukje Market and Yongdusan Park</span></a>
+    <a class="read-next-item" href="/trip-planner/2026-11-06-busan-itinerary-builder-guide-en.html"><strong>Busan Itinerary for 1, 2 or 3 Days: How to Plan a Route That Fits Your Schedule</strong><span>Plan 1, 2 or 3 days from 8 half-day routes</span></a>
+  </div>
 </section>
 
 <section class="block">

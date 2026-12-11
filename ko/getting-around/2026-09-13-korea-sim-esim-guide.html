@@ -252,6 +252,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -425,6 +429,18 @@
   <div class="disclosure-box">
     <svg><use href="#i-link"/></svg>
     <p>이 페이지에는 제휴 링크가 포함되어 있습니다. 링크를 통해 예약이 이루어지면 케이램블스가 일정 수수료를 받을 수 있으며, 이는 사용자가 지불하는 가격에 영향을 주지 않습니다.</p>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-link"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/getting-around/2026-09-07-naver-map-app-guide.html"><strong>한국 여행, 구글맵보다 한국 지도앱을 써야 덜 헤매죠</strong><span>네이버지도, 카카오맵을 영어로 바꾸고 장소 찾는 법</span></a>
+    <a class="read-next-item" href="/ko/getting-around/2026-09-24-korea-card-payment-guide-ko.html"><strong>한국인데 카드가 왜 안 돼요? — 해외카드 결제 실전 가이드</strong><span>해외 카드 결제가 자주 실패하는 이유와 결제가 거절됐을 때 할 일</span></a>
+    <a class="read-next-item" href="/ko/getting-around/2026-09-02-airport-to-haeundae.html"><strong>김해공항에서 해운대 가는 법</strong><span>김해공항에서 해운대까지 가장 빠른 길, 싼 길, 편한 길</span></a>
   </div>
 </section>
 

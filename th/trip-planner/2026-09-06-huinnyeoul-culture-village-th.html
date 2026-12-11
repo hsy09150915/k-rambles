@@ -267,6 +267,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -489,6 +493,18 @@
 </div>
 <span class="maps-cta-note">เปิดในแท็บใหม่ — สามารถดูตำแหน่งที่แน่นอนได้ที่นั่น</span>
 </div>
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">อ่านต่อ</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/th/trip-planner/2026-09-22-taejongdae-guide-th.html"><strong>คู่มือแทจงแด ปูซาน — นั่งรถบัสวนฟรีไปจุดชมวิวและประภาคารยองโด</strong><span>นั่งรถบัสวนฟรีไปจุดชมวิวและประภาคารยองโด</span></a>
+    <a class="read-next-item" href="/th/trip-planner/2026-09-02-gamcheon-culture-village-th.html"><strong>หมู่บ้านวัฒนธรรมคัมชอน: จุดถ่ายรูปและสิ่งที่ควรรู้ก่อนไป</strong><span>จุดถ่ายรูป ช่วงเวลาที่คนเยอะ และสิ่งที่ภาพถ่ายไม่ได้บอก</span></a>
+    <a class="read-next-item" href="/th/taste/2026-11-10-busan-seaside-ramen-spots-th.html"><strong>กินรามยอนริมทะเลที่ปูซาน ร้านสะดวกซื้อมีเครื่องต้มรามยอนและร้านรามยอนทะเล</strong><span>ร้านสะดวกซื้อริมทะเลที่มีเครื่องต้มรามยอน และร้านรามยอนอาหารทะเล</span></a>
+  </div>
+</section>
+
 <section class="block">
 <div class="block-head">
 <svg class="block-icon"><use href="#i-search"></use></svg>

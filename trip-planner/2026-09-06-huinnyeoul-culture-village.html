@@ -266,6 +266,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -498,6 +502,18 @@
   </div>
   <span class="maps-cta-note">Opens in a new tab — check the exact location there.</span>
 </div>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">Read next</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/trip-planner/2026-09-22-taejongdae-guide-en.html"><strong>Busan Taejongdae Guide — Free Shuttle Bus to the Observatory and Yeongdo Lighthouse</strong><span>The free shuttle bus to the observatory and Yeongdo Lighthouse</span></a>
+    <a class="read-next-item" href="/trip-planner/2026-09-02-gamcheon-culture-village.html"><strong>Gamcheon Culture Village: Photo Spots &amp; What to Know Before You Go</strong><span>Photo spots, crowded times, and what the photos do not show</span></a>
+    <a class="read-next-item" href="/taste/2026-11-10-busan-seaside-ramen-spots-en.html"><strong>Where to Eat Ramyeon (Korean Ramen) by the Sea in Busan: Convenience Stores and Seafood Ramyeon Spots</strong><span>Seaside convenience stores with ramen cooker machines, and seafood ramen restaurants</span></a>
+  </div>
+</section>
 
 <section class="block">
   <div class="block-head">

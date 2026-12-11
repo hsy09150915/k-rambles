@@ -249,6 +249,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -419,6 +423,18 @@
 <a href="/th/#trip-planner">ดูบอร์ดวางแผนทริป  <svg fill="none" height="12" stroke="currentColor" stroke-width="2" style="vertical-align:-1px" viewbox="0 0 24 24" width="12"><use href="#i-arrow-right"></use></svg></a>
 </div>
 </section>
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">อ่านต่อ</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/th/trip-planner/2026-09-02-gamcheon-culture-village-th.html"><strong>หมู่บ้านวัฒนธรรมคัมชอน: จุดถ่ายรูปและสิ่งที่ควรรู้ก่อนไป</strong><span>จุดถ่ายรูป ช่วงเวลาที่คนเยอะ และสิ่งที่ภาพถ่ายไม่ได้บอก</span></a>
+    <a class="read-next-item" href="/th/trip-planner/2026-10-04-nampo-gukje-market-guide-th.html"><strong>Nampo-dong &amp; Gukje Market — เดินเที่ยวย่านเมืองเก่าปูซานให้จบในหนึ่งวัน</strong><span>เส้นทางเดินย่านเมืองเก่า ผ่านนัมโพดง ตลาดกุกเจ และสวนยงดูซาน</span></a>
+    <a class="read-next-item" href="/th/trip-planner/2026-11-06-busan-itinerary-builder-guide-th.html"><strong>แผนเที่ยวปูซาน 1 วัน 2 วัน 3 วัน: วิธีจัดเส้นทางให้เข้ากับตารางของคุณ</strong><span>วางแผน 1, 2 หรือ 3 วัน จากเส้นทางครึ่งวัน 8 เส้นทาง</span></a>
+  </div>
+</section>
+
 <footer class="site">
 <div class="footer-inner">
 <span class="mono">K-Rambles · บอร์ดวางแผนทริป</span>

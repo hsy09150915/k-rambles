@@ -339,6 +339,10 @@
   .route-cta { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; padding: 9px 18px; border: none; border-radius: 100px; color: #fff5ee; background: var(--coral); font-size: 0.86rem; font-weight: 700; box-shadow: var(--card-shadow); }
   .route-cta:hover { background: var(--coral-ink); }
   .route-cta svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -717,6 +721,18 @@
       </tbody>
     </table>
 
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-link"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-ko.html"><strong>걷지 않고 보는 부산 — 케이블카·전망대·요트 3선</strong><span>송도 케이블카, 부산타워, 요트 투어의 요금과 가는 법</span></a>
+    <a class="read-next-item" href="/ko/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-ko.html"><strong>부산 송정에서 해동용궁사까지, 동해선과 버스로 가는 동쪽 해안 코스</strong><span>송정해수욕장, 해동용궁사, 오랑대를 전철과 버스로 잇는 코스</span></a>
+    <a class="read-next-item" href="/ko/trip-planner/2026-11-06-busan-itinerary-builder-guide-ko.html"><strong>부산 1일, 2일, 3일 여행 코스, 내 일정에 맞게 짜는 법</strong><span>반나절 코스 8개로 1일, 2일, 3일 일정 짜기</span></a>
+  </div>
 </section>
 
 <section class="block section-gap">
