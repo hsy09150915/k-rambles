@@ -268,6 +268,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -492,6 +496,18 @@
     </div>
   </div>
   <p class="body-text"><strong>단, 선착순이라 공간이 다 차면 못 맡길 수 있어요.</strong> 여기만 믿고 무작정 가시기보다, 위 유료 옵션도 함께 염두에 두시는 게 안전해요. 광안리 쪽에서 하루 놀 계획이면 그래도 제일 먼저 시도해볼 만한 선택지예요.</p>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-link"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/trip-planner/2026-10-07-busan-station-layover-guide-ko.html"><strong>부산역·국제여객터미널에서 시간이 남을 때 - 식사, 커피, 산책</strong><span>기차나 배 타기 전 부산역 앞에서 밥, 커피, 짧은 산책</span></a>
+    <a class="read-next-item" href="/ko/trip-planner/2026-11-22-busan-where-to-stay-areas-ko.html"><strong>부산 숙소, 어느 동네에 잡을까? 서면, 해운대, 광안리, 남포동, 부산역 비교</strong><span>서면, 해운대, 광안리, 남포동, 부산역을 이동 시간으로 비교</span></a>
+    <a class="read-next-item" href="/ko/getting-around/2026-09-02-airport-to-haeundae.html"><strong>김해공항에서 해운대 가는 법</strong><span>김해공항에서 해운대까지 가장 빠른 길, 싼 길, 편한 길</span></a>
+  </div>
 </section>
 
 <section class="block section-gap">

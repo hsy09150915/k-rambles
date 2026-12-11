@@ -264,6 +264,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -478,6 +482,18 @@
     <p>If you already have an <strong>Uber</strong> account, that's an immediate alternative too — it runs on the same metered fare, so it's no pricier.</p>
     <p>If you already have a KakaoTalk account, <strong>Kakao T</strong> is also a solid option that finds rides quickly — but it's not worth creating an account just for this.</p>
     <p>If the language barrier worries you most, just remember one trick: <strong>search in English, then clear the search term to show the bilingual map.</strong></p>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">Read next</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/getting-around/2026-09-02-airport-to-haeundae.html"><strong>Gimhae Airport to Haeundae: How to Get There</strong><span>The fastest, cheapest and easiest ways from Gimhae Airport to Haeundae</span></a>
+    <a class="read-next-item" href="/getting-around/2026-09-07-naver-map-app-guide.html"><strong>Google Maps Will Get You Lost in Korea — Use a Korean Map App Instead</strong><span>Switch Naver Map and Kakao Map to English and search places, step by step</span></a>
+    <a class="read-next-item" href="/getting-around/2026-11-20-busan-subway-lost-items-en.html"><strong>Left Something on a Busan Subway, Bus or Taxi? How to Get It Back</strong><span>Who to contact and where to look when you leave something on a subway, bus or taxi</span></a>
   </div>
 </section>
 

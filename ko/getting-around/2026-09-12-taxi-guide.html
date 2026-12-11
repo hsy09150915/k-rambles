@@ -264,6 +264,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -478,6 +482,18 @@
     <p>기존에 쓰던 <strong>우버</strong> 계정이 있다면 그것도 바로 대안이 돼요 — 같은 미터 요금 체계라 굳이 비싸지 않아요.</p>
     <p>카카오톡 계정이 이미 있다면 <strong>카카오T</strong>도 잘 잡히는 선택지지만, 없다면 새로 만들면서까지 쓸 필요는 없어요.</p>
     <p>말이 안 통하는 게 제일 큰 걱정이라면, <strong>영어로 검색하고 검색어만 지워서 보여주는 방법</strong> 하나만 기억해도 충분해요.</p>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/getting-around/2026-09-02-airport-to-haeundae.html"><strong>김해공항에서 해운대 가는 법</strong><span>김해공항에서 해운대까지 가장 빠른 길, 싼 길, 편한 길</span></a>
+    <a class="read-next-item" href="/ko/getting-around/2026-09-07-naver-map-app-guide.html"><strong>한국 여행, 구글맵보다 한국 지도앱을 써야 덜 헤매죠</strong><span>네이버지도, 카카오맵을 영어로 바꾸고 장소 찾는 법</span></a>
+    <a class="read-next-item" href="/ko/getting-around/2026-11-20-busan-subway-lost-items-ko.html"><strong>부산 지하철, 버스, 택시에 물건을 두고 내렸을 때, 찾는 방법과 유실물센터</strong><span>지하철, 버스, 택시에 물건을 두고 내렸을 때 연락할 곳과 찾는 법</span></a>
   </div>
 </section>
 

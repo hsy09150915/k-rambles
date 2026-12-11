@@ -252,6 +252,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 <meta name="kr-city" content="korea">
 </head>
@@ -557,6 +561,18 @@
       <li><svg><use href="#i-globe"/></svg><div>로그인하지 않아도 언어 설정과 검색·길찾기 기능은 그대로 작동해요.</div></li>
       <li><svg><use href="#i-pin"/></svg><div>이 사이트 곳곳에 걸어둔 "지도에서 보기" 링크는 앱만 설치돼 있으면 앱 언어와 상관없이 항상 정확한 위치로 바로 열려요.</div></li>
     </ul>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/getting-around/2026-09-11-subway-navigation-guide.html"><strong>부산 지하철, 헷갈리지 않고 타는 법</strong><span>출구, 방향, 승강장을 헷갈리지 않는 법을 화면으로 설명</span></a>
+    <a class="read-next-item" href="/ko/getting-around/2026-09-12-taxi-guide.html"><strong>부산 택시, 이렇게 타면 편해요</strong><span>한국 전화번호 없이 쓰는 택시 앱과 정상 요금 확인법</span></a>
+    <a class="read-next-item" href="/ko/getting-around/2026-09-13-korea-sim-esim-guide.html"><strong>부산 유심·이심 총정리 — 통신 3사부터 더 싸게 사는 법까지</strong><span>통신사 유심, 이심과 저렴한 판매처의 실제 가격과 개통 방법</span></a>
   </div>
 </section>
 

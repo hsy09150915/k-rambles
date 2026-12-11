@@ -252,6 +252,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 <meta name="kr-city" content="korea">
 </head>
@@ -557,6 +561,18 @@
       <li><svg><use href="#i-globe"/></svg><div>ไม่ต้องล็อกอินก็ใช้ฟังก์ชันเปลี่ยนภาษา ค้นหา และหาเส้นทางได้ตามปกติ</div></li>
       <li><svg><use href="#i-pin"/></svg><div>ลิงก์ "ดูบนแผนที่" ที่แปะไว้ทั่วเว็บไซต์นี้จะเปิดไปยังตำแหน่งที่ถูกต้องได้ทันที ไม่ว่าแอปจะตั้งภาษาอะไร ขอแค่ติดตั้งแอปไว้แล้ว</div></li>
     </ul>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">อ่านต่อ</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/th/getting-around/2026-09-11-subway-navigation-guide-th.html"><strong>นั่งรถไฟใต้ดินปูซานแบบไม่งงเอง</strong><span>ทางออกไหน ไปทางไหน ชานชาลาไหน อธิบายด้วยภาพหน้าจอ</span></a>
+    <a class="read-next-item" href="/th/getting-around/2026-09-12-taxi-guide-th.html"><strong>แท็กซี่ในปูซาน นั่งแบบนี้สะดวกกว่า</strong><span>แอปแท็กซี่ที่ใช้ได้โดยไม่ต้องมีเบอร์โทรเกาหลี และวิธีเช็กว่าค่าโดยสารถูกต้องไหม</span></a>
+    <a class="read-next-item" href="/th/getting-around/2026-09-13-korea-sim-esim-guide-th.html"><strong>คู่มือซิม/อีซิมในเกาหลี — จาก 3 ค่ายหลักไปจนถึงวิธีซื้อให้ถูกลง</strong><span>ซิมและอีซิมของค่ายมือถือ เทียบกับร้านที่ถูกกว่า: ราคาจริงและวิธีเปิดใช้งาน</span></a>
   </div>
 </section>
 

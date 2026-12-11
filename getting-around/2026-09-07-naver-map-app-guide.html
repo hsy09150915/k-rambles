@@ -252,6 +252,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 <meta name="kr-city" content="korea">
 </head>
@@ -556,6 +560,18 @@
       <li><svg><use href="#i-globe"/></svg><div>The language setting, search, and directions all work fine without logging in.</div></li>
       <li><svg><use href="#i-pin"/></svg><div>Every "View on map" link on this site opens the exact right spot regardless of the app's language, as long as the app is installed.</div></li>
     </ul>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">Read next</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/getting-around/2026-09-11-subway-navigation-guide.html"><strong>How to Ride the Busan Subway Without Getting Confused</strong><span>Which exit, which direction, which platform, shown with screenshots</span></a>
+    <a class="read-next-item" href="/getting-around/2026-09-12-taxi-guide.html"><strong>How to Ride a Taxi in Busan Without the Hassle</strong><span>Which taxi app works without a Korean phone number, and what a fair fare looks like</span></a>
+    <a class="read-next-item" href="/getting-around/2026-09-13-korea-sim-esim-guide.html"><strong>Busan SIM &amp; eSIM Guide — The 3 Carriers, Plus How to Pay Less</strong><span>Carrier SIM or eSIM vs cheaper resellers: real prices and setup</span></a>
   </div>
 </section>
 

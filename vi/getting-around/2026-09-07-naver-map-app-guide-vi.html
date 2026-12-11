@@ -252,6 +252,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 <meta name="kr-city" content="korea">
 </head>
@@ -557,6 +561,18 @@
       <li><svg><use href="#i-globe"/></svg><div>Không cần đăng nhập vẫn dùng được tính năng đổi ngôn ngữ, tìm kiếm và tìm đường.</div></li>
       <li><svg><use href="#i-pin"/></svg><div>Các liên kết "Xem trên bản đồ" được gắn khắp trang này sẽ luôn mở đúng vị trí ngay lập tức, bất kể ngôn ngữ app, miễn là bạn đã cài app.</div></li>
     </ul>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">Đọc tiếp</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/vi/getting-around/2026-09-11-subway-navigation-guide-vi.html"><strong>Cách đi tàu điện ngầm Busan mà không bị nhầm lẫn</strong><span>Lối ra nào, hướng nào, sân ga nào, giải thích bằng ảnh chụp màn hình</span></a>
+    <a class="read-next-item" href="/vi/getting-around/2026-09-12-taxi-guide-vi.html"><strong>Taxi ở Busan, đi thế này cho dễ</strong><span>Ứng dụng taxi dùng được mà không cần số điện thoại Hàn Quốc, và cách kiểm tra giá cước có đúng không</span></a>
+    <a class="read-next-item" href="/vi/getting-around/2026-09-13-korea-sim-esim-guide-vi.html"><strong>Cẩm nang SIM/eSIM ở Hàn Quốc — Từ 3 nhà mạng chính đến cách mua rẻ hơn</strong><span>SIM, eSIM của nhà mạng và nơi bán rẻ hơn: giá thực tế và cách kích hoạt</span></a>
   </div>
 </section>
 

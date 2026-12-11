@@ -238,6 +238,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -416,6 +420,18 @@
       <span class="stat-num">₩8,000~11,000</span>
       <span class="stat-label">요즘 부산에서 밀면 한 그릇 가격대다. 가게마다 편차가 있고, 같은 가격이라도 육수 스타일은 완전히 다를 수 있다.</span>
     </div>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">다음에 읽을 글</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/ko/taste/2026-10-23-busan-signature-foods-guide-ko.html"><strong>부산 대표 음식 5가지, 동래파전·어묵·낙곱새·돼지국밥·밀면 주문하고 먹는 법</strong><span>동래파전, 어묵, 낙곱새, 돼지국밥, 밀면 주문하고 먹는 법</span></a>
+    <a class="read-next-item" href="/ko/taste/2026-09-23-busan-dwaeji-gukbap-20-ko.html"><strong>부산 시민이 뽑은 돼지국밥집 20곳</strong><span>부산 시민 투표로 뽑은 동네 돼지국밥집 20곳, 구별 정리</span></a>
+    <a class="read-next-item" href="/ko/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-ko.html"><strong>한국 식당 예약과 줄서기, 현지 전화번호 없이 하는 법 (캐치테이블 글로벌 중심)</strong><span>한국 전화번호 없이 식당 예약하고 웨이팅 거는 법</span></a>
   </div>
 </section>
 

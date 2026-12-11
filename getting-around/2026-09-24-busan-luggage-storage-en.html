@@ -268,6 +268,10 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: opacity 0.15s ease; } .scroll-top:hover { transform: none; } }
+  .read-next-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
+  .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -492,6 +496,18 @@
     </div>
   </div>
   <p class="body-text"><strong>It’s first-come, first-served, so space can run out.</strong> Don’t count on it alone — it’s safer to keep the paid options above in mind too. Still, if you’re spending the day around Gwangalli, this is worth trying first.</p>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-link"/></svg>
+    <h2 class="block-title">Read next</h2>
+  </div>
+  <div class="read-next-list">
+    <a class="read-next-item" href="/trip-planner/2026-10-07-busan-station-layover-guide-en.html"><strong>Time to Spare at Busan Station or the Ferry Terminal — A Meal, Coffee and a Walk</strong><span>A meal, coffee and a short walk near Busan Station before your train or ferry</span></a>
+    <a class="read-next-item" href="/trip-planner/2026-11-22-busan-where-to-stay-areas-en.html"><strong>Where to Stay in Busan: Seomyeon, Haeundae, Gwangalli, Nampo-dong or Busan Station</strong><span>Seomyeon, Haeundae, Gwangalli, Nampo-dong or Busan Station compared by travel time</span></a>
+    <a class="read-next-item" href="/getting-around/2026-09-02-airport-to-haeundae.html"><strong>Gimhae Airport to Haeundae: How to Get There</strong><span>The fastest, cheapest and easiest ways from Gimhae Airport to Haeundae</span></a>
+  </div>
 </section>
 
 <section class="block section-gap">
