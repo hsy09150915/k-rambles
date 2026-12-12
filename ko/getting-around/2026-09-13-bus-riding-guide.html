@@ -92,6 +92,48 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="krambles-faq">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://k-rambles.com/ko/getting-around/2026-09-13-bus-riding-guide.html#faq",
+ "inLanguage": "ko",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "부산 버스 요금은 어떻게 내나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "티머니 같은 한국 교통카드를 탈 때 단말기에 대면 돼요. 교통카드가 없으면 알리페이 같은 해외 결제 앱으로 버스 안 QR을 찍어 낼 수 있어요. 해외 카드는 버스 단말기에 바로 대서 낼 수 없어요. 자세한 방법은 \"부산 버스와 지하철, 현금 없이 타는 법\" 글에 있어요."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "현금으로 낼 수 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "대부분 버스는 받지만, 현금을 아예 받지 않는 시내버스 35개 노선이 있어요(2026년 12월 31일까지 시범운영)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "내릴 때도 카드를 찍어야 하나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 꼭 찍으세요. 요금이 두 번 나가는 게 아니라 환승 계산을 위한 기록이에요."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "반대 방향 버스를 타지 않으려면요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "타기 전에 지도 앱에서 출발지와 도착지를 검색해 정류장 위치를 확인하세요. 길 한가운데 있는 정류장(중앙차로)은 횡단보도를 건너야 해요."
+   }
+  }
+ ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
 
@@ -243,6 +285,12 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: none; } }
+  .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+  .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
+  .faq-a { margin: 0 0 6px; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+  .faq-a:last-child { margin-bottom: 0; }
+  .faq-a a { color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -399,6 +447,34 @@
   <div class="callout">
     <div class="callout-head"><svg><use href="#i-info"/></svg>정리하면</div>
     <p>반대 방향으로 가려면 대부분 길을 건너는 게 정상이에요. 지금 서 있는 정류장이 내가 가려는 방향이 맞는지, 앞서 소개한 지도 앱으로 미리 확인하는 습관이 제일 확실해요.</p>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">자주 묻는 질문</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">부산 버스 요금은 어떻게 내나요?</h3>
+      <p class="faq-a">티머니 같은 한국 교통카드를 탈 때 단말기에 대면 돼요.</p>
+      <p class="faq-a">교통카드가 없으면 알리페이 같은 해외 결제 앱으로 버스 안 QR을 찍어 낼 수 있어요. 해외 카드는 버스 단말기에 바로 대서 낼 수 없어요.</p>
+      <p class="faq-a">자세한 방법은 <a href="/ko/getting-around/2026-11-27-busan-transit-without-cash-ko.html">"부산 버스와 지하철, 현금 없이 타는 법" 글</a>에 있어요.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">현금으로 낼 수 있나요?</h3>
+      <p class="faq-a">대부분 버스는 받지만, 현금을 아예 받지 않는 시내버스 35개 노선이 있어요(2026년 12월 31일까지 시범운영).</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">내릴 때도 카드를 찍어야 하나요?</h3>
+      <p class="faq-a">네, 꼭 찍으세요. 요금이 두 번 나가는 게 아니라 환승 계산을 위한 기록이에요.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">반대 방향 버스를 타지 않으려면요?</h3>
+      <p class="faq-a">타기 전에 지도 앱에서 출발지와 도착지를 검색해 정류장 위치를 확인하세요.</p>
+      <p class="faq-a">길 한가운데 있는 정류장(중앙차로)은 횡단보도를 건너야 해요.</p>
+    </div>
   </div>
 </section>
 

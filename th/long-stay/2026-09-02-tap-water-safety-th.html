@@ -92,6 +92,40 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="krambles-faq">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://k-rambles.com/th/long-stay/2026-09-02-tap-water-safety-th.html#faq",
+ "inLanguage": "th",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "น้ำประปาในปูซานดื่มได้เลยไหม?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ตามข้อมูลทางการ ดื่มน้ำจากก๊อกได้อย่างปลอดภัย สำนักงานประปาปูซานตรวจทุกเดือนร่วมกับผู้เชี่ยวชาญภายนอก และควบคุมค่าต่าง ๆ ให้อยู่ราว 1 ใน 10 ของค่าสูงสุดที่กฎหมายกำหนด"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "แล้วทำไมคนท้องถิ่นยังใช้เครื่องกรองน้ำ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ไม่ใช่เพราะตัวน้ำอันตราย แต่เพราะท่อเก่าอาจมีเศษสนิมเล็ก ๆ ที่มองด้วยตาไม่เห็น"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "จะรู้ได้ยังไงว่าน้ำในที่พักดื่มได้?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ถ้าเป็นอาคารใหม่ ดื่มได้เลย ถึงจะเป็นอาคารเก่า ถ้าน้ำไม่มีสีสนิมหรือกลิ่นแปลก ๆ ก็แทบจะไม่มีปัญหา ถ้ายังไม่แน่ใจ ให้ดื่มน้ำที่ผ่านเครื่องกรอง"
+   }
+  }
+ ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
 
@@ -208,11 +242,23 @@
   .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
   .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
   .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
+
+  .block-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .block-icon { width: 22px; height: 22px; stroke: var(--navy-ink, var(--navy)); fill: none; stroke-width: 1.7; flex-shrink: 0; }
+  .block-title { font-weight: 700; font-size: 1.3rem; margin: 0; }
+  .section-gap { margin-top: 54px; }
+  .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+  .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
+  .faq-a { margin: 0 0 6px; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+  .faq-a:last-child { margin-bottom: 0; }
+  .faq-a a { color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 8.2 7 12.5A7 7 0 0 1 5 15.5C5 11.2 12 3 12 3Z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 11.5h1.3v5.5"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 8.2 7 12.5A7 7 0 0 1 5 15.5C5 11.2 12 3 12 3Z"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9l-4 4v-4H4Z"/><path d="M8 10h8M8 13h5"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.5 3 7.8 7 9.5 4-1.7 7-5 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></symbol>
   <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4M12 8v4l3 2"/></symbol>
@@ -292,6 +338,30 @@
       <p class="mono">บทความอื่นในหมวดพำนักระยะยาว</p>
     </div>
     <a href="/th/#long-stay">ดูหมวดพำนักระยะยาว <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px"><use href="#i-arrow-right"/></svg></a>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">คำถามที่พบบ่อย</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">น้ำประปาในปูซานดื่มได้เลยไหม?</h3>
+      <p class="faq-a">ตามข้อมูลทางการ ดื่มน้ำจากก๊อกได้อย่างปลอดภัย</p>
+      <p class="faq-a">สำนักงานประปาปูซานตรวจทุกเดือนร่วมกับผู้เชี่ยวชาญภายนอก และควบคุมค่าต่าง ๆ ให้อยู่ราว 1 ใน 10 ของค่าสูงสุดที่กฎหมายกำหนด</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">แล้วทำไมคนท้องถิ่นยังใช้เครื่องกรองน้ำ?</h3>
+      <p class="faq-a">ไม่ใช่เพราะตัวน้ำอันตราย แต่เพราะท่อเก่าอาจมีเศษสนิมเล็ก ๆ ที่มองด้วยตาไม่เห็น</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">จะรู้ได้ยังไงว่าน้ำในที่พักดื่มได้?</h3>
+      <p class="faq-a">ถ้าเป็นอาคารใหม่ ดื่มได้เลย</p>
+      <p class="faq-a">ถึงจะเป็นอาคารเก่า ถ้าน้ำไม่มีสีสนิมหรือกลิ่นแปลก ๆ ก็แทบจะไม่มีปัญหา</p>
+      <p class="faq-a">ถ้ายังไม่แน่ใจ ให้ดื่มน้ำที่ผ่านเครื่องกรอง</p>
+    </div>
   </div>
 </section>
 

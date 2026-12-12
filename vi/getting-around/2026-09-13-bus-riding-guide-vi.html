@@ -92,6 +92,48 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="krambles-faq">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://k-rambles.com/vi/getting-around/2026-09-13-bus-riding-guide-vi.html#faq",
+ "inLanguage": "vi",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Trả tiền xe buýt ở Busan như thế nào?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Khi lên xe, chạm thẻ giao thông Hàn Quốc như T-money vào máy đọc thẻ. Nếu không có thẻ giao thông, bạn có thể quét mã QR trong xe để trả bằng ví điện tử nước ngoài như Alipay. Bạn không thể chạm thẻ nước ngoài trực tiếp vào máy đọc thẻ trên xe buýt. Cách làm chi tiết có trong bài hướng dẫn đi xe buýt và tàu điện ngầm Busan không cần tiền mặt."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Có trả bằng tiền mặt được không?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Hầu hết xe buýt đều nhận, nhưng có 35 tuyến xe buýt nội thành hoàn toàn không nhận tiền mặt (thí điểm đến hết ngày 31/12/2026)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Khi xuống xe có cần chạm thẻ không?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Có, nhớ chạm thẻ. Việc này không bị trừ tiền thêm lần nữa, mà chỉ để ghi nhận và tính chuyển tuyến."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Làm sao để không đi nhầm xe buýt ngược chiều?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Trước khi lên xe, hãy tìm điểm đi và điểm đến trên ứng dụng bản đồ rồi kiểm tra vị trí trạm dừng. Nếu trạm nằm giữa đường (làn xe buýt ở giữa), bạn phải băng qua đường ở vạch kẻ dành cho người đi bộ."
+   }
+  }
+ ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
 
@@ -243,6 +285,12 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: none; } }
+  .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+  .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
+  .faq-a { margin: 0 0 6px; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+  .faq-a:last-child { margin-bottom: 0; }
+  .faq-a a { color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -399,6 +447,34 @@
   <div class="callout">
     <div class="callout-head"><svg><use href="#i-info"/></svg>Tóm lại</div>
     <p>Nếu muốn đi chiều ngược lại, thông thường bạn cần băng qua đường mới đúng. Cách chắc chắn nhất là tạo thói quen kiểm tra trước bằng ứng dụng bản đồ đã giới thiệu ở trên, xem trạm dừng mình đang đứng có đúng là chiều mình muốn đi hay không.</p>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">Câu hỏi thường gặp</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">Trả tiền xe buýt ở Busan như thế nào?</h3>
+      <p class="faq-a">Khi lên xe, chạm thẻ giao thông Hàn Quốc như T-money vào máy đọc thẻ.</p>
+      <p class="faq-a">Nếu không có thẻ giao thông, bạn có thể quét mã QR trong xe để trả bằng ví điện tử nước ngoài như Alipay. Bạn không thể chạm thẻ nước ngoài trực tiếp vào máy đọc thẻ trên xe buýt.</p>
+      <p class="faq-a">Cách làm chi tiết có trong <a href="/vi/getting-around/2026-11-27-busan-transit-without-cash-vi.html">bài hướng dẫn đi xe buýt và tàu điện ngầm Busan không cần tiền mặt</a>.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Có trả bằng tiền mặt được không?</h3>
+      <p class="faq-a">Hầu hết xe buýt đều nhận, nhưng có 35 tuyến xe buýt nội thành hoàn toàn không nhận tiền mặt (thí điểm đến hết ngày 31/12/2026).</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Khi xuống xe có cần chạm thẻ không?</h3>
+      <p class="faq-a">Có, nhớ chạm thẻ. Việc này không bị trừ tiền thêm lần nữa, mà chỉ để ghi nhận và tính chuyển tuyến.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Làm sao để không đi nhầm xe buýt ngược chiều?</h3>
+      <p class="faq-a">Trước khi lên xe, hãy tìm điểm đi và điểm đến trên ứng dụng bản đồ rồi kiểm tra vị trí trạm dừng.</p>
+      <p class="faq-a">Nếu trạm nằm giữa đường (làn xe buýt ở giữa), bạn phải băng qua đường ở vạch kẻ dành cho người đi bộ.</p>
+    </div>
   </div>
 </section>
 

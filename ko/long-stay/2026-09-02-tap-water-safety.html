@@ -92,6 +92,40 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="krambles-faq">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://k-rambles.com/ko/long-stay/2026-09-02-tap-water-safety.html#faq",
+ "inLanguage": "ko",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "부산 수돗물은 그냥 마셔도 되나?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "공식적으로는 그대로 마셔도 안전하다. 부산시 상수도사업본부가 매월 외부 전문가와 검사하고, 법적 기준의 약 10분의 1 수준으로 관리한다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "그런데 왜 현지인은 정수 필터를 쓰나?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "물 자체가 위험해서가 아니라, 오래된 배관에서 눈에 안 보이는 미세한 녹이 나올 수 있어서다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "숙소 물이 괜찮은지 어떻게 아나?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "새 건물이면 그냥 마셔도 된다. 오래된 건물이라도 녹물이나 이상한 냄새가 없으면 대부분 괜찮다. 확신이 없으면 필터를 거친 물을 마시면 된다."
+   }
+  }
+ ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
 
@@ -208,11 +242,23 @@
   .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
   .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
   .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
+
+  .block-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .block-icon { width: 22px; height: 22px; stroke: var(--navy-ink, var(--navy)); fill: none; stroke-width: 1.7; flex-shrink: 0; }
+  .block-title { font-weight: 700; font-size: 1.3rem; margin: 0; }
+  .section-gap { margin-top: 54px; }
+  .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+  .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
+  .faq-a { margin: 0 0 6px; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+  .faq-a:last-child { margin-bottom: 0; }
+  .faq-a a { color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 8.2 7 12.5A7 7 0 0 1 5 15.5C5 11.2 12 3 12 3Z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 11.5h1.3v5.5"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 8.2 7 12.5A7 7 0 0 1 5 15.5C5 11.2 12 3 12 3Z"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9l-4 4v-4H4Z"/><path d="M8 10h8M8 13h5"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.5 3 7.8 7 9.5 4-1.7 7-5 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></symbol>
   <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4M12 8v4l3 2"/></symbol>
@@ -292,6 +338,30 @@
       <p class="mono">장기체류 보드의 다른 이야기</p>
     </div>
     <a href="/ko/#long-stay">장기체류 보드 보기 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px"><use href="#i-arrow-right"/></svg></a>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">자주 묻는 질문</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">부산 수돗물은 그냥 마셔도 되나?</h3>
+      <p class="faq-a">공식적으로는 그대로 마셔도 안전하다.</p>
+      <p class="faq-a">부산시 상수도사업본부가 매월 외부 전문가와 검사하고, 법적 기준의 약 10분의 1 수준으로 관리한다.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">그런데 왜 현지인은 정수 필터를 쓰나?</h3>
+      <p class="faq-a">물 자체가 위험해서가 아니라, 오래된 배관에서 눈에 안 보이는 미세한 녹이 나올 수 있어서다.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">숙소 물이 괜찮은지 어떻게 아나?</h3>
+      <p class="faq-a">새 건물이면 그냥 마셔도 된다.</p>
+      <p class="faq-a">오래된 건물이라도 녹물이나 이상한 냄새가 없으면 대부분 괜찮다.</p>
+      <p class="faq-a">확신이 없으면 필터를 거친 물을 마시면 된다.</p>
+    </div>
   </div>
 </section>
 

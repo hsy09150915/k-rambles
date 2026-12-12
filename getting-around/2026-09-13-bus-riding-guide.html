@@ -92,6 +92,48 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="krambles-faq">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://k-rambles.com/getting-around/2026-09-13-bus-riding-guide.html#faq",
+ "inLanguage": "en",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I pay the bus fare in Busan?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tap a Korean transit card like T-money on the reader when you get on. No transit card? You can pay with a payment app like Alipay by scanning the QR code inside the bus. You can't tap a foreign card directly on the bus reader. For the full steps, see our guide to riding Busan buses and the subway without cash."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I pay in cash?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Most buses take cash, but 35 city bus routes don't take cash at all (a trial running until December 31, 2026)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need to tap my card when I get off?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, always. It's not a second charge, it's a record used to calculate your transfer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I avoid getting on a bus going the wrong way?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Before you get on, search your start and destination in a map app and check where the stop is. For stops in the middle of the road (median bus lanes), you need to cross at the crosswalk."
+   }
+  }
+ ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
 
@@ -243,6 +285,12 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: none; } }
+  .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+  .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
+  .faq-a { margin: 0 0 6px; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+  .faq-a:last-child { margin-bottom: 0; }
+  .faq-a a { color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -399,6 +447,34 @@
   <div class="callout">
     <div class="callout-head"><svg><use href="#i-info"/></svg>The takeaway</div>
     <p>Heading the opposite direction almost always means crossing the road first. The surest habit is checking, with the map app covered above, whether the stop you're standing at is actually the one for your direction.</p>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">Frequently asked questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">How do I pay the bus fare in Busan?</h3>
+      <p class="faq-a">Tap a Korean transit card like T-money on the reader when you get on.</p>
+      <p class="faq-a">No transit card? You can pay with a payment app like Alipay by scanning the QR code inside the bus. You can't tap a foreign card directly on the bus reader.</p>
+      <p class="faq-a">For the full steps, see <a href="/getting-around/2026-11-27-busan-transit-without-cash-en.html">our guide to riding Busan buses and the subway without cash</a>.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Can I pay in cash?</h3>
+      <p class="faq-a">Most buses take cash, but 35 city bus routes don't take cash at all (a trial running until December 31, 2026).</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Do I need to tap my card when I get off?</h3>
+      <p class="faq-a">Yes, always. It's not a second charge, it's a record used to calculate your transfer.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">How do I avoid getting on a bus going the wrong way?</h3>
+      <p class="faq-a">Before you get on, search your start and destination in a map app and check where the stop is.</p>
+      <p class="faq-a">For stops in the middle of the road (median bus lanes), you need to cross at the crosswalk.</p>
+    </div>
   </div>
 </section>
 

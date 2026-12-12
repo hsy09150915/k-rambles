@@ -92,6 +92,48 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="krambles-faq">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://k-rambles.com/th/getting-around/2026-09-13-bus-riding-guide-th.html#faq",
+ "inLanguage": "th",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "จ่ายค่ารถเมล์ในปูซานยังไง?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ตอนขึ้นรถ แตะบัตรโดยสารเกาหลีอย่าง T-money ที่เครื่องอ่านบัตร ถ้าไม่มีบัตรโดยสาร จ่ายด้วยแอปจ่ายเงินของต่างประเทศอย่าง Alipay โดยสแกน QR ในรถได้ บัตรต่างประเทศแตะที่เครื่องอ่านบัตรบนรถเมล์โดยตรงไม่ได้ ดูวิธีโดยละเอียดได้ในบทความวิธีขึ้นรถเมล์และรถไฟใต้ดินปูซานโดยไม่ใช้เงินสด"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "จ่ายเงินสดได้ไหม?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "รถเมล์ส่วนใหญ่รับเงินสด แต่มีรถเมล์ในเมือง 35 สายที่ไม่รับเงินสดเลย (อยู่ในช่วงทดลองดำเนินการถึงวันที่ 31 ธันวาคม 2026)"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ตอนลงรถต้องแตะบัตรด้วยไหม?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ต้องแตะทุกครั้ง ไม่ใช่การคิดเงินซ้ำ แต่เป็นการบันทึกเพื่อคำนวณการเปลี่ยนสาย"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ทำยังไงไม่ให้ขึ้นรถเมล์ผิดทิศทาง?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ก่อนขึ้นรถ ค้นหาจุดเริ่มต้นและจุดหมายในแอปแผนที่ แล้วเช็กตำแหน่งป้าย ป้ายที่อยู่กลางถนน (เลนรถเมล์กลางถนน) ต้องข้ามทางม้าลายไป"
+   }
+  }
+ ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
 
@@ -243,6 +285,12 @@
   .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
   .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: reduce) { .scroll-top { transition: none; } }
+  .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+  .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
+  .faq-a { margin: 0 0 6px; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+  .faq-a:last-child { margin-bottom: 0; }
+  .faq-a a { color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -399,6 +447,34 @@
   <div class="callout">
     <div class="callout-head"><svg><use href="#i-info"/></svg>สรุป</div>
     <p>ถ้าจะไปทิศทางตรงข้าม โดยทั่วไปต้องข้ามถนนถึงจะถูก วิธีที่ชัวร์ที่สุดคือสร้างนิสัยเช็กด้วยแอปแผนที่ที่แนะนำไปข้างต้นก่อนเสมอ ว่าป้ายที่ยืนอยู่ตอนนี้ใช่ทิศทางที่จะไปหรือเปล่า</p>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">คำถามที่พบบ่อย</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">จ่ายค่ารถเมล์ในปูซานยังไง?</h3>
+      <p class="faq-a">ตอนขึ้นรถ แตะบัตรโดยสารเกาหลีอย่าง T-money ที่เครื่องอ่านบัตร</p>
+      <p class="faq-a">ถ้าไม่มีบัตรโดยสาร จ่ายด้วยแอปจ่ายเงินของต่างประเทศอย่าง Alipay โดยสแกน QR ในรถได้ บัตรต่างประเทศแตะที่เครื่องอ่านบัตรบนรถเมล์โดยตรงไม่ได้</p>
+      <p class="faq-a">ดูวิธีโดยละเอียดได้ใน<a href="/th/getting-around/2026-11-27-busan-transit-without-cash-th.html">บทความวิธีขึ้นรถเมล์และรถไฟใต้ดินปูซานโดยไม่ใช้เงินสด</a></p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">จ่ายเงินสดได้ไหม?</h3>
+      <p class="faq-a">รถเมล์ส่วนใหญ่รับเงินสด แต่มีรถเมล์ในเมือง 35 สายที่ไม่รับเงินสดเลย (อยู่ในช่วงทดลองดำเนินการถึงวันที่ 31 ธันวาคม 2026)</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">ตอนลงรถต้องแตะบัตรด้วยไหม?</h3>
+      <p class="faq-a">ต้องแตะทุกครั้ง ไม่ใช่การคิดเงินซ้ำ แต่เป็นการบันทึกเพื่อคำนวณการเปลี่ยนสาย</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">ทำยังไงไม่ให้ขึ้นรถเมล์ผิดทิศทาง?</h3>
+      <p class="faq-a">ก่อนขึ้นรถ ค้นหาจุดเริ่มต้นและจุดหมายในแอปแผนที่ แล้วเช็กตำแหน่งป้าย</p>
+      <p class="faq-a">ป้ายที่อยู่กลางถนน (เลนรถเมล์กลางถนน) ต้องข้ามทางม้าลายไป</p>
+    </div>
   </div>
 </section>
 

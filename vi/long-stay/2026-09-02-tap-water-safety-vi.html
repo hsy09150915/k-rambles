@@ -92,6 +92,40 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="krambles-faq">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://k-rambles.com/vi/long-stay/2026-09-02-tap-water-safety-vi.html#faq",
+ "inLanguage": "vi",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Nước máy ở Busan có uống trực tiếp được không?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Theo công bố chính thức, nước máy an toàn để uống trực tiếp. Cơ quan cấp nước Busan (부산시 상수도사업본부) kiểm tra hằng tháng cùng chuyên gia bên ngoài, và giữ các chỉ số ở mức chỉ khoảng 1/10 giới hạn cho phép theo luật."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Vậy sao người dân địa phương vẫn dùng máy lọc nước?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Không phải vì bản thân nước nguy hiểm, mà vì đường ống cũ có thể lẫn những hạt gỉ sắt li ti mắt thường không thấy được."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Làm sao biết nước ở chỗ mình ở có ổn không?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nếu là tòa nhà mới thì cứ uống. Dù là tòa nhà cũ, nếu nước không có màu gỉ sắt hay mùi lạ thì hầu như đều ổn. Nếu vẫn chưa yên tâm, hãy uống nước đã qua bộ lọc."
+   }
+  }
+ ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
 
@@ -208,11 +242,23 @@
   .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
   .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
   .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
+
+  .block-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .block-icon { width: 22px; height: 22px; stroke: var(--navy-ink, var(--navy)); fill: none; stroke-width: 1.7; flex-shrink: 0; }
+  .block-title { font-weight: 700; font-size: 1.3rem; margin: 0; }
+  .section-gap { margin-top: 54px; }
+  .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+  .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
+  .faq-a { margin: 0 0 6px; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+  .faq-a:last-child { margin-bottom: 0; }
+  .faq-a a { color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 8.2 7 12.5A7 7 0 0 1 5 15.5C5 11.2 12 3 12 3Z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 11.5h1.3v5.5"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 8.2 7 12.5A7 7 0 0 1 5 15.5C5 11.2 12 3 12 3Z"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9l-4 4v-4H4Z"/><path d="M8 10h8M8 13h5"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.5 3 7.8 7 9.5 4-1.7 7-5 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></symbol>
   <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4M12 8v4l3 2"/></symbol>
@@ -292,6 +338,30 @@
       <p class="mono">Các bài viết khác trong mục Lưu trú dài hạn</p>
     </div>
     <a href="/vi/#long-stay">Xem mục Lưu trú dài hạn <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px"><use href="#i-arrow-right"/></svg></a>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">Câu hỏi thường gặp</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">Nước máy ở Busan có uống trực tiếp được không?</h3>
+      <p class="faq-a">Theo công bố chính thức, nước máy an toàn để uống trực tiếp.</p>
+      <p class="faq-a">Cơ quan cấp nước Busan (부산시 상수도사업본부) kiểm tra hằng tháng cùng chuyên gia bên ngoài, và giữ các chỉ số ở mức chỉ khoảng 1/10 giới hạn cho phép theo luật.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Vậy sao người dân địa phương vẫn dùng máy lọc nước?</h3>
+      <p class="faq-a">Không phải vì bản thân nước nguy hiểm, mà vì đường ống cũ có thể lẫn những hạt gỉ sắt li ti mắt thường không thấy được.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Làm sao biết nước ở chỗ mình ở có ổn không?</h3>
+      <p class="faq-a">Nếu là tòa nhà mới thì cứ uống.</p>
+      <p class="faq-a">Dù là tòa nhà cũ, nếu nước không có màu gỉ sắt hay mùi lạ thì hầu như đều ổn.</p>
+      <p class="faq-a">Nếu vẫn chưa yên tâm, hãy uống nước đã qua bộ lọc.</p>
+    </div>
   </div>
 </section>
 

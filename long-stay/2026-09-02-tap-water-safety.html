@@ -92,6 +92,40 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="krambles-faq">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://k-rambles.com/long-stay/2026-09-02-tap-water-safety.html#faq",
+ "inLanguage": "en",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is it safe to drink tap water in Busan?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Officially, yes, you can drink it straight from the tap. Busan's water authority (부산시 상수도사업본부) tests it monthly with outside experts and keeps contaminant levels at about a tenth of the legal limits."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Then why do locals use water filters?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It's not because the water itself is unsafe. It's because old pipes can shed tiny bits of rust you can't see."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I tell if the water where I'm staying is fine?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In a new building, just drink it. Even in an older building, if the water isn't rust-colored and doesn't smell odd, it's usually fine. Not sure? Drink filtered water."
+   }
+  }
+ ]
+}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
 
@@ -208,11 +242,23 @@
   .read-next-item { display: block; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
   .read-next-item strong { display: block; font-size: 1rem; line-height: 1.45; color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
   .read-next-item span { display: block; font-size: 0.88rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
+
+  .block-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .block-icon { width: 22px; height: 22px; stroke: var(--navy-ink, var(--navy)); fill: none; stroke-width: 1.7; flex-shrink: 0; }
+  .block-title { font-weight: 700; font-size: 1.3rem; margin: 0; }
+  .section-gap { margin-top: 54px; }
+  .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
+  .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
+  .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
+  .faq-a { margin: 0 0 6px; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+  .faq-a:last-child { margin-bottom: 0; }
+  .faq-a a { color: var(--navy-ink, var(--navy)); text-decoration: underline; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 8.2 7 12.5A7 7 0 0 1 5 15.5C5 11.2 12 3 12 3Z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 11.5h1.3v5.5"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 8.2 7 12.5A7 7 0 0 1 5 15.5C5 11.2 12 3 12 3Z"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9l-4 4v-4H4Z"/><path d="M8 10h8M8 13h5"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.5 3 7.8 7 9.5 4-1.7 7-5 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></symbol>
   <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4M12 8v4l3 2"/></symbol>
@@ -292,6 +338,30 @@
       <p class="mono">More from the Long-Stay board</p>
     </div>
     <a href="/#long-stay">See the Long-Stay board <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px"><use href="#i-arrow-right"/></svg></a>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head">
+    <svg class="block-icon"><use href="#i-info"/></svg>
+    <h2 class="block-title">Frequently asked questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">Is it safe to drink tap water in Busan?</h3>
+      <p class="faq-a">Officially, yes, you can drink it straight from the tap.</p>
+      <p class="faq-a">Busan's water authority (부산시 상수도사업본부) tests it monthly with outside experts and keeps contaminant levels at about a tenth of the legal limits.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Then why do locals use water filters?</h3>
+      <p class="faq-a">It's not because the water itself is unsafe. It's because old pipes can shed tiny bits of rust you can't see.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">How can I tell if the water where I'm staying is fine?</h3>
+      <p class="faq-a">In a new building, just drink it.</p>
+      <p class="faq-a">Even in an older building, if the water isn't rust-colored and doesn't smell odd, it's usually fine.</p>
+      <p class="faq-a">Not sure? Drink filtered water.</p>
+    </div>
   </div>
 </section>
 
