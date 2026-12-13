@@ -859,6 +859,7 @@
       <a href="#trip-planner">旅の計画</a>
       <a href="#getting-around">交通・旅のコツ</a>
       <a href="#food-stories">グルメ</a>
+      <a href="#long-stay">長期滞在</a>
       <div class="menu-cities" data-kr-cities></div>
     </nav>
   </div>
@@ -1007,6 +1008,19 @@
       </a>
       </div>
     </div>
+
+    <div class="board-shelf board-shelf--stay">
+      <div class="board-row" data-count="1" id="row-long-stay">
+      <a class="tile tile--cover tile--marigold reveal" id="long-stay" href="/ja/long-stay/">
+        <div class="tile-cover-frame"><img src="/assets/img/inl/a785919b0837.png" alt="長期滞在の掲示板アイコン — カレンダーと家の鍵"></div>
+        <div class="tile-cover-body">
+          <span class="tile-label">0件</span>
+          <h3 class="tile-name">長期滞在</h3>
+          <span class="tile-more">0件すべて見る<svg><use href="#i-arrow-right"/></svg></span>
+        </div>
+      </a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1034,7 +1048,10 @@
         countMoreSelector: '#food-stories .tile-more', countMoreTemplate: '{n}件すべて見る' },
       { key: 'getting-around', jsonUrl: '/data/getting-around-ja.json', label: '交通・旅のコツ', containerSelector: '#row-getting-around', limit: 3,
         countLabelSelector: '#getting-around .tile-label', countLabelTemplate: '{n}件',
-        countMoreSelector: '#getting-around .tile-more', countMoreTemplate: '{n}件すべて見る' }
+        countMoreSelector: '#getting-around .tile-more', countMoreTemplate: '{n}件すべて見る' },
+      { key: 'long-stay', jsonUrl: '/data/long-stay-ja.json', label: '長期滞在', containerSelector: '#row-long-stay', limit: 3,
+        countLabelSelector: '#long-stay .tile-label', countLabelTemplate: '{n}件',
+        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: '{n}件すべて見る' }
     ],
     searchInputId: 'site-search',
     searchPanelId: 'site-search-results',
