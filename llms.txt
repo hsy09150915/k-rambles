@@ -1,6 +1,6 @@
 # K-Rambles
 
-> Busan travel and long-stay information for visitors and foreign residents, checked against official sources (operator websites and official blogs, app-store listings tested by the author, Naver Map and Google Maps for transport, Busan local-government sites). Written by a Korean who has lived in Busan for decades. Available in English, Korean, Vietnamese and Thai. Each article shows its date; fares, schedules and opening details can change.
+> Busan travel and long-stay information for visitors and foreign residents, checked against official sources (operator websites and official blogs, app-store listings tested by the author, Naver Map and Google Maps for transport, Busan local-government sites). Written by a Korean who has lived in Busan for decades. Available in English, Korean, Vietnamese and Thai, with a growing set of articles in Japanese and Traditional Chinese (Taiwan). Each article shows its date; fares, schedules and opening details can change.
 
 - About and method: https://k-rambles.com/about.html
 - Sitemap: https://k-rambles.com/sitemap.xml
@@ -421,3 +421,53 @@
 - [คู่มือเปิดบัญชีธนาคารเกาหลีสำหรับชาวต่างชาติที่พำนักระยะยาว](https://k-rambles.com/th/long-stay/2026-09-20-korea-bank-account-guide-th.html) — 2026-09-20
 - [บัตรประจำตัวคนต่างด้าวเกาหลี (ARC) — เราต้องทำหรือไม่?](https://k-rambles.com/th/long-stay/2026-09-19-korea-arc-foreign-registration-guide-th.html) — 2026-09-19
 - [น้ำประปาปูซาน ดื่มได้จริงหรือไม่?](https://k-rambles.com/th/long-stay/2026-09-02-tap-water-safety-th.html) — 2026-09-02
+
+## Japanese (日本語)
+
+- Category pages: [Trip planning](https://k-rambles.com/ja/trip-planner/), [Getting around Busan](https://k-rambles.com/ja/getting-around/), [Food](https://k-rambles.com/ja/taste/)
+
+### Trip planning
+
+- [釜山東海岸コース：松亭海水浴場、海東龍宮寺、オランデ公園を東海線とバスで](https://k-rambles.com/ja/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-ja.html) — 2026-10-20
+- [釜山・海雲台を1日で歩くルート：冬柏島、海水浴場、ブルーラインパーク、青沙浦](https://k-rambles.com/ja/trip-planner/2026-10-15-busan-haeundae-day-course-ja.html) — 2026-10-15
+- [夜の広安里：ドローンショーの時間、見る場所、行く前に知っておきたいこと](https://k-rambles.com/ja/trip-planner/2026-10-08-gwangalli-night-guide-ja.html) — 2026-10-08
+- [南浦洞と国際市場 — 釜山の旧市街を歩く1日](https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html) — 2026-10-06
+- [韓国の入国申告書とK-ETAの違いは？ 2027年末までの免除延長に対応](https://k-rambles.com/ja/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-ja.html) — 2026-09-19
+- [ヒンヨウル文化村、海にいちばん近い路地 — 営業中のカフェだけを紹介](https://k-rambles.com/ja/trip-planner/2026-09-06-huinnyeoul-culture-village-ja.html) — 2026-09-06
+- [甘川文化村の写真スポットと行く前に知っておきたいこと](https://k-rambles.com/ja/trip-planner/2026-09-02-gamcheon-culture-village-ja.html) — 2026-09-02
+
+### Getting around Busan
+
+- [韓国でGoogleマップは使える？NAVERマップとカカオマップの使い方](https://k-rambles.com/ja/getting-around/2026-09-07-naver-map-app-guide-ja.html) — 2026-09-07
+- [金海空港から海雲台への行き方：3つの方法を比較](https://k-rambles.com/ja/getting-around/2026-09-02-airport-to-haeundae-ja.html) — 2026-09-02
+- [釜山の交通カードガイド：T-moneyの買い方、チャージ、払い戻し、乗り換え割引](https://k-rambles.com/ja/getting-around/2026-09-02-tmoney-explained-ja.html) — 2026-09-02
+
+### Food
+
+- [釜山市民が選んだテジクッパ（豚肉クッパ）20店](https://k-rambles.com/ja/taste/2026-09-23-busan-dwaeji-gukbap-20-ja.html) — 2026-09-23
+- [釜山・チャガルチ市場で刺身（フェ）を食べる方法](https://k-rambles.com/ja/taste/2026-09-04-jagalchi-hoe-guide-ja.html) — 2026-09-04
+
+## Traditional Chinese (繁體中文)
+
+- Category pages: [Trip planning](https://k-rambles.com/zh-tw/trip-planner/), [Getting around Busan](https://k-rambles.com/zh-tw/getting-around/), [Food](https://k-rambles.com/zh-tw/taste/)
+
+### Trip planning
+
+- [釜山東海岸路線：搭東海線和公車遊松亭海水浴場、海東龍宮寺、Orangdae 公園](https://k-rambles.com/zh-tw/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-zh-tw.html) — 2026-10-20
+- [釜山海雲台一日路線：冬柏島、海水浴場、藍線公園、青沙浦](https://k-rambles.com/zh-tw/trip-planner/2026-10-15-busan-haeundae-day-course-zh-tw.html) — 2026-10-15
+- [廣安里夜晚：無人機表演時間、觀賞地點與出發前須知](https://k-rambles.com/zh-tw/trip-planner/2026-10-08-gwangalli-night-guide-zh-tw.html) — 2026-10-08
+- [南浦洞與國際市場——漫步釜山舊城區的一天](https://k-rambles.com/zh-tw/trip-planner/2026-10-04-nampo-gukje-market-guide-zh-tw.html) — 2026-10-06
+- [韓國入境卡和 K-ETA 有什麼不同？已更新免除延長至 2027 年底](https://k-rambles.com/zh-tw/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-zh-tw.html) — 2026-09-19
+- [白淺灘文化村，離海最近的巷弄——只介紹仍在營業的咖啡廳](https://k-rambles.com/zh-tw/trip-planner/2026-09-06-huinnyeoul-culture-village-zh-tw.html) — 2026-09-06
+- [甘川文化村：拍照景點與出發前要知道的事](https://k-rambles.com/zh-tw/trip-planner/2026-09-02-gamcheon-culture-village-zh-tw.html) — 2026-09-02
+
+### Getting around Busan
+
+- [在韓國用 Google 地圖？Naver 地圖與 Kakao 地圖使用教學](https://k-rambles.com/zh-tw/getting-around/2026-09-07-naver-map-app-guide-zh-tw.html) — 2026-09-07
+- [金海機場到海雲台怎麼去：3 種方式比較](https://k-rambles.com/zh-tw/getting-around/2026-09-02-airport-to-haeundae-zh-tw.html) — 2026-09-02
+- [釜山交通卡指南：T-money 在哪買、怎麼儲值、退款與轉乘優惠](https://k-rambles.com/zh-tw/getting-around/2026-09-02-tmoney-explained-zh-tw.html) — 2026-09-02
+
+### Food
+
+- [釜山市民票選的 20 家豬肉湯飯](https://k-rambles.com/zh-tw/taste/2026-09-23-busan-dwaeji-gukbap-20-zh-tw.html) — 2026-09-23
+- [釜山札嘎其市場生魚片怎麼吃](https://k-rambles.com/zh-tw/taste/2026-09-04-jagalchi-hoe-guide-zh-tw.html) — 2026-09-04

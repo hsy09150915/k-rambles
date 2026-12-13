@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ja">
+<!--
+  출처 (2026-10-04 확인)
+  40계단 문화관(입장료 무료, 5층 상설전시, 2003 개관): 부산 중구청 https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000208001001000&link=success&cpath=%2Ftour / 관람시간(화~금 10-18, 토·일 10-17, 월요일·국경일·명절 휴관): https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000208001002000 / 주소(동광길 49)·지하철(중앙역 13·15번 출구 도보 약 5분): 중구청 찾아오시는 길 https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000208001004000 (같은 중구청의 다른 페이지에는 중구로 120으로 표기, 한국관광공사 데이터는 동광길 49)
+  원도심 한나절 코스(40계단→근현대역사관→용두산→영도대교→자갈치→BIFF / 국제시장→깡통시장→보수동→영주동 모노레일→박기종기념관→스카이아이): 부산 중구청 https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000202002002002
+  부산타워(120m, 10:00~22:00, 발권 21:30 마감, 연중무휴, 용두산길 37-30): 한국관광공사 https://access.visitkorea.or.kr/ms/detail.do?cotId=856837d8-4d1c-4e0b-8d9e-c9da47474fa7 / 요금(성인 12,000·어린이·경로 9,000)·미디어쇼(10분 간격): 2026-08-24 언론 보도 https://www.news-wa.com/article/travel/tour-korea/2026/08/24/20260824500009 (요금은 현행 확인 필요)
+  용두산공원(24시간 개방·무료·남포역 도보 5~10분·이순신 동상·꽃시계): 여행 정보 사이트 https://triple.guide/attractions/8240dcdc-9de7-4d88-9e64-e7e1d99b9792 (비짓부산 공식 페이지는 접근 차단으로 직접 확인 못함)
+  국제시장(광복 후 형성·6·25 후 미군 물자·도떼기시장·2014 영화 배경): 위키백과 https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5 / 구제골목·먹거리 골목: 호텔스닷컴 안내 https://kr.hotels.com/go/south-korea/busan-international-market (영업시간이 자료별로 상이[9:30~19:30, 9:00~20:00]해 본문에서 제외)
+  부평깡통시장(부평1길 48, 이름 유래=6·25 후 통조림, 2013 국내 상설 야시장 1호, 19:30 시작, 자갈치역 3번 출구 도보 약 10분): 바다온 https://www.badaon.or.kr/seantour_map/travel/destination/detail.do?destId=FCID110814 / 한국관광공사 https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=6a03691f-1451-46e1-b307-8006d614d905 / 여행 정보 https://koreatravellist.com/ko/places/bupyeong-kkangtong-market (야시장 종료 시각 23:30·24:00 상이해 본문에서 제외, 현금 준비 안내는 여행 정보 사이트 기준)
+  40계단(180m, 일제강점기 조성, 1953 대화재 후 재조성, 조형물[아코디언 악사·물동이 인 어머니·지게 짐꾼]): 국민일보 2026-07-03 https://www.kmib.co.kr/article/view.asp?arcid=1782897286&code=11131418&sid1=soc / 헤어진 가족과 "영도다리에서 만나자" 약속·40계단에서 영도다리가 보였음·피난민이 계단에 앉아 낮에는 다리·밤에는 항구 불빛을 보며 향수를 달램: 한교닷컴 https://hangyo.com/news/article.html?no=55854 (단일 출처, "~고 한다" 전언) / 임시 수도·인구 증가: 일반 역사 상식
+  BIFF광장 영화 발상지 근거(1914 상설관, 1924 조선키네마, 1998 손도장, 2020 부산미래유산): 부산미래유산 https://www.welfarehello.com/community/hometownNews/f1c61e7f-1d24-432b-81d8-d2eac228d92f / 먹거리·방문 시간대: https://mileasia.com/korea/biff-square/
+  영화 국제시장 꽃분이네(촬영 점포 영신상회, 개봉 후 방문객 2~3배): 한국일보 2014·2015 보도, 아시아경제 2015-02 (현재도 운영 중: 사용자 확인 2026-10-06, 주소 신창동4가 40-5)
+  깡통시장 이름 유래 두 설(통조림/베트남전 군용식량 깡통): 부산미래유산·KNN 보도 https://news.knn.co.kr/news/article_sns/1465 / 노점 메뉴: 트립닷컴 2026 안내 https://kr.trip.com/moments/poi-bupyeong-kkangtong-market-62012626/ , https://caruna.co.kr/bupyeong-kkangtong-night-market/ , 국민일보 2014-07-05 (다문화 노점 케밥·짜요; 현재 구성 미확인) / 최신 방문객 통계 미확인
+  보수동 책방골목 현황(약 20곳, 방문객 감소, 외국인 관광객 소수): 시빅뉴스 https://www.civicnews.com/news/articleView.html?idxno=37880 (기사 날짜 미확인) / 책방골목문화관·벽화골목·할인율: 한국관광공사 https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=e410927d-57d0-469d-8bf9-92ebdff284a3
+  BIFF광장(부산국제영화제 1996, 핸드프린팅, 부산극장): 호텔스닷컴 안내 https://kr.hotels.com/go/south-korea/busan-biff-square (씨앗호떡 설명은 일반 정보)
+  보수동 책방골목(피란학교·미군 물자 상자 헌책·전성기 약 70곳): KNN 보도 https://news.knn.co.kr/news/article_sns/1406 (현재 서점 수·영업시간 현행 확인 필요)
+  부산근현대역사관 별관(1929 건립 서양식 근대건축물·일제강점기 동양척식주식회사 부산지점·광복 후 약 50년 부산 미국문화원·1999 반환·2023-03-01 별관 개관·1층 부산 근현대사 도서 1만여 권·2층 건물 역사 전시): 뉴스서울 https://newsseoul.co.kr/news/view/1065568808421719 / 관람시간(화~일 09:00~18:00, 월요일 휴관)·무료: 여행 안내 사이트·나무위키 기준(공식 확인 못함, 현행 확인 필요) / 본관(옛 한국은행 부산본부, 2024-01 개관, 지하 금고 전시관, 1층 카페): 언론 보도(건립 연대 1960년대는 확인 필요) / 별관 카페 '까사부사노' 운영 중(사용자 확인 2026-10-06)
+  영도대교(1934-11-23 개통, 도개 1966 중단·2013 복원): 서울신문 2013-11-27 https://m.seoul.co.kr/news/2013/11/27/20131127800082 / 정기 도개(매주 토요일 14:00~14:15, 악천후 취소): 네이버 안내(사용자 확인 2026-10-06)·KTV 2024-07-15 보도(악천후 취소) / 2026년 8월 매주 토요일 20:00 야간 도개 행사(5회): 트위그24 https://www.twig24.com/news/local_bs/2026/07/29/20260729500143 , 세계일보 https://www.segye.com/newsView/20260729503386
+  사진: 공공누리 제1유형(사용자 제공 4점: 히어로 국제시장 골목, 썸네일 국제시장 입구, 40계단 문화관 전시실, 카페 까사부사노 — 원출처 표기 확인 필요)
+  BIFF광장 근처 카페(신창동커피 남포점 신창동1가 13-5·후기 많고 베이커리 다양, 마담 마담 광복동3가 5-6·인테리어): 사용자 제공 정보(2026-10-06), 본문에 광고 아님 명시
+  코스 순서: 중구청 원도심 코스 두 가지(40계단→근현대역사관→…, 국제시장→깡통시장→보수동)를 참고, 카페·영도대교 포함 동선은 자체 구성
+  40계단 아카이브 설명("6.25 전쟁 때 헤어진 가족의 상봉 장소", 원래 계단은 1953 대화재로 소실·남쪽 약 25m 지점에 현재 계단, 주소 대청로135번길 13): 부산관광아카이브 https://archive.visitbusan.net/dataSearch/view.nm?dataSid=METADATA004422&menuCd=36 (본문 지도 링크는 사용자 제공 주소 중앙동4가 38-1 사용)
+  BIFF 현재 상영·행사: 2011 제16회부터 영화의전당(센텀시티) 중심, 남포동은 전야제·커뮤니티비프 지속: 다음 뉴스 2025-08-30 https://v.daum.net/v/20250830150023373?f=p / 1996 첫 회 남포동 극장가·현재 해운대·남포동 일부 극장 상영: 부산헵스 https://busanhaps.com/entertainment/busan-film-festival/ / 2024 제29회 상영관(CGV센텀시티·롯데시네마 센텀시티·영화진흥위원회 표준시사실·메가박스 부산극장 등)·아시아콘텐츠&필름마켓 벡스코(2024-10-05~08): 세이하이코리안 https://sayhikorean.com/ (2026 상영관은 공식 사이트 확인 필요) / 영문 공식 사이트 https://www.biff.kr/eng/
+  영화 국제시장 외국어 소개(번역판에서 사용): EN https://www.korea.net/NewsFocus/Culture/view?articleId=124187 ("Ode to My Father" portrays Korea's recent past, 2014-12-26) / VI https://vietnamese.korea.net/NewsFocus/Culture/view?articleId=124966 (Bộ phim 'Ode to My Father', 2015-01-16) / TH 링크 없음 → 태국어판은 줄거리 2~3줄 추가
+  사진 출처(부산관광아카이브, 공공누리 제1유형): 40계단 악사 동상(써머트리·이음미디어, 2019)·부산근현대역사관 전경(하이픈그룹·부산관광공사, 대청로 112)·보수동 책방골목(시민사진기자 권기학, 부산광역시, 2018)·부평깡통시장(써머트리, 2020)·국제시장 전경(하이픈그룹·부산관광공사) / BIFF광장 거리·손도장: 사용자 제공(공공누리 제1유형, 원출처 확인 필요)
+  2026-11-24 수정: 영도대교 도개 2026-10-10부터 설비 문제로 중단(영도구 공지 2026-10-08, 연합뉴스 2026-11-04, 부산일보 2026-11-23 시운전 예정·정기 재개 추후 공지) / BIFF 2025 9월 개최→"가을" / 2026 제31회 상영관 센텀시티, 남포동 메가박스 부산극장 커뮤니티비프(BIFF 2026 결과보고) / 보수동책방골목문화관 북카페 없음·위층 작은 도서관·화~일 10:00~18:00 월 휴관(중구청 2026-04-09) / 까사부사노 본관(대청로 112) 1층 / 출처 없는 40계단 길이·지번, 미래유산 지정 연도, 부산타워 영상 간격 삭제
+-->
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>南浦洞と国際市場 — 釜山の旧市街を歩く1日 | K-Rambles</title>
+<link rel="canonical" href="https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html">
+<link rel="alternate" hreflang="ko" href="https://k-rambles.com/ko/trip-planner/2026-10-04-nampo-gukje-market-guide-ko.html">
+<link rel="alternate" hreflang="en" href="https://k-rambles.com/trip-planner/2026-10-04-nampo-gukje-market-guide-en.html">
+<link rel="alternate" hreflang="ja" href="https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html">
+<link rel="alternate" hreflang="zh-TW" href="https://k-rambles.com/zh-tw/trip-planner/2026-10-04-nampo-gukje-market-guide-zh-tw.html">
+<link rel="alternate" hreflang="vi" href="https://k-rambles.com/vi/trip-planner/2026-10-04-nampo-gukje-market-guide-vi.html">
+<link rel="alternate" hreflang="th" href="https://k-rambles.com/th/trip-planner/2026-10-04-nampo-gukje-market-guide-th.html">
+<link rel="alternate" hreflang="x-default" href="https://k-rambles.com/trip-planner/2026-10-04-nampo-gukje-market-guide-en.html">
+<meta name="description" content="釜山の旧市街を歩くルート：南浦洞、国際市場、富平カントン市場、龍頭山公園、宝水洞の本屋通り、1929年建築の釜山近現代歴史館 別館、影島大橋、ひと休みのカフェ。場所、営業時間、おすすめルート。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="K-Rambles">
+<meta property="og:title" content="南浦洞と国際市場 — 釜山の旧市街を歩く1日">
+<meta property="og:description" content="釜山の旧市街を歩くルート：南浦洞、国際市場、富平カントン市場、龍頭山公園、宝水洞の本屋通り、1929年建築の釜山近現代歴史館 別館、影島大橋、ひと休みのカフェ。場所、営業時間、おすすめルート。">
+<meta property="og:url" content="https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html">
+<meta property="og:image" content="https://k-rambles.com/assets/thumbs/trip-planner/nampo-gukje-market-guide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="南浦洞と国際市場 — 釜山の旧市街を歩く1日">
+<meta name="twitter:description" content="釜山の旧市街を歩くルート：南浦洞、国際市場、富平カントン市場、龍頭山公園、宝水洞の本屋通り、1929年建築の釜山近現代歴史館 別館、影島大橋、ひと休みのカフェ。場所、営業時間、おすすめルート。">
+<meta name="twitter:image" content="https://k-rambles.com/assets/thumbs/trip-planner/nampo-gukje-market-guide.jpg">
+<script type="application/ld+json" id="krambles-jsonld">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html#article",
+      "headline": "南浦洞と国際市場 — 釜山の旧市街を歩く1日",
+      "description": "釜山の旧市街を歩くルート：南浦洞、国際市場、富平カントン市場、龍頭山公園、宝水洞の本屋通り、1929年建築の釜山近現代歴史館 別館、影島大橋、ひと休みのカフェ。場所、営業時間、おすすめルート。",
+      "inLanguage": "ja",
+      "url": "https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "K-Rambles",
+        "url": "https://k-rambles.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "K-Rambles",
+        "url": "https://k-rambles.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://k-rambles.com/apple-touch-icon.png"
+        }
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "K-Rambles",
+        "url": "https://k-rambles.com/"
+      },
+      "datePublished": "2026-10-04",
+      "dateModified": "2026-11-24",
+      "image": [
+        "https://k-rambles.com/assets/thumbs/trip-planner/nampo-gukje-market-guide.jpg"
+      ],
+      "articleSection": "旅の計画"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "K-Rambles",
+          "item": "https://k-rambles.com/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "旅の計画",
+          "item": "https://k-rambles.com/ja/trip-planner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "南浦洞と国際市場 — 釜山の旧市街を歩く1日",
+          "item": "https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
+
+  :root {
+    --paper: #e7ebf0;
+    --paper-raised: #f3f5f8;
+    --ink: #1f232a;
+    --ink-soft: #4d5563;
+    --coral: #d9532a;
+    --coral-ink: #9c3b1c;
+    --navy: #1b2a4a;
+    --navy-ink: #26406e;
+    --marigold: #c8891f;
+    --marigold-ink: #8a5c10;
+    --line: rgba(31, 35, 42, 0.16);
+    --line-strong: rgba(31, 35, 42, 0.3);
+    --card-shadow: 0 18px 34px -20px rgba(20, 24, 30, 0.4);
+    --ok: #1a7a3d;
+    --no: #b3261e;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161b22; --paper-raised: #1d232c; --ink: #eef1f6; --ink-soft: #b7bfcc;
+      --coral: #ef7448; --coral-ink: #ffb497; --navy: #9fb4e0; --navy-ink: #cfdcf5; --marigold: #e8b24b; --marigold-ink: #ffcf7d;
+      --line: rgba(238,241,246,0.16); --line-strong: rgba(238,241,246,0.3);
+      --card-shadow: 0 18px 34px -18px rgba(0,0,0,0.65);
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161b22; --paper-raised: #1d232c; --ink: #eef1f6; --ink-soft: #b7bfcc;
+    --coral: #ef7448; --coral-ink: #ffb497; --navy: #9fb4e0; --navy-ink: #cfdcf5; --marigold: #e8b24b; --marigold-ink: #ffcf7d;
+    --line: rgba(238,241,246,0.16); --line-strong: rgba(238,241,246,0.3);
+    --card-shadow: 0 18px 34px -18px rgba(0,0,0,0.65);
+  }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Work Sans", ui-sans-serif, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word; }
+
+  html { font-size: 100%; }
+  html[data-fs="xs"] { font-size: 85%; }
+  html[data-fs="sm"] { font-size: 92.5%; }
+  html[data-fs="lg"] { font-size: 115%; }
+  html[data-fs="xl"] { font-size: 135%; }
+  .font-size-ctrl { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 100px; padding: 4px 8px; }
+  .fs-labels { display: inline-flex; align-items: baseline; gap: 3px; }
+  .fs-label { font-family: "Work Sans", sans-serif; font-weight: 600; color: var(--ink-soft); line-height: 1; user-select: none; }
+  .fs-label-sm { font-size: 0.68rem; }
+  .fs-label-lg { font-size: 1.15rem; }
+  .fs-step { appearance: none; border: none; background: none; cursor: pointer; color: var(--ink-soft); font-family: "Work Sans", sans-serif; font-weight: 700; font-size: 1.35rem; line-height: 1; width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; flex-shrink: 0; }
+  .fs-step:hover:not(:disabled) { background: var(--line); color: var(--ink); }
+  .fs-step:disabled { opacity: 0.32; cursor: default; }
+  a { color: inherit; }
+  .mono { font-family: "Space Mono", ui-monospace, "SF Mono", monospace; }
+
+  header.site { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 20px; padding: 26px 28px; max-width: 820px; margin: 0 auto; }
+  .header-right { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 10px 16px; }
+  .logo { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.2rem; text-decoration: none; white-space: nowrap; }
+  .logo span { color: var(--coral); }
+  .back-link { font-family: "Space Mono", monospace; font-size: 0.78rem; letter-spacing: 0.03em; text-decoration: none; color: var(--ink-soft); display: inline-flex; flex-direction: column; align-items: flex-start; gap: 2px; line-height: 1; white-space: nowrap; }
+  .back-link svg { width: 12px; height: 12px; }
+  .back-link:hover { color: var(--navy-ink); }
+  .lang-switch { display: flex; align-items: center; gap: 6px; font-family: "Space Mono", monospace; font-size: 0.76rem; letter-spacing: 0.03em; }
+  .lang-switch a, .lang-switch span.current { text-decoration: none; padding: 3px 8px; border-radius: 6px; }
+  .lang-switch a { color: var(--ink-soft); }
+  .lang-switch a:hover { color: var(--ink); }
+  .lang-switch span.current { color: var(--ink); font-weight: 700; border: 1px solid var(--line); }
+
+  .art-hero { padding: 10px 28px 24px; max-width: 820px; margin: 0 auto; }
+  .stamp { display: inline-flex; align-items: center; gap: 9px; font-family: "Space Mono", monospace; font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--coral-ink); border: 1.5px dashed var(--coral); border-radius: 999px; padding: 6px 14px 6px 11px; transform: rotate(-1.5deg); }
+  .stamp::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--coral); display: inline-block; }
+
+  .hero-top { display: flex; align-items: center; gap: 16px; margin: 22px 0 24px; }
+  .hero-icon { width: 40px; height: 40px; stroke: var(--coral-ink); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+  h1.art-title { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: clamp(1.9rem, 4.6vw, 2.7rem); line-height: 1.28; letter-spacing: -0.01em; margin: 0 0 14px; text-wrap: balance; }
+  p.dek { font-size: 1.08rem; color: var(--ink-soft); max-width: 58ch; margin: 0; }
+
+  .updated-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 0.92rem; color: var(--ink-soft); margin: 16px 0 0; }
+  .updated-icon { width: 17px; height: 17px; stroke: var(--coral-ink); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+  section.block { max-width: 820px; margin: 0 auto; padding: 6px 28px 30px; }
+  section.block.section-gap { padding-top: 30px; }
+
+  .block-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .block-icon { width: 22px; height: 22px; stroke: var(--coral-ink); fill: none; stroke-width: 1.7; flex-shrink: 0; }
+  .block-title { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.3rem; margin: 0; }
+
+  p.body-text { margin: 0 0 14px; }
+  ul.plain-list { list-style: disc; margin: 0 0 14px; padding-left: 1.2em; }
+  ul.plain-list li + li { margin-top: 12px; }
+
+  .callout { background: var(--paper-raised); border: 1px solid var(--line); border-left: 3px solid var(--marigold); border-radius: 12px; padding: 18px 20px; margin: 16px 0 0; box-shadow: var(--card-shadow); }
+  .callout-head { display: flex; align-items: center; gap: 8px; font-weight: 700; margin-bottom: 8px; }
+  .callout-head svg { width: 18px; height: 18px; stroke: var(--marigold-ink); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .callout p { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
+  .callout p + p { margin-top: 8px; }
+  .callout strong.warn { color: var(--coral-ink); }
+
+  .shop-card { background: var(--paper-raised); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 16px 0; box-shadow: var(--card-shadow); }
+  .shop-card h3 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.05rem; margin: 0 0 8px; }
+  .shop-card p { margin: 4px 0; font-size: 0.92rem; color: var(--ink-soft); }
+  .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .photo-card { margin: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--paper-raised); }
+  .photo-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .photo-card figcaption { padding: 10px 12px; font-size: .78rem; color: var(--ink-soft); line-height: 1.45; }
+
+  .official-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0; }
+  .official-link { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink); background: var(--paper-raised); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-size: 0.86rem; }
+  .official-link:hover { border-color: var(--coral); color: var(--coral-ink); }
+  .official-link svg { width: 14px; height: 14px; stroke: var(--ink-soft); fill: none; stroke-width: 2; }
+
+  .activity-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .activity-card { background: var(--paper-raised); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .activity-card strong { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 0.8rem; letter-spacing: 0.04em; color: var(--coral-ink); margin-bottom: 6px; }
+  .activity-card p { margin: 0; font-size: 0.88rem; color: var(--ink-soft); }
+  @media (max-width: 640px) { .activity-grid { grid-template-columns: 1fr; } }
+
+  .keyword-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+  .keyword-link { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink); background: var(--paper-raised); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-size: 0.88rem; }
+  .keyword-link:hover { border-color: var(--coral); color: var(--coral-ink); }
+  .keyword-link svg { width: 14px; height: 14px; stroke: var(--ink-soft); fill: none; stroke-width: 2; }
+
+  .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 700; font-size: 0.95rem; padding: 12px 20px; border-radius: 999px; }
+  .btn.primary { background: var(--coral); color: #fff5ee; box-shadow: var(--card-shadow); }
+  .btn.primary:hover { background: var(--coral-ink); }
+  .btn svg { width: 16px; height: 16px; }
+  .affiliate-note { font-size: .78rem; color: var(--ink-soft); }
+
+  footer.site { border-top: 1px solid var(--line); padding: 24px 28px 40px; }
+  .footer-inner { max-width: 820px; margin: 0 auto; }
+  .footer-inner .mono { font-size: 0.76rem; color: var(--ink-soft); }
+
+  .scroll-top { position: fixed; right: 20px; bottom: 20px; width: 46px; height: 46px; border-radius: 50%; background: var(--coral); color: #fff5ee; display: flex; align-items: center; justify-content: center; box-shadow: var(--card-shadow); border: none; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.15s ease; z-index: 40; }
+  .scroll-top.visible { opacity: 1; pointer-events: auto; }
+  .scroll-top:hover { transform: translateY(-3px); background: var(--coral-ink); }
+  .scroll-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  @media (prefers-reduced-motion: reduce) { .scroll-top { transition: none; } }
+
+  section.block > * + *, .shop-card > * + * { margin-top: 18px; }
+
+  @media (max-width: 400px) {
+    header.site { padding: 18px 16px; flex-wrap: wrap; row-gap: 10px; }
+    .logo { font-size: 1.02rem; }
+    .header-right { gap: 10px; flex-wrap: wrap; }
+    .art-hero, section.block { padding-left: 16px; padding-right: 16px; }
+  }
+  @media (max-width: 340px) {
+    .logo { font-size: 0.9rem; }
+    .font-size-ctrl { padding: 3px 6px; gap: 5px; }
+  }
+  @media (max-width: 560px) { .photo-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) {
+    table.data-table { display: block; background: transparent; }
+    table.data-table thead { display: none; }
+    table.data-table tbody { display: block; }
+    table.data-table tr { display: block; padding: 14px 16px; margin-bottom: 12px; border: 2px solid var(--line-strong); border-radius: 0; background: var(--paper-raised); }
+    table.data-table tr:last-child { margin-bottom: 0; }
+    table.data-table td { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
+    table.data-table td:first-child { padding-left: 0; }
+    table.data-table td:last-child { padding-right: 0; border-bottom: none; }
+    table.data-table td::before { content: attr(data-label); display: block; font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; color: var(--ink-soft); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 4px; }
+  }
+  @media (min-width: 641px) {
+    table.data-table.bordered { border: 2px solid var(--line-strong); }
+    table.data-table.bordered th, table.data-table.bordered td { border: 1px solid var(--line-strong); }
+    table.data-table.bordered td:first-child { white-space: nowrap; }
+  }
+  .shop-card .loc-sub { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line-strong); }
+  .shop-card .loc-sub > * + * { margin-top: 18px; }
+  .btn svg { stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  @media (max-width: 640px) {
+    table.data-table tr { border: 0; border-bottom: 1px solid var(--line-strong); background: transparent; padding: 14px 0; margin-bottom: 0; }
+    table.data-table td { border-bottom: 0; }
+  }
+  @media (min-width: 641px) {
+    table.data-table.bordered { border: 0; border-collapse: collapse; border-spacing: 0; }
+    table.data-table.bordered th, table.data-table.bordered td { border: 0; border-bottom: 1px solid var(--line-strong); }
+  }
+  section.block > .callout + *, section.block > table.data-table + *, section.block > .shop-card + * { margin-top: 30px; }
+  .hero-photo-wrap { max-width: 860px; margin: 20px auto 0; padding: 0 28px; }
+  .hero-photo { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 16px; box-shadow: var(--card-shadow); }
+  p.photo-caption { max-width: 66ch; font-size: 0.84rem; color: var(--ink-soft); margin: 10px auto 0; line-height: 1.5; }
+  p.photo-caption strong { color: var(--ink); }
+  .inset-photo-wrap { margin: 18px 0; }
+  .inset-photo { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--card-shadow); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 8v.01"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.8h17M8 2.5v5M16 2.5v5"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 6.5v14L9 18l6 2.5 6-2.5v-14L15 6.5 9 4Z"/><path d="M9 4v14M15 6.5v14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M9.5 14.5 14.5 9.5"/><path d="M8.3 11.7l-1.6 1.6a3 3 0 0 0 4.2 4.2l1.6-1.6"/><path d="M15.7 12.3l1.6-1.6a3 3 0 0 0-4.2-4.2l-1.6 1.6"/></symbol>
+</svg>
+
+<header class="site">
+  <a class="logo" href="/ja/">K-<span>Rambles</span></a>
+  <div class="header-right">
+    <a class="back-link" href="/ja/trip-planner/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      一覧へ
+    </a>
+    <div class="font-size-ctrl" role="group" aria-label="文字サイズ">
+      <button type="button" class="fs-step" data-action="dec" aria-label="文字を小さく">−</button>
+      <span class="fs-labels" aria-hidden="true"><span class="fs-label fs-label-sm">A</span><span class="fs-label fs-label-lg">A</span></span>
+      <button type="button" class="fs-step" data-action="inc" aria-label="文字を大きく">+</button>
+    </div>
+    <div class="lang-switch" aria-label="言語" data-key="trip-planner/2026-10-04-nampo-gukje-market-guide-en"></div>
+  </div>
+</header>
+
+<div class="art-hero">
+  <div class="hero-top">
+    <span class="stamp">旅の計画</span>
+    <svg class="hero-icon"><use href="#i-map"/></svg>
+  </div>
+  <h1 class="art-title">南浦洞と国際市場 — 釜山の旧市街を歩く1日</h1>
+  <p class="dek">戦争のときに避難民が市場を作った街を、ぐるっと歩きます。途中には日本統治時代の建物や、ひと休みできるカフェもあります。</p>
+  <p class="updated-badge"><svg class="updated-icon"><use href="#i-calendar"/></svg>2026年11月24日更新。営業時間と料金は、行く前に公式の情報でもう一度確認してください。</p>
+</div>
+
+<div class="hero-photo-wrap">
+  <img class="hero-photo" src="/assets/img/inl/3f5c45c92a5a.jpg" alt="古い看板と低い店が続く国際市場の中の路地">
+  <p class="photo-caption"><strong>国際市場の中の路地</strong>　古い看板と低い店が続きます。写真: 韓国の公共写真</p>
+</div>
+
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-info"/></svg><h2 class="block-title">まず知っておきたいこと：ここは「市場の物語」の街</h2></div>
+  <p class="body-text">南浦洞一帯は有名な写真スポットではなく、<strong>市場と路地が積み重なってできた街</strong>です。朝鮮戦争のとき、全国から釜山に押し寄せた避難民が生きるために商売を始め、そこから市場と路地が生まれました。<br><br><strong>この街を歩く理由</strong>は、釜山の人の暮らしが今もそのまま残っているからです。海雲台など釜山の東側は近年大きく開発され、建物が新しくきれいです。一方、西側の旧市街には古い都市の空気がたくさん残っています。古い建物があちこちにあり、市場や小さな路地に入るとすぐに釜山の人のふだんの暮らしが見えます。過去と今の暮らしの両方を感じられる場所です。華やかな景色より、<strong>古い建物とふだんの暮らし</strong>を見に行く場所です。<br><br>だから、どの場所にも「なんでここにこれが？」という話があります。この記事ではその話をたどる順番に並べ、途中に<strong>日本統治時代の建物</strong>（釜山近現代歴史館 別館、影島大橋）と<strong>ひと休みのカフェ</strong>をはさみました。</p>
+</section>
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">1. 40階段 — 避難民が家族を待った場所</h2></div>
+  <p class="body-text">40階段（40계단）は中央洞と東光洞をつなぐ階段の道です。日本統治時代に山を削り海を埋め立てて作られました。今の階段は、もとの階段が1953年の大火で失われたあと、今の場所に作り直されたものです。<br><br>写真を撮りに行く場所ではありません。<strong>朝鮮戦争のときに釜山に押し寄せた避難民の暮らし</strong>を知る場所です。1950年に戦争が始まると釜山は臨時首都になり、各地から人が集まって人口が急に増えました。その人たちが市場と路地を作り、今の釜山の旧市街の始まりになりました。<br><br>この階段には悲しい話があります。北やソウルから逃げてくる途中で家族とはぐれた避難民は、「<strong>影島大橋で会おう</strong>」とあいまいに約束しました。日時を決められなかったので、影島大橋のまわりを行き来したり、橋が見える場所に立ったりして家族を待ちました。戦争のころはこの40階段から影島大橋が見えたと言われています。避難民は階段に座り、昼は橋を眺めてつらさをまぎらわせ、夜は釜山港に停泊する船の明かりを見て故郷を思いました。<br><br>階段のまわりには、当時の街の様子を再現した彫刻があります（アコーディオンを弾く人、水桶を頭にのせて子どもを背負う母親、背負子（チゲ）をかついだ荷運びの人）。<br><br>すぐ隣に<strong>40階段文化館</strong>（40계단 문화관）があり、<strong>入場無料</strong>です。5階の常設展示室では、1950年代の避難民の苦しい暮らしや、住まいと生活の文化を伝える写真や道具を展示していて、映像室もあります。<br><br>見学時間：火〜金 10:00〜18:00、土日 10:00〜17:00。</p>
+
+  <div class="callout">
+    <p><strong>40階段文化館は月曜（祝日、旧正月、秋夕も）休館です。</strong></p>
+  </div>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/4c36b794e2c5.jpg" alt="40階段文化館の展示室にある避難民の暮らしの展示。軍用テントと、1952年の宝水川沿いの避難民のバラックの写真">
+    <p class="photo-caption"><strong>40階段文化館の展示室</strong>　軍用テントと1952年の宝水川沿いのバラックの写真が避難民の暮らしを伝えます。写真: 韓国の公共写真</p>
+  </div>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/503a2a67e4a8.jpg" alt="階段の横のベンチに座るアコーディオン奏者の像がある40階段">
+    <p class="photo-caption"><strong>40階段のアコーディオン奏者の像</strong>　階段のまわりにはこうした彫刻があります。写真: 釜山観光アーカイブ（부산관광아카이브）</p>
+  </div>
+
+  <div class="callout">
+    <div class="callout-head"><svg><use href="#i-info"/></svg>こんな人に向いています</div>
+    <p>華やかな景色や写真スポットを期待すると、少しがっかりするかもしれません。朝鮮戦争、避難民の暮らし、釜山が今のように大きくなった理由に興味がある人に向いています。こうした話にあまり興味がなければ、ここは飛ばして次の場所へ進んでください。</p>
+  </div>
+  <div class="shop-card">
+    <h3>場所</h3>
+    <p><strong>40階段文化館の住所</strong>　釜山 中区 東光キル49（東光洞）</p>
+    <p>地下鉄1号線<strong>中央</strong>駅13番か15番出口から徒歩約5分</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/40%EA%B3%84%EB%8B%A8%20%EB%AC%B8%ED%99%94%EA%B4%80" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ — 文化館</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=40%EA%B3%84%EB%8B%A8%20%EB%AC%B8%ED%99%94%EA%B4%80" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ — 文化館</a>
+    </div>
+    <div class="loc-sub">
+      <p><strong>40階段</strong>　文化館とは場所が違います</p>
+      <div class="official-links">
+        <a class="official-link" href="https://map.naver.com/p/search/40%EA%B3%84%EB%8B%A8" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ — 40階段</a>
+        <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=40%EA%B3%84%EB%8B%A8" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ — 40階段</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">2. 釜山近現代歴史館 別館 — 1929年建築の旧東洋拓殖株式会社</h2></div>
+  <p class="body-text">40階段の次は、大庁洞にある<strong>日本統治時代の建物</strong>です。釜山近現代歴史館 別館（부산근현대역사관 별관）は<strong>1929年に建てられた西洋式の近代建築</strong>で、日本統治時代には東洋拓殖株式会社（동양척식주식회사）の釜山支店でした。朝鮮の土地と資源を奪うために日本が作った会社です。<br><br>解放後は約50年間、釜山アメリカ文化院として使われ、1999年に韓国に返還されて近代歴史館になりました。2023年3月、今の別館という名前で再オープンしました。中区が紹介する旧市街のルートでも、40階段のすぐ次に入っています。<br><br>中の1階は釜山の近現代史の本や資料1万冊以上がある閲覧スペース、2階は建物の歴史と構造を紹介する小さな展示室です。資料はほとんど韓国語なので、外国人旅行者には少し物足りないかもしれません。それでも、土地と資源を奪うための会社の支店、解放後のアメリカ文化院、そして今は釜山の歴史を伝える場所と、<strong>韓国の近代史がひとつの建物に重なっている場所</strong>です。建物のまわりを歩きながら、その歴史の流れを感じてみてください。<br><br>入場無料、火〜日 9:00〜18:00。この時間は観光情報サイトによるものなので、行く前にもう一度確認してください。</p>
+
+  <div class="callout">
+    <p><strong>別館は月曜休館です。</strong></p>
+  </div>
+
+  <div class="callout">
+    <div class="callout-head"><svg><use href="#i-info"/></svg>ひと休み — 歴史館のカフェ「カサブサノ」</div>
+    <p>すぐ隣、本館1階にカフェ<strong>カサブサノ（까사부사노）</strong>があります。近代建築のすぐそばで、コーヒーを飲みながらひと休みできます。</p>
+  </div>
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/f4acd135c8f9.jpg" alt="アーチ形の木の棚と緑のあるカフェ「カサブサノ」の店内">
+    <p class="photo-caption"><strong>カフェ「カサブサノ」</strong>　アーチ形の棚と緑のある店内。写真: 韓国の公共写真</p>
+  </div>
+
+  <p class="body-text">同じく大庁洞にある<strong>本館</strong>は、旧韓国銀行釜山本部（한국은행 부산본부）の建物を改装して2024年1月にオープンしました。1960年代の建物なので日本統治時代の建築ではありませんが、地下の旧金庫が展示室として使われています。</p>
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/bda73757fa94.jpg" alt="青空の下のベージュ色の石造りの建物、釜山近現代歴史館の全景">
+    <p class="photo-caption"><strong>釜山近現代歴史館の全景</strong>（大庁路112）。写真: 釜山観光アーカイブ（부산관광아카이브）</p>
+  </div>
+  <div class="shop-card">
+    <h3>場所</h3>
+    <p><strong>別館の住所</strong>　釜山 中区 大庁路104（大庁洞2街）</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EA%B7%BC%ED%98%84%EB%8C%80%EC%97%AD%EC%82%AC%EA%B4%80%20%EB%B3%84%EA%B4%80" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%80%EC%82%B0%EA%B7%BC%ED%98%84%EB%8C%80%EC%97%AD%EC%82%AC%EA%B4%80%20%EB%B3%84%EA%B4%80" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ</a>
+      <a class="official-link" href="https://www.busan.go.kr/mmch_eng/index" target="_blank" rel="noopener"><svg><use href="#i-arrow-right"/></svg>歴史館の英語サイト</a>
+    </div>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">3. 宝水洞の本屋通り — 読むより見に行く場所</h2></div>
+  <p class="body-text">朝鮮戦争のころ、この近くに避難民の子どものための学校ができ、生徒が集まりました。そのころ米軍の軍需物資の箱から出てきた本を売り始めたのが、宝水洞本屋通り（보수동 책방골목）の始まりです。最盛期には本屋が約70軒ありました。<br><br><strong>外国人にとっては、読むより見に行く場所です。</strong>本はほとんど韓国語です。そのかわり、昔の漫画、児童書、教科書などの古本がどの棚にもぎっしり積まれていて、古本は40〜70%、新刊は約10%安いそうです。古い看板、本のにおい、階段沿いに壁画のある路地、写真映えする場所もあります。<br><br>路地の入口には<strong>宝水洞本屋通り文化館</strong>（보수동책방골목문화관）があり、階ごとに通りの歴史を紹介していて、上の階には小さな図書館もあります。火〜日 10:00〜18:00、月曜休館です。<br><br>今は最盛期ほどのにぎわいはありません。ネット書店で本を買う人が増え、本屋は約20軒に減り、店主たちは客が減ったと話しています。外国人客が多いとは言えませんが、本棚をゆっくり眺める外国人旅行者も見かけるようになりました。</p>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/068ebed6e151.jpg" alt="両側の棚に古本がぎっしり積まれた宝水洞本屋通り">
+    <p class="photo-caption"><strong>宝水洞本屋通り</strong>　路地の両側に古本がぎっしり。写真: 釜山観光アーカイブ（부산관광아카이브）</p>
+  </div>
+
+  <div class="callout">
+    <div class="callout-head"><svg><use href="#i-info"/></svg>こう考えてみてください</div>
+    <p>外国人にとっては、本を買いに行く場所というより、<strong>見慣れない独特な昔の風景</strong>を見に行く場所です。ネット書店が当たり前になった今、釜山の人自身もこうした古本の路地が減っていくのを惜しんでいます。その風景が残っているうちに一度寄ってみてください。時間がなければ飛ばしてもかまいません。</p>
+  </div>
+  <div class="shop-card">
+    <h3>場所</h3>
+    <p><strong>場所</strong>　釜山 中区 宝水洞一帯</p>
+    <p>地下鉄1号線<strong>チャガルチ</strong>駅3番出口から、チャガルチ市場を通って国際市場の端まで行き、左へ</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/%EB%B3%B4%EC%88%98%EB%8F%99%20%EC%B1%85%EB%B0%A9%EA%B3%A8%EB%AA%A9" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B3%B4%EC%88%98%EB%8F%99%20%EC%B1%85%EB%B0%A9%EA%B3%A8%EB%AA%A9" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ</a>
+    </div>
+  </div>
+</section>
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">4. 富平カントン市場 — 食べ歩きの夜市</h2></div>
+  <p class="body-text">富平カントン市場（부평깡통시장）の名前の由来にはいくつかの説があります。いちばん有名なのは、朝鮮戦争後に米軍が駐留して果物や魚などの<strong>缶詰</strong>がたくさん入ってきたという話で、「カントン」は「缶」という意味です。ベトナム戦争に参戦した韓国軍の兵士が持ち帰った米軍の配給食の空き缶が、屋根や生活用品に使われたという説もあります。<br><br>今は<strong>食べ歩きの市場</strong>です。2013年に韓国初の常設夜市（毎日開く夜市）として開かれ、夜7時半ごろから路地に屋台が並びます。韓国観光公社によると23:30まで開いていますが、時間は屋台によって違います。</p>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/e0a589bfaf5c.jpg" alt="カントン市場の屋台で料理を作っているところ">
+    <p class="photo-caption"><strong>富平カントン市場の屋台</strong>　料理はその場で作ります。写真: 釜山観光アーカイブ（부산관광아카이브）</p>
+  </div>
+
+  <p class="body-text"><strong>屋台ではこんなものが食べられます。</strong>下は案内資料にもとづく例で、屋台のメニューはわりとよく変わります。</p>
+  <ul class="plain-list">
+    <li><strong>釜山の名物おやつ</strong>　シアッホットク（씨앗호떡、ひまわりの種やナッツの入った焼き菓子）、オムク（魚のすり身）、トッポッキ、ムルトッ（串に刺したお餅）、ビビンタンミョン（釜山風の春雨の和え物）、黒ごまパン</li>
+    <li><strong>おなかいっぱいになる食事</strong>　フライドチキン、焼肉、お好み焼き</li>
+    <li><strong>外国の料理</strong>　ケバブ、バインミー、ベトナムの揚げ春巻きなど多文化の屋台もあります</li>
+  </ul>
+  <p class="body-text">2026年も夜市は営業中と紹介されています。韓国観光公社によると、夜市は19:30〜23:30です。<br><br>カードが使えない屋台もあるので現金を少し持っていきましょう。1か所でたくさん買うより、いろいろな屋台で少しずつ味見するのがおすすめです。</p>
+  <div class="shop-card">
+    <h3>場所</h3>
+    <p><strong>住所</strong>　釜山 中区 富平1キル48</p>
+    <p>地下鉄1号線<strong>チャガルチ</strong>駅3番出口から徒歩約10分</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%8B%9C%EC%9E%A5/place/13346401?c=15.00,0,0,0,dh&amp;placePath=%2Fhome%3Fbk_query%3D%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%8B%9C%EC%9E%A5%26entry%3Dbmp%26from%3Dmap%26fromPanelNum%3D2%26timestamp%3D202610041649%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ</a>
+    </div>
+  </div>
+</section>
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">5. 国際市場 — 映画『国際市場で逢いましょう』の店がある市場</h2></div>
+  <p class="body-text">国際市場（국제시장）は1945年の解放後、日本人が去ったあとにできました。朝鮮戦争後は米軍の軍需物資や輸入品が集まり、市場は急に大きくなりました。値段交渉のにぎやかさから、<strong>トッテギ市場</strong>（도떼기시장、いろいろな物がごちゃまぜに売り買いされる市場）と呼ばれたこともあります。<br><br>2014年12月公開の映画『国際市場で逢いましょう』（국제시장）は、避難民一家の息子トクスが、叔母の家の輸入雑貨店<strong>コッブニネ</strong>（꽃분이네）を叔父（叔母の夫）から受け継ぎ、家族を支えるために一生守り続ける物語です。撮影に使われた店は国際市場の中にあり、公開後に市場を訪れる人が2〜3倍に増えたという報道もあります。<br><br>撮影に使われた店はもともと「ヨンシン商会」（영신상회）で、映画のあと看板を「コッブニネ」に変えたと報道されています。今も国際市場にあるので、自分で見に行けます。<br><br>市場には服や雑貨から古着通り、グルメ通り（チュンムキンパ、ビビンタンミョンなど）まで何でもあります。休みの日や営業時間は店によって違うので、決まった時間は言いにくいです。午後に行くと開いている店が多いです。</p>
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/4a3c2ffb9fbf.jpg" alt="国際市場の中の「コッブニネ」。店の前に国際市場ロケ地の案内板">
+    <p class="photo-caption"><strong>国際市場の「コッブニネ」</strong>　店の前に「国際市場ロケ地」の案内板。写真: 釜山観光アーカイブ（부산관광아카이브）</p>
+  </div>
+
+  <div class="shop-card">
+    <h3>場所</h3>
+    <p><strong>コッブニネの住所</strong>　釜山 中区 新昌洞4街40-5</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%8B%A0%EC%B0%BD%EB%8F%994%EA%B0%80%2040-5" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ — コッブニネ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%8B%A0%EC%B0%BD%EB%8F%994%EA%B0%80%2040-5" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ — コッブニネ</a>
+    </div>
+  </div>
+</section>
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">6. BIFF広場 — 映画の通り、食べ歩きの通り、1杯のコーヒー</h2></div>
+  <p class="body-text">南浦洞は日本統治時代から<strong>映画の街</strong>でした。1914年に常設の映画館ができ、1924年には韓国初の映画製作会社、朝鮮キネマ（조선키네마주식회사）がここに作られました。1996年には第1回釜山国際映画祭（BIFF、부산국제영화제）が南浦洞の映画館街で開かれました。この一帯は釜山未来遺産（부산미래유산）にもなっています。<br><br><strong>では、今も映画祭はここで開かれているの？</strong> 2011年の第16回から、映画祭の中心は海雲台センタムシティの「映画の殿堂」（영화의전당）に移りました。2026年の第31回では公式上映館はすべてセンタムシティ一帯で、南浦洞ではメガボックス釜山劇場（메가박스 부산극장）でコミュニティBIFFの上映がありました。南浦洞では今も毎年、前夜祭などのイベントが開かれます。映画業界のイベント、アジアンコンテンツ＆フィルムマーケットはBEXCOで開かれます（2026年時点）。つまり映画祭の中心はかなり海雲台側に移っています。<br><br>そのため映画祭の時期以外のBIFF広場は、映画の通りというより<strong>食べ歩きの通り</strong>に近いです。道の両側に、シアッホットク（씨앗호떡、ひまわりの種やナッツの入った焼き菓子で釜山の名物屋台フード）、卵パン、ピーナッツ焼き、ワッフルなどの屋台が並びます。屋台がいちばんにぎわうのは夕方5〜9時です。</p>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/28bc3aad6313.jpg" alt="アーチ形の屋根の下に屋台と人の流れが続くBIFF広場の通り">
+    <p class="photo-caption"><strong>BIFF広場の通り</strong>　屋台と店が続く食べ歩きの通り。写真: 韓国の公共写真</p>
+  </div>
+
+  <p class="body-text">道には映画人の<strong>手形</strong>があります。1998年から、映画祭に来た映画人の手形が埋め込まれるようになり、手形の横にはサインと日付が刻まれています。好きな監督や俳優の手形を探すのも小さな楽しみです。</p>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/4a47e38bd4bd.jpg" alt="手の形とサインが刻まれた、道に埋め込まれた銅板の手形">
+    <p class="photo-caption"><strong>BIFF広場の道にある手形</strong>　第12回（2007年）の映画祭のときに刻まれた手形もあります。写真: 韓国の公共写真</p>
+  </div>
+
+  <p class="body-text">映画祭の時期以外は、BIFF広場自体は長くとどまる場所ではありません。屋台のおやつを味見して、手形を探してから次の場所へ行く、短い立ち寄り先と考えてください。</p>
+
+  <div class="callout">
+    <div class="callout-head"><svg><use href="#i-info"/></svg>K-Ramblesからのひとこと</div>
+    <p>釜山国際映画祭は毎年秋に開かれます。映画祭の期間中、南浦洞では前夜祭や屋外イベントがあります。今年の日程と上映会場は英語の公式サイトで確認してください。</p>
+  </div>
+  <div class="official-links">
+    <a class="official-link" href="https://www.biff.kr/eng/" target="_blank" rel="noopener"><svg><use href="#i-arrow-right"/></svg>釜山国際映画祭 公式サイト（英語）</a>
+  </div>
+  <p class="body-text"><strong>BIFF広場の近くで1杯のコーヒーを。</strong>散歩の途中でひと休みできるカフェを2軒紹介します。K-Ramblesは主に<strong>口コミの多い店</strong>を選んでいます。広告ではありません。</p>
+  <div class="shop-card">
+    <h3>新昌洞コーヒー 南浦店（신창동커피 남포점）</h3>
+    <p>口コミが多く、焼き菓子の種類も豊富な店。</p>
+    <p><strong>住所</strong>　釜山 中区 新昌洞1街13-5</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/%EC%8B%A0%EC%B0%BD%EB%8F%99%EC%BB%A4%ED%94%BC%20%EB%82%A8%ED%8F%AC%EC%A0%90" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%8B%A0%EC%B0%BD%EB%8F%99%EC%BB%A4%ED%94%BC%20%EB%82%A8%ED%8F%AC%EC%A0%90%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ</a>
+    </div>
+  </div>
+  <div class="shop-card">
+    <h3>マダム、マダム（마담, 마담）</h3>
+    <p>インテリアのすてきなカフェ。</p>
+    <p><strong>住所</strong>　釜山 中区 光復洞3街5-6</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/%EB%A7%88%EB%8B%B4%2C%20%EB%A7%88%EB%8B%B4%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EA%B4%91%EB%B3%B5%EB%8F%993%EA%B0%80%205-6" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%A7%88%EB%8B%B4%2C%20%EB%A7%88%EB%8B%B4%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EA%B4%91%EB%B3%B5%EB%8F%993%EA%B0%80%205-6" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ</a>
+    </div>
+  </div>
+  <div class="shop-card">
+    <h3>場所</h3>
+    <p><strong>場所</strong>　南浦洞の中心。地下鉄1号線 南浦駅6番出口かチャガルチ駅7番出口の近く</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/BIFF%EA%B4%91%EC%9E%A5/place/11672349?c=15.00,0,0,0,dh&amp;placePath=%2Fhome%3Fbk_query%3DBIFF%EA%B4%91%EC%9E%A5%26entry%3Dbmp%26from%3Dmap%26fromPanelNum%3D2%26timestamp%3D202610041643%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3DBIFF%EA%B4%91%EC%9E%A5" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=BIFF%EA%B4%91%EC%9E%A5" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ</a>
+    </div>
+  </div>
+</section>
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">7. 龍頭山公園と釜山タワー — 街を見下ろす場所</h2></div>
+  <p class="body-text">龍頭山公園（용두산공원）は地下鉄1号線 南浦駅から歩いて5〜10分です。24時間開いていて入場無料。李舜臣将軍の像と花時計があります。少し坂道なので歩きやすい靴で行きましょう。公園を散歩するだけなら約1時間、タワーに上るなら2〜3時間見ておきましょう。<br><br><strong>釜山タワー</strong>（부산타워）は高さ120mで、展望台から釜山港、広安大橋、南浦洞一帯が見えます。年中無休で10:00〜22:00、チケットは21:30まで販売しています。<br><br>夜は展望台のガラスがスクリーンになり、花火の映像が流れます。料金は大人12,000ウォン、子どもと高齢者9,000ウォン。料金は変わることがあるので、行く前に確認してください。</p>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/f3bf426eb983.jpg" alt="青空の下の白い塔の釜山タワーと、その下の建物">
+    <p class="photo-caption"><strong>釜山タワー</strong>　龍頭山公園の頂上に立っています。写真: 韓国の公共写真</p>
+  </div>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/dc7126f7ebeb.jpg" alt="雲の低い日に上空から見た龍頭山公園一帯と釜山港">
+    <p class="photo-caption"><strong>上から見た旧市街</strong>　龍頭山公園一帯と釜山港が見えます。写真: 韓国の公共写真</p>
+  </div>
+
+  <p class="body-text"><strong>愛の南京錠。</strong>釜山タワーの近くには、Nソウルタワーのように、カップルが愛や願いを南京錠に書いて掛ける場所があります。ハート形の南京錠がぎっしり掛かっていて、昼はカラフル、夜はロマンチックだそうです。</p>
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/31eb22ba63f1.jpg" alt="赤、オレンジ、青のハート形の南京錠がぎっしり掛かった愛の南京錠のツリー">
+    <p class="photo-caption"><strong>龍頭山公園の愛の南京錠</strong>　ハート形の南京錠に愛と願いを書いて掛けます。写真: 韓国の公共写真</p>
+  </div>
+
+  <div class="callout">
+    <div class="callout-head"><svg><use href="#i-info"/></svg>K-Ramblesからのひとこと</div>
+    <p>夕暮れどきに上れば、昼の景色と夜景を一度に見られます。</p>
+  </div>
+
+  <div class="shop-card">
+    <h3>場所</h3>
+    <p><strong>釜山タワーの住所</strong>　釜山 中区 龍頭山キル37-30</p>
+    <p>龍頭山公園　地下鉄1号線<strong>南浦</strong>駅から徒歩5〜10分</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%ED%83%80%EC%9B%8C" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%80%EC%82%B0%ED%83%80%EC%9B%8C" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ</a>
+    </div>
+  </div>
+</section>
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">8. 影島大橋 — 橋げたが空に上がる1934年の橋（時間があれば）</h2></div>
+  <p class="body-text">影島大橋（영도대교）は釜山の旧市街と影島（ヨンド）を結ぶ、<strong>1934年11月に開通した日本統治時代の橋</strong>です。船を通すために中央の橋げたが持ち上がる<strong>跳開橋</strong>として作られました。跳開は1966年に止まり、2013年に復元されました。<br><br>40階段で触れたように、はぐれた避難民の家族が「<strong>影島大橋で会おう</strong>」と約束したのが、まさにこの橋です。<br><br>橋が上がる様子は<strong>跳開の時間に合わせて行かないと見られません。</strong>通常は毎週土曜の午後2時から15分間上がります。ただし2026年10月10日から設備点検のため跳開が休止しているので、再開したかどうかは釜山施設公団（부산시설공단）のサイトで先に確認してください。再開しても、雨や強風など天気が悪いと中止になることがあります。</p>
+
+  <div class="inset-photo-wrap">
+    <img class="inset-photo" src="/assets/img/inl/2027cc53e116.jpg" alt="橋げたが空に上がった影島大橋と、遠くの白いアーチ橋">
+    <p class="photo-caption"><strong>跳開中の影島大橋</strong>　橋げたのひとつが空に上がっています。写真: 韓国の公共写真</p>
+  </div>
+
+  <div class="callout">
+    <div class="callout-head"><svg><use href="#i-info"/></svg>K-Ramblesからのひとこと</div>
+    <p>跳開が再開されたら、時間に間に合うように<strong>土曜の昼</strong>に行くのがおすすめです。その日は午前中に40階段と釜山近現代歴史館 別館、昼前に市場を歩き、午後2時までに影島大橋に着くようにしましょう。跳開の休止中や平日は、橋を歩いて渡って景色を眺めるだけになります。</p>
+  </div>
+  <div class="shop-card">
+    <h3>場所</h3>
+    <p><strong>場所</strong>　釜山の中区と影島区大橋洞を結ぶ橋</p>
+    <p>中区が紹介する旧市街のルートでも、龍頭山公園とチャガルチの間にあります。</p>
+    <div class="official-links">
+      <a class="official-link" href="https://map.naver.com/p/entry/place/16898475?c=15.00,0,0,0,dh&amp;placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202610061425%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>NAVERマップ</a>
+      <a class="official-link" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%81%EB%8F%84%EB%8C%80%EA%B5%90" target="_blank" rel="noopener"><svg><use href="#i-map"/></svg>Googleマップ</a>
+    </div>
+  </div>
+</section>
+
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">時間別のおすすめルート</h2></div>
+  <table class="data-table compare bordered">
+    <thead><tr><th>ルート</th><th>時間</th><th>順番</th><th>こんなときに</th></tr></thead>
+    <tbody>
+      <tr><td data-label="ルート"><strong>短め</strong></td><td data-label="時間">約3時間</td><td data-label="順番">① 40階段<br>② 釜山近現代歴史館 別館<br>③ 国際市場<br>④ BIFF広場</td><td data-label="こんなときに">時間が少ない</td></tr>
+      <tr><td data-label="ルート"><strong>半日</strong></td><td data-label="時間">約5〜6時間</td><td data-label="順番">① 40階段と40階段文化館<br>② 釜山近現代歴史館 別館＋本館のカフェ<br>③ 宝水洞本屋通り<br>④ 富平カントン市場（昼）<br>⑤ 国際市場<br>⑥ BIFF広場＋近くのカフェ<br>⑦ 龍頭山公園</td><td data-label="こんなときに">この街をしっかり歩きたい</td></tr>
+      <tr><td data-label="ルート"><strong>夜まで</strong></td><td data-label="時間">約8〜9時間</td><td data-label="順番">① 半日ルート<br>② 夕暮れの釜山タワー<br>③ 夜7時半以降の富平カントン市場の夜市</td><td data-label="こんなときに">昼の景色、夜景、夜市を全部見たい</td></tr>
+      <tr><td data-label="ルート"><strong>影島大橋つき（土曜、跳開再開後）</strong></td><td data-label="時間">約7〜8時間</td><td data-label="順番">① 午前：40階段、釜山近現代歴史館 別館＋本館のカフェ<br>② 昼前：国際市場、カントン市場<br>③ 午後2時までに影島大橋へ、跳開を見る<br>④ BIFF広場＋近くのカフェ<br>⑤ 夕暮れ：龍頭山公園、釜山タワー<br>⑥ 夜：カントン市場の夜市</td><td data-label="こんなときに">跳開が再開されていて、跳開の時間（土曜の午後）に合わせて行きたい</td></tr>
+    </tbody>
+  </table>
+  <p class="body-text" style="font-size:0.86rem; color:var(--ink-soft);">時間はK-Ramblesの目安です。歩く速さや休む時間によって変わります。</p>
+
+  <div class="callout">
+    <div class="callout-head"><svg><use href="#i-info"/></svg>K-Ramblesからのひとこと</div>
+    <p>月曜は40階段文化館も釜山近現代歴史館 別館も休館です。月曜に行くなら建物は外から見るだけにして、市場とカフェの散策を中心にしましょう。土日は文化館が17時に閉まります。</p>
+  </div>
+
+  <p class="body-text" style="font-size:0.86rem; color:var(--ink-soft);">40階段のあとに近現代歴史館を入れる順番と、宝水洞、カントン市場、国際市場をつなぐ順番は、釜山中区の旧市街ルートを参考にしました。カフェと影島大橋を加えたルートはK-Ramblesが独自に組んだものです。</p>
+</section>
+<section class="block section-gap">
+  <div class="block-head"><svg class="block-icon"><use href="#i-map"/></svg><h2 class="block-title">まだ歩き足りないなら</h2></div>
+  <p class="body-text">すぐ隣の<strong>チャガルチ市場</strong>（자갈치시장）で刺身（フェ、회）を食べてみましょう。食べ方をまとめた記事があります。</p>
+
+  <div class="official-links">
+    <a class="official-link" href="/ja/taste/2026-09-04-jagalchi-hoe-guide-ja.html"><svg><use href="#i-arrow-right"/></svg>チャガルチ市場で刺身を食べる方法を見る</a>
+  </div>
+
+  <div class="keyword-links">
+    <a class="keyword-link" href="/ja/index.html?q=%E5%8D%97%E6%B5%A6%E6%B4%9E"><svg><use href="#i-search"/></svg>南浦洞</a>
+    <a class="keyword-link" href="/ja/index.html?q=%E5%B8%82%E5%A0%B4"><svg><use href="#i-search"/></svg>市場</a>
+    <a class="keyword-link" href="/ja/index.html?q=%E5%A4%9C%E5%B8%82"><svg><use href="#i-search"/></svg>夜市</a>
+    <a class="keyword-link" href="/ja/index.html?q=%E3%83%81%E3%83%A3%E3%82%AC%E3%83%AB%E3%83%81"><svg><use href="#i-search"/></svg>チャガルチ</a>
+  </div>
+</section>
+<footer class="site">
+  <div class="footer-inner">
+    <span class="mono">K-Rambles 釜山 · 旅の計画</span>
+  </div>
+</footer>
+
+<button type="button" class="scroll-top" aria-label="ページの先頭へ">
+  <svg><use href="#i-arrow-up"/></svg>
+</button>
+
+<script>
+(function () {
+  var KEY = 'krambles-fontsize';
+  var STEPS = ['xs', 'sm', 'md', 'lg', 'xl'];
+  var root = document.documentElement;
+  var ctrl = document.querySelector('.font-size-ctrl');
+  if (!ctrl) { return; }
+  var decBtn = ctrl.querySelector('[data-action="dec"]');
+  var incBtn = ctrl.querySelector('[data-action="inc"]');
+  var index = 2;
+  function apply(i) {
+    var size = STEPS[i];
+    if (size === 'md') { root.removeAttribute('data-fs'); }
+    else { root.setAttribute('data-fs', size); }
+    decBtn.disabled = i === 0;
+    incBtn.disabled = i === STEPS.length - 1;
+  }
+  var saved = 'md';
+  try { saved = localStorage.getItem(KEY) || 'md'; } catch (e) {}
+  index = STEPS.indexOf(saved);
+  if (index === -1) { index = 2; }
+  apply(index);
+  decBtn.addEventListener('click', function () {
+    if (index > 0) { index--; apply(index); try { localStorage.setItem(KEY, STEPS[index]); } catch (e) {} }
+  });
+  incBtn.addEventListener('click', function () {
+    if (index < STEPS.length - 1) { index++; apply(index); try { localStorage.setItem(KEY, STEPS[index]); } catch (e) {} }
+  });
+})();
+
+(function () {
+  var btn = document.querySelector('.scroll-top');
+  if (!btn) { return; }
+  function onScroll() {
+    if (window.scrollY > 600) { btn.classList.add('visible'); }
+    else { btn.classList.remove('visible'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  btn.addEventListener('click', function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
+})();
+</script>
+<script src="/assets/js/krambles-render.js"></script>
+<script data-goatcounter="https://krambles.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

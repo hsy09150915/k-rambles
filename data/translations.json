@@ -3,7 +3,9 @@
     "en": "/about.html",
     "ko": "/ko/about.html",
     "vi": "/vi/about.html",
-    "th": "/th/about.html"
+    "th": "/th/about.html",
+    "ja": "/ja/about.html",
+    "zh-tw": "/zh-tw/about.html"
   },
   "trip-planner/2026-11-06-busan-itinerary-builder-guide-en": {
     "en": "/trip-planner/2026-11-06-busan-itinerary-builder-guide-en.html",
@@ -81,19 +83,25 @@
     "en": "/getting-around/2026-09-02-airport-to-haeundae.html",
     "ko": "/ko/getting-around/2026-09-02-airport-to-haeundae.html",
     "th": "/th/getting-around/2026-09-02-airport-to-haeundae-th.html",
-    "vi": "/vi/getting-around/2026-09-02-airport-to-haeundae-vi.html"
+    "vi": "/vi/getting-around/2026-09-02-airport-to-haeundae-vi.html",
+    "ja": "/ja/getting-around/2026-09-02-airport-to-haeundae-ja.html",
+    "zh-tw": "/zh-tw/getting-around/2026-09-02-airport-to-haeundae-zh-tw.html"
   },
   "getting-around/2026-09-02-tmoney-explained": {
     "en": "/getting-around/2026-09-02-tmoney-explained.html",
     "ko": "/ko/getting-around/2026-09-02-tmoney-explained.html",
     "th": "/th/getting-around/2026-09-02-tmoney-explained-th.html",
-    "vi": "/vi/getting-around/2026-09-02-tmoney-explained-vi.html"
+    "vi": "/vi/getting-around/2026-09-02-tmoney-explained-vi.html",
+    "ja": "/ja/getting-around/2026-09-02-tmoney-explained-ja.html",
+    "zh-tw": "/zh-tw/getting-around/2026-09-02-tmoney-explained-zh-tw.html"
   },
   "getting-around/2026-09-07-naver-map-app-guide": {
     "en": "/getting-around/2026-09-07-naver-map-app-guide.html",
     "ko": "/ko/getting-around/2026-09-07-naver-map-app-guide.html",
     "th": "/th/getting-around/2026-09-07-naver-map-app-guide-th.html",
-    "vi": "/vi/getting-around/2026-09-07-naver-map-app-guide-vi.html"
+    "vi": "/vi/getting-around/2026-09-07-naver-map-app-guide-vi.html",
+    "ja": "/ja/getting-around/2026-09-07-naver-map-app-guide-ja.html",
+    "zh-tw": "/zh-tw/getting-around/2026-09-07-naver-map-app-guide-zh-tw.html"
   },
   "getting-around/2026-09-11-subway-navigation-guide": {
     "en": "/getting-around/2026-09-11-subway-navigation-guide.html",
@@ -165,13 +173,17 @@
     "en": "/",
     "ko": "/ko/",
     "th": "/th/",
-    "vi": "/vi/"
+    "vi": "/vi/",
+    "ja": "/ja/",
+    "zh-tw": "/zh-tw/"
   },
   "liked": {
     "en": "/liked.html",
     "ko": "/ko/liked.html",
     "th": "/th/liked.html",
-    "vi": "/vi/liked.html"
+    "vi": "/vi/liked.html",
+    "ja": "/ja/liked.html",
+    "zh-tw": "/zh-tw/liked.html"
   },
   "long-stay/2026-09-02-tap-water-safety": {
     "en": "/long-stay/2026-09-02-tap-water-safety.html",
@@ -207,19 +219,25 @@
     "en": "/privacy.html",
     "ko": "/ko/privacy.html",
     "vi": "/vi/privacy.html",
-    "th": "/th/privacy.html"
+    "th": "/th/privacy.html",
+    "ja": "/ja/privacy.html",
+    "zh-tw": "/zh-tw/privacy.html"
   },
   "split-calculator": {
     "en": "/split-calculator.html",
     "ko": "/ko/split-calculator.html",
     "th": "/th/split-calculator.html",
-    "vi": "/vi/split-calculator.html"
+    "vi": "/vi/split-calculator.html",
+    "ja": "/ja/split-calculator.html",
+    "zh-tw": "/zh-tw/split-calculator.html"
   },
   "taste/2026-09-04-jagalchi-hoe-guide": {
     "en": "/taste/2026-09-04-jagalchi-hoe-guide.html",
     "ko": "/ko/taste/2026-09-04-jagalchi-hoe-guide.html",
     "th": "/th/taste/2026-09-04-jagalchi-hoe-guide-th.html",
-    "vi": "/vi/taste/2026-09-04-jagalchi-hoe-guide-vi.html"
+    "vi": "/vi/taste/2026-09-04-jagalchi-hoe-guide-vi.html",
+    "ja": "/ja/taste/2026-09-04-jagalchi-hoe-guide-ja.html",
+    "zh-tw": "/zh-tw/taste/2026-09-04-jagalchi-hoe-guide-zh-tw.html"
   },
   "taste/2026-09-06-milmyeon-guide": {
     "en": "/taste/2026-09-06-milmyeon-guide.html",
@@ -237,7 +255,9 @@
     "en": "/taste/2026-09-23-busan-dwaeji-gukbap-20-en.html",
     "ko": "/ko/taste/2026-09-23-busan-dwaeji-gukbap-20-ko.html",
     "th": "/th/taste/2026-09-23-busan-dwaeji-gukbap-20-th.html",
-    "vi": "/vi/taste/2026-09-23-busan-dwaeji-gukbap-20-vi.html"
+    "vi": "/vi/taste/2026-09-23-busan-dwaeji-gukbap-20-vi.html",
+    "ja": "/ja/taste/2026-09-23-busan-dwaeji-gukbap-20-ja.html",
+    "zh-tw": "/zh-tw/taste/2026-09-23-busan-dwaeji-gukbap-20-zh-tw.html"
   },
   "taste/2026-10-15-busan-cafe-culture-guide-en": {
     "en": "/taste/2026-10-15-busan-cafe-culture-guide-en.html",
@@ -267,7 +287,9 @@
     "en": "/trip-planner/2026-09-02-gamcheon-culture-village.html",
     "ko": "/ko/trip-planner/2026-09-02-gamcheon-culture-village.html",
     "th": "/th/trip-planner/2026-09-02-gamcheon-culture-village-th.html",
-    "vi": "/vi/trip-planner/2026-09-02-gamcheon-culture-village-vi.html"
+    "vi": "/vi/trip-planner/2026-09-02-gamcheon-culture-village-vi.html",
+    "ja": "/ja/trip-planner/2026-09-02-gamcheon-culture-village-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-09-02-gamcheon-culture-village-zh-tw.html"
   },
   "trip-planner/2026-09-03-busan-venice-jangnimpogu": {
     "en": "/trip-planner/2026-09-03-busan-venice-jangnimpogu.html",
@@ -303,13 +325,17 @@
     "en": "/trip-planner/2026-09-06-huinnyeoul-culture-village.html",
     "ko": "/ko/trip-planner/2026-09-06-huinnyeoul-culture-village.html",
     "th": "/th/trip-planner/2026-09-06-huinnyeoul-culture-village-th.html",
-    "vi": "/vi/trip-planner/2026-09-06-huinnyeoul-culture-village-vi.html"
+    "vi": "/vi/trip-planner/2026-09-06-huinnyeoul-culture-village-vi.html",
+    "ja": "/ja/trip-planner/2026-09-06-huinnyeoul-culture-village-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-09-06-huinnyeoul-culture-village-zh-tw.html"
   },
   "trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-en": {
     "en": "/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-en.html",
     "ko": "/ko/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-ko.html",
     "th": "/th/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-th.html",
-    "vi": "/vi/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-vi.html"
+    "vi": "/vi/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-vi.html",
+    "ja": "/ja/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-zh-tw.html"
   },
   "trip-planner/2026-09-22-taejongdae-guide-en": {
     "en": "/trip-planner/2026-09-22-taejongdae-guide-en.html",
@@ -381,7 +407,9 @@
     "en": "/trip-planner/2026-10-04-nampo-gukje-market-guide-en.html",
     "ko": "/ko/trip-planner/2026-10-04-nampo-gukje-market-guide-ko.html",
     "vi": "/vi/trip-planner/2026-10-04-nampo-gukje-market-guide-vi.html",
-    "th": "/th/trip-planner/2026-10-04-nampo-gukje-market-guide-th.html"
+    "th": "/th/trip-planner/2026-10-04-nampo-gukje-market-guide-th.html",
+    "ja": "/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-10-04-nampo-gukje-market-guide-zh-tw.html"
   },
   "trip-planner/2026-10-07-busan-station-layover-guide-en": {
     "en": "/trip-planner/2026-10-07-busan-station-layover-guide-en.html",
@@ -399,7 +427,9 @@
     "en": "/trip-planner/2026-10-15-busan-haeundae-day-course-en.html",
     "ko": "/ko/trip-planner/2026-10-15-busan-haeundae-day-course-ko.html",
     "vi": "/vi/trip-planner/2026-10-15-busan-haeundae-day-course-vi.html",
-    "th": "/th/trip-planner/2026-10-15-busan-haeundae-day-course-th.html"
+    "th": "/th/trip-planner/2026-10-15-busan-haeundae-day-course-th.html",
+    "ja": "/ja/trip-planner/2026-10-15-busan-haeundae-day-course-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-10-15-busan-haeundae-day-course-zh-tw.html"
   },
   "trip-planner/2026-10-22-busan-geumjeongsan-guide-en": {
     "en": "/trip-planner/2026-10-22-busan-geumjeongsan-guide-en.html",
@@ -411,13 +441,17 @@
     "en": "/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-en.html",
     "ko": "/ko/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-ko.html",
     "vi": "/vi/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-vi.html",
-    "th": "/th/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-th.html"
+    "th": "/th/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-th.html",
+    "ja": "/ja/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-zh-tw.html"
   },
   "trip-planner/2026-10-08-gwangalli-night-guide-en": {
     "en": "/trip-planner/2026-10-08-gwangalli-night-guide-en.html",
     "ko": "/ko/trip-planner/2026-10-08-gwangalli-night-guide-ko.html",
     "vi": "/vi/trip-planner/2026-10-08-gwangalli-night-guide-vi.html",
-    "th": "/th/trip-planner/2026-10-08-gwangalli-night-guide-th.html"
+    "th": "/th/trip-planner/2026-10-08-gwangalli-night-guide-th.html",
+    "ja": "/ja/trip-planner/2026-10-08-gwangalli-night-guide-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-10-08-gwangalli-night-guide-zh-tw.html"
   },
   "long-stay/2026-10-09-korea-housing-types-guide-en": {
     "en": "/long-stay/2026-10-09-korea-housing-types-guide-en.html",

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>關於我們 | K-Rambles</title>
+<link rel="canonical" href="https://k-rambles.com/zh-tw/about.html">
+<link rel="alternate" hreflang="ko" href="https://k-rambles.com/ko/about.html">
+<link rel="alternate" hreflang="en" href="https://k-rambles.com/about.html">
+<link rel="alternate" hreflang="ja" href="https://k-rambles.com/ja/about.html">
+<link rel="alternate" hreflang="zh-TW" href="https://k-rambles.com/zh-tw/about.html">
+<link rel="alternate" hreflang="vi" href="https://k-rambles.com/vi/about.html">
+<link rel="alternate" hreflang="th" href="https://k-rambles.com/th/about.html">
+<link rel="alternate" hreflang="x-default" href="https://k-rambles.com/about.html">
+<meta name="description" content="K-Rambles 由誰經營、如何查證釜山旅遊資訊，以及聯盟行銷連結的運作方式。">
+<script type="application/ld+json" id="krambles-jsonld">{"@context": "https://schema.org", "@type": "AboutPage", "name": "關於 K-Rambles", "url": "https://k-rambles.com/zh-tw/about.html", "inLanguage": "zh-Hant-TW", "about": {"@type": "Organization", "name": "K-Rambles", "url": "https://k-rambles.com/", "description": "Busan travel and long-stay information from official sources, in Korean, English, Japanese, Traditional Chinese, Vietnamese and Thai.", "knowsLanguage": ["ko", "en", "vi", "th"], "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "email": "doma11@naver.com"}}}</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
+
+  :root {
+    --paper: #e9efe9;
+    --paper-raised: #f4f7f3;
+    --ink: #1f2420;
+    --ink-soft: #4a5148;
+    --coral: #d9532a;
+    --coral-ink: #9c3b1c;
+    --navy: #1b2a4a;
+    --line: rgba(31, 36, 32, 0.18);
+    --line-strong: rgba(31, 36, 32, 0.32);
+    --card-shadow: 0 18px 34px -20px rgba(20, 24, 20, 0.45);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161d18; --paper-raised: #1d2620; --ink: #eef2ec; --ink-soft: #b8c2b8;
+      --coral: #ef7448; --coral-ink: #ffb497; --navy: #9fb4e0;
+      --line: rgba(238, 242, 236, 0.18); --line-strong: rgba(238, 242, 236, 0.32);
+      --card-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161d18; --paper-raised: #1d2620; --ink: #eef2ec; --ink-soft: #b8c2b8;
+    --coral: #ef7448; --coral-ink: #ffb497; --navy: #9fb4e0;
+    --line: rgba(238, 242, 236, 0.18); --line-strong: rgba(238, 242, 236, 0.32);
+    --card-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.6);
+  }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Work Sans", ui-sans-serif, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.65; -webkit-font-smoothing: antialiased; word-break: keep-all; }
+  html { font-size: 100%; }
+  html[data-fs="xs"] { font-size: 85%; }
+  html[data-fs="sm"] { font-size: 92.5%; }
+  html[data-fs="lg"] { font-size: 115%; }
+  html[data-fs="xl"] { font-size: 135%; }
+  .font-size-ctrl { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 100px; padding: 4px 8px; }
+  .fs-labels { display: inline-flex; align-items: baseline; gap: 3px; }
+  .fs-label { font-family: "Work Sans", sans-serif; font-weight: 600; color: var(--ink-soft); line-height: 1; user-select: none; }
+  .fs-label-sm { font-size: 0.68rem; }
+  .fs-label-lg { font-size: 1.15rem; }
+  .fs-step { appearance: none; border: none; background: none; cursor: pointer; color: var(--ink-soft); font-family: "Work Sans", sans-serif; font-weight: 700; font-size: 1.35rem; line-height: 1; width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; flex-shrink: 0; }
+  .fs-step:hover:not(:disabled) { background: var(--line); color: var(--ink); }
+  .fs-step:disabled { opacity: 0.32; cursor: default; }
+  a { color: inherit; }
+  .mono { font-family: "Space Mono", ui-monospace, "SF Mono", monospace; }
+
+  header.site { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 26px 28px; max-width: 760px; margin: 0 auto; }
+  .logo { font-family: "Bricolage Grotesque", ui-sans-serif, sans-serif; font-weight: 700; font-size: 1.35rem; letter-spacing: -0.01em; white-space: nowrap; text-decoration: none; color: inherit; }
+  .logo span { color: var(--coral); }
+  a.logo { text-decoration: none; color: inherit; }
+  .header-right { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; row-gap: 8px; justify-content: flex-end; }
+  .back-link { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink-soft); font-size: 0.92rem; white-space: nowrap; }
+  .back-link:hover { color: var(--ink); }
+  .back-link svg { width: 16px; height: 16px; stroke: currentColor; fill: none; }
+
+  main { max-width: 760px; margin: 0 auto; padding: 12px 28px 70px; }
+  h1.about-title { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: clamp(2rem, 4.4vw, 2.8rem); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 26px; text-wrap: balance; }
+  main p { margin: 0 0 20px; color: var(--ink); }
+  main h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.3rem; line-height: 1.25; margin: 48px 0 14px; }
+  main ul { margin: 0 0 20px; padding-left: 1.3em; }
+  main li { margin: 0 0 12px; }
+  main a { color: var(--coral-ink); text-decoration: underline; }
+  main a:hover { color: var(--coral); }
+
+  footer.site { border-top: 1px solid var(--line); padding: 30px 28px 46px; }
+  .footer-inner { max-width: 760px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center; }
+  .footer-inner .mono { font-size: 0.78rem; color: var(--ink-soft); letter-spacing: 0.04em; }
+
+  @media (max-width: 480px) {
+    header.site { padding: 14px 14px; gap: 6px; }
+    .header-right { gap: 6px; flex-wrap: wrap; row-gap: 8px; justify-content: flex-end; }
+    .logo { font-size: 0.92rem; }
+    .back-link { font-size: 0.68rem; gap: 3px; }
+    .back-link svg { width: 12px; height: 12px; }
+    .font-size-ctrl { gap: 4px; padding: 2px 4px; }
+    .fs-step { width: 22px; height: 22px; font-size: 1.05rem; }
+  }
+  .lang-switch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: "Space Mono", monospace;
+    font-size: 0.76rem;
+    letter-spacing: 0.03em;
+  }
+  .lang-switch a,
+  .lang-switch span.current {
+    text-decoration: none;
+    padding: 3px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .lang-switch a { color: var(--ink-soft); }
+  .lang-switch a:hover { color: var(--ink); }
+  .lang-switch span.current { color: var(--ink); font-weight: 700; border: 1px solid var(--line); }
+
+</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="site">
+  <a class="logo" href="/zh-tw/">K-<span>Rambles</span></a>
+  <div class="header-right">
+    <div class="lang-switch" aria-label="語言" data-key="about"></div>
+    <div class="font-size-ctrl" role="group" aria-label="文字大小"><button type="button" class="fs-step" data-action="dec" aria-label="縮小文字">−</button><span class="fs-labels" aria-hidden="true"><span class="fs-label fs-label-sm">A</span><span class="fs-label fs-label-lg">A</span></span><button type="button" class="fs-step" data-action="inc" aria-label="放大文字">+</button></div>
+  </div>
+</header>
+
+<main>
+  <h1 class="about-title">關於 K-Rambles</h1>
+
+  <p>韓國旅遊真正實用的資訊，大多只有韓文版：當地人真正會去的街區、真正會搭的公車路線、現在還有營業的店家，全都散落在 Naver 部落格和地圖評論裡，外文旅遊書很少寫到。</p>
+
+  <p>所以 K-Rambles 把這些資訊找出來整理好。每篇文章都從韓國人自己使用的韓文資料出發，再對照外國旅客的實際體驗後才寫成。</p>
+
+  <h2>誰在經營這個網站？</h2>
+  <p>K-Rambles 是由一位在釜山住了幾十年的韓國人個人經營的網站。把只有長住才知道的釜山巷弄、大眾運輸、市場與小吃店，結合只有韓文才查得到的資訊，整理成海外旅客和長期居留者都能使用的內容。</p>
+
+  <h2>資訊怎麼查證？</h2>
+  <ul>
+    <li>服務與設施，優先查看經營單位的官方網站與官方部落格。</li>
+    <li>App 相關文章，會從應用程式商店下載並親自測試。</li>
+    <li>交通則用 Naver 地圖和 Google 地圖確認路線，並參考釜山地方政府的官方網站。</li>
+    <li>旅遊部落格與評論只用來補充官方資料；兩者不一致時，以官方資料為準。</li>
+  </ul>
+
+  <h2>有哪些內容？</h2>
+  <p>目前分成三大類：旅遊規劃、釜山交通、美食（中文文章會陸續增加）。</p>
+
+  <h2>更正與更新</h2>
+  <p>每篇文章都標有日期。票價、班次與營業資訊可能會變動，如果發現內容過時，請透過下方的聯絡我們告訴我們，我們會確認後更正。</p>
+
+  <h2>語言</h2>
+  <p>韓文、英文、日文、繁體中文、越南文、泰文。日文與繁體中文的文章正陸續增加中。</p>
+
+  <h2>聯盟行銷連結</h2>
+  <p>部分文章含有 KKday、Klook 等訂購平台的聯盟行銷連結（一定會清楚標示）。透過連結訂購時 K-Rambles 會收到佣金，但你支付的金額不會改變。凡是有連結的地方都會公開標示，絕不隱瞞。</p>
+
+  <p>如果有疑問、發現資訊錯誤，或想推薦還沒介紹的地方，請透過這裡告訴我們： <a href="mailto:doma11@naver.com">聯絡我們</a>。</p>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <span class="mono">K-Rambles</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var KEY = 'krambles-fontsize';
+  var STEPS = ['xs', 'sm', 'md', 'lg', 'xl'];
+  var root = document.documentElement;
+  var ctrl = document.querySelector('.font-size-ctrl');
+  if (!ctrl) { return; }
+  var decBtn = ctrl.querySelector('[data-action="dec"]');
+  var incBtn = ctrl.querySelector('[data-action="inc"]');
+  var index = 2;
+  function apply(i) {
+    var size = STEPS[i];
+    if (size === 'md') { root.removeAttribute('data-fs'); }
+    else { root.setAttribute('data-fs', size); }
+    decBtn.disabled = i === 0;
+    incBtn.disabled = i === STEPS.length - 1;
+  }
+  var saved = 'md';
+  try { saved = localStorage.getItem(KEY) || 'md'; } catch (e) {}
+  index = STEPS.indexOf(saved);
+  if (index === -1) { index = 2; }
+  apply(index);
+  decBtn.addEventListener('click', function () {
+    if (index > 0) { index--; apply(index); try { localStorage.setItem(KEY, STEPS[index]); } catch (e) {} }
+  });
+  incBtn.addEventListener('click', function () {
+    if (index < STEPS.length - 1) { index++; apply(index); try { localStorage.setItem(KEY, STEPS[index]); } catch (e) {} }
+  });
+})();
+</script>
+<script src="/assets/js/krambles-render.js"></script>
+<script data-goatcounter="https://krambles.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

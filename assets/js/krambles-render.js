@@ -26,30 +26,38 @@
       en: 'food restaurant meal eat where to eat',
       ko: '음식 맛집 식당 먹거리 어디서 먹을까',
       vi: 'am thuc mon an nha hang an o dau',
-      th: 'อาหาร ร้านอาหาร กินที่ไหน เมนูอาหาร'
+      th: 'อาหาร ร้านอาหาร กินที่ไหน เมนูอาหาร',
+      ja: 'グルメ 食べ物 レストラン 食事 どこで食べる',
+      'zh-tw': '美食 餐廳 吃什麼 在哪吃 料理'
     },
     'getting-around': {
       en: 'transport transportation getting around how to get',
       ko: '교통 이동 대중교통 가는 법',
       vi: 'giao thong di chuyen phuong tien cong cong cach di',
-      th: 'การเดินทาง ขนส่ง วิธีไป รถสาธารณะ'
+      th: 'การเดินทาง ขนส่ง วิธีไป รถสาธารณะ',
+      ja: '交通 移動 公共交通 行き方 アクセス',
+      'zh-tw': '交通 移動 大眾運輸 怎麼去 交通方式'
     },
     'trip-planner': {
       en: 'things to do attraction sightseeing itinerary',
       ko: '여행 볼거리 관광 일정',
       vi: 'du lich diem tham quan lich trinh cho di choi',
-      th: 'ที่เที่ยว จุดท่องเที่ยว แผนการเดินทาง กิจกรรม'
+      th: 'ที่เที่ยว จุดท่องเที่ยว แผนการเดินทาง กิจกรรม',
+      ja: '観光 観光スポット 見どころ 旅程 モデルコース',
+      'zh-tw': '旅遊 景點 觀光 行程 自由行'
     },
     'long-stay': {
       en: 'living in korea expat resident long stay',
       ko: '한국 거주 체류 장기체류 생활',
       vi: 'song o han quoc dinh cu cu tru dai han sinh hoat',
-      th: 'การใช้ชีวิตในเกาหลี พำนักระยะยาว ผู้พำนัก'
+      th: 'การใช้ชีวิตในเกาหลี พำนักระยะยาว ผู้พำนัก',
+      ja: '韓国生活 長期滞在 在住 暮らし',
+      'zh-tw': '韓國生活 長期居留 長住 居住'
     }
   };
 
   function boardBaseKw(jsonUrl) {
-    var m = /([a-z-]+)-(en|ko|vi|th)\.json(?:$|\?)/.exec(jsonUrl || '');
+    var m = /([a-z-]+)-(en|ko|vi|th|ja|zh-tw)\.json(?:$|\?)/.exec(jsonUrl || '');
     if (!m) { return ''; }
     var entry = BOARD_BASE_KW[m[1]];
     return entry ? (entry[m[2]] || '') : '';
@@ -101,10 +109,14 @@
     if (lang.indexOf('ko') === 0) { return 'ko'; }
     if (lang.indexOf('vi') === 0) { return 'vi'; }
     if (lang.indexOf('th') === 0) { return 'th'; }
+    if (lang.indexOf('ja') === 0) { return 'ja'; }
+    if (lang.indexOf('zh') === 0) { return 'zh-tw'; }
     if (lang.indexOf('en') === 0) { return 'en'; }
     if (/(^|\/)ko(\/|$)/.test(location.pathname)) { return 'ko'; }
     if (/(^|\/)vi(\/|$)/.test(location.pathname)) { return 'vi'; }
     if (/(^|\/)th(\/|$)/.test(location.pathname)) { return 'th'; }
+    if (/(^|\/)ja(\/|$)/.test(location.pathname)) { return 'ja'; }
+    if (/(^|\/)zh-tw(\/|$)/.test(location.pathname)) { return 'zh-tw'; }
     return 'en';
   }
 
@@ -119,8 +131,8 @@
    * new language going forward = add one column of URLs to
    * data/translations.json. No existing page ever needs to be touched again.
    */
-  var LANG_ORDER = ['en', 'vi', 'th', 'ko'];
-  var LANG_LABEL = { en: 'EN', ko: '한글', vi: 'VI', th: 'TH' };
+  var LANG_ORDER = ['en', 'ja', 'zh-tw', 'vi', 'th', 'ko'];
+  var LANG_LABEL = { en: 'EN', ko: '한글', vi: 'VI', th: 'TH', ja: '日本語', 'zh-tw': '繁中' };
 
   function renderLangSwitches() {
     var nodes = document.querySelectorAll('.lang-switch[data-key]');
@@ -157,6 +169,8 @@
     var likeLabel = lang === 'ko' ? '이 글 저장하기'
       : lang === 'vi' ? 'Lưu bài này'
       : lang === 'th' ? 'บันทึกบทความนี้'
+      : lang === 'ja' ? 'この記事を保存'
+      : lang === 'zh-tw' ? '收藏這篇文章'
       : 'Save this piece';
     var likeTitle = lang === 'ko'
       ? '이 기기에만 저장돼요 — 다른 폰·브라우저로 바꾸면 사라져요. 인기 있는 글을 파악하는 데도 도움돼요.'
@@ -164,6 +178,10 @@
       ? 'Chỉ lưu trên thiết bị này — đổi điện thoại hoặc trình duyệt khác sẽ mất. Cũng giúp chúng tôi biết bài nào được quan tâm nhiều.'
       : lang === 'th'
       ? 'บันทึกไว้ในอุปกรณ์นี้เท่านั้น — หากเปลี่ยนโทรศัพท์หรือเบราว์เซอร์ ข้อมูลจะหายไป นอกจากนี้ยังช่วยให้เรารู้ว่าบทความไหนได้รับความนิยม'
+      : lang === 'ja'
+      ? 'この端末にだけ保存されます。スマホやブラウザを変えると消えます。人気の記事を知る手がかりにもなります。'
+      : lang === 'zh-tw'
+      ? '只會存在這台裝置上，換手機或瀏覽器就會消失。也能幫我們了解哪些文章比較受歡迎。'
       : 'Saved on this device only — switch phones or browsers and it’s gone. Also helps us see what’s popular.';
     return (
       '<div class="tile tile--photo reveal">' +
@@ -215,6 +233,10 @@
       ? 'Các bài đã lưu chỉ được giữ trong trình duyệt này — đổi trình duyệt thì danh sách sẽ không chuyển theo. Bạn có thể xem lại ở mục “Lộ trình của tôi” phía trên.'
       : lang === 'th'
       ? 'บทความที่บันทึกไว้จะถูกเก็บในเบราว์เซอร์นี้เท่านั้น — หากเปลี่ยนเบราว์เซอร์ รายการจะไม่ถูกย้ายตามไป ดูอีกครั้งได้ที่ “แผนเที่ยวของฉัน” ด้านบน'
+      : lang === 'ja'
+      ? '保存した記事はこのブラウザにだけ残ります。ブラウザを変えるとリストは引き継がれません。上部の「マイ旅行プランナー」でもう一度見られます。'
+      : lang === 'zh-tw'
+      ? '收藏的文章只會留在這個瀏覽器，換瀏覽器清單不會跟著轉移。可以在上方「我的旅行規劃」再次查看。'
       : 'Saved pieces stay in this browser only — switch browsers and the list won’t carry over. You can find them again under “My Trip Planner” at the top.';
     var toast = document.createElement('div');
     toast.className = 'kr-like-toast';
@@ -226,7 +248,7 @@
     var closeBtn = document.createElement('button');
     closeBtn.type = 'button';
     closeBtn.className = 'kr-like-toast-close';
-    closeBtn.setAttribute('aria-label', lang === 'ko' ? '닫기' : lang === 'vi' ? 'Đóng' : lang === 'th' ? 'ปิด' : 'Close');
+    closeBtn.setAttribute('aria-label', lang === 'ko' ? '닫기' : lang === 'vi' ? 'Đóng' : lang === 'th' ? 'ปิด' : lang === 'ja' ? '閉じる' : lang === 'zh-tw' ? '關閉' : 'Close');
     closeBtn.textContent = '×';
     closeBtn.addEventListener('click', function () {
       toast.classList.remove('is-visible');
@@ -555,6 +577,70 @@
   }
 
   var ROUTE_STR = {
+    ja: {
+      shareBtn: 'ルートを共有',
+      linkCopied: 'リンクをコピーしました',
+      shareTitle: '私の釜山ルート — K-Rambles',
+      sharedTitle: '共有されたルート',
+      sharedMeta: '{n}か所 · 合計約{t} · 閲覧のみ',
+      saveToLikes: '♡ マイプランナーに追加',
+      savedToLikes: '✓ マイプランナーに追加しました',
+      recalcBtn: '自分の順番で再計算',
+      title: '行きたい場所を選んで日付ごとにルートを作る',
+      calcBtn: 'ルートを計算',
+      calculating: '公共交通の所要時間を確認中…',
+      fillingGaps: '一部区間の車での所要時間を補完中…',
+      failed: '所要時間を取得できませんでした: ',
+      done: '計算完了',
+      someDriving: '公共交通がない区間は、車での所要時間で代わりに表示しています。',
+      toNextTransit: '次の場所まで公共交通で約',
+      toNextDriving: '公共交通なし · 車で約',
+      googleTransit: 'Googleマップ（公共交通） →',
+      googleDriving: 'Googleマップ（車） →',
+      naverTransit: 'NAVERマップ（公共交通） →',
+      naverDriving: 'NAVERマップ（車） →',
+      thNo: '番号', thPlace: '場所', thMove: '移動',
+      legTransit: '移動 約', legDriving: '車 約', legG: 'Google', legN: 'NAVER',
+      memoPh: 'メモ（任意）', affTitle: 'チケット・予約（アフィリエイトリンク）',
+      viewBtn: '旅程表で見る', viewTitle: '私の旅程表', viewPdf: 'PDFで保存', viewClose: '閉じる', viewPdfNote: 'PDFで保存するには、印刷画面で「PDFに保存」を選んでください。', thNext: '次の場所まで',
+      affiliateTag: '（アフィリエイトリンク）',
+      totalPrefix: '合計移動時間: 約',
+      totalAllTransit: '',
+      totalSomeDriving: '（一部区間は車）',
+      combineNote: 'すべての場所を1つのリンクにまとめると移動手段が1つに固定され、公共交通がない区間が1つでもあると全体が失敗します。そのため、区間ごとに合った移動手段のボタンを分けています。'
+    },
+    'zh-tw': {
+      shareBtn: '分享這條路線',
+      linkCopied: '已複製連結',
+      shareTitle: '我的釜山路線 — K-Rambles',
+      sharedTitle: '朋友分享給你的路線',
+      sharedMeta: '{n} 個地點 · 總共約 {t} · 僅供瀏覽',
+      saveToLikes: '♡ 加入我的規劃',
+      savedToLikes: '✓ 已加入我的規劃',
+      recalcBtn: '照我的順序重新計算',
+      title: '挑選想去的地方，依日期安排路線',
+      calcBtn: '計算路線',
+      calculating: '正在查詢大眾運輸時間…',
+      fillingGaps: '正在補上部分路段的開車時間…',
+      failed: '無法取得交通時間：',
+      done: '計算完成',
+      someDriving: '部分路段沒有大眾運輸，改用開車時間顯示。',
+      toNextTransit: '搭大眾運輸到下一個地點約 ',
+      toNextDriving: '沒有大眾運輸 · 開車約 ',
+      googleTransit: 'Google 地圖（大眾運輸） →',
+      googleDriving: 'Google 地圖（開車） →',
+      naverTransit: 'Naver 地圖（大眾運輸） →',
+      naverDriving: 'Naver 地圖（開車） →',
+      thNo: '編號', thPlace: '地點', thMove: '移動',
+      legTransit: '移動約 ', legDriving: '開車約 ', legG: 'Google', legN: 'Naver',
+      memoPh: '備註（選填）', affTitle: '票券與預訂（聯盟行銷連結）',
+      viewBtn: '以行程表簡單查看', viewTitle: '我的行程表', viewPdf: '存成 PDF', viewClose: '關閉', viewPdfNote: '要存成 PDF，請在列印視窗選擇「另存為 PDF」。', thNext: '到下一個地點',
+      affiliateTag: '（聯盟行銷連結）',
+      totalPrefix: '總交通時間：約 ',
+      totalAllTransit: '',
+      totalSomeDriving: '（部分路段以開車計算）',
+      combineNote: '把所有地點放進同一個連結，交通方式會被固定成一種，只要有一段沒有大眾運輸，整條路線就會失敗。所以下面每一段都分開放了適合的按鈕。'
+    },
     en: {
       shareBtn: 'Share this route',
       linkCopied: 'Link copied',
@@ -702,6 +788,16 @@
       var hT = Math.floor(mins / 60), mT = mins % 60;
       return hT + ' ชม.' + (mT ? ' ' + mT + ' นาที' : '');
     }
+    if (lang === 'ja') {
+      if (mins < 60) { return mins + '分'; }
+      var hJ = Math.floor(mins / 60), mJ = mins % 60;
+      return hJ + '時間' + (mJ ? mJ + '分' : '');
+    }
+    if (lang === 'zh-tw') {
+      if (mins < 60) { return mins + ' 分鐘'; }
+      var hZ = Math.floor(mins / 60), mZ = mins % 60;
+      return hZ + ' 小時' + (mZ ? ' ' + mZ + ' 分鐘' : '');
+    }
     if (mins < 60) { return mins + ' min'; }
     var hE = Math.floor(mins / 60), mE = mins % 60;
     return hE + 'h' + (mE ? ' ' + mE + 'm' : '');
@@ -777,7 +873,7 @@
   // server is involved, and the link works in whichever language the page is.
   function shareArticleKey(item) {
     var f = String(item.like_id || '').split('/').pop().replace(/\.html$/i, '');
-    return f.replace(/-(en|ko|vi|th)$/i, '');
+    return f.replace(/-(en|ko|vi|th|ja|zh-tw)$/i, '');
   }
   function shareHash(str) {
     var h = 0x811c9dc5;
@@ -838,6 +934,66 @@
 
   // ---- Trip planner (own places, dates, save/load, share) -------------------
   var PLAN_STR = {
+    ja: {
+      addTitle: '自分で場所を追加',
+      addHint: '',
+      searchPh: '韓国内の場所を検索（名前または住所）',
+      searching: '検索中…',
+      noResults: '見つかりませんでした',
+      searchFailed: '現在、場所の検索は利用できません。',
+      added: '追加しました: ',
+      already: 'すでにリストにあります: ',
+      tooManyPlaces: '自分で追加できるのは最大40か所です。',
+      myPlace: 'マイスポット',
+      remove: '削除',
+      dateLabel: '日付',
+      undated: '日付未定',
+      saveFile: '旅程をファイルに保存',
+      loadFile: '保存した旅程を開く',
+      fileSaved: '旅程ファイルを作成しました',
+      fileInvalid: 'K-Ramblesの旅程ファイルではありません。',
+      fileLoaded: '旅程を読み込みました: {n}か所',
+      linkTooLong: 'リンクをコピーしました。長いため、大きな旅程はファイルで保存するほうが確実です。',
+      importShared: 'マイ旅程に追加',
+      sharedPlanNote: '気に入ったら、下のボタンを押してプランナーに保存してください。<br>押すまではこの端末に保存されません。',
+      toolsNote: '旅程ファイルは、自分のスマホやPCの間で移したりバックアップしたりするときに使います。友達に送るときは「ルートを共有」を押してリンクを送ってください。',
+      importedShared: '✓ マイ旅程に追加しました',
+      sharedPlanTitle: '共有された旅程です',
+      tooManyDay: '1日に計算できるのは10か所までです。',
+      pickOne: '場所を1つ以上チェックしてください。',
+      tipActive: '地図のピンやリストの名前を押すと、同じ場所が地図とリストの両方で強調されます。<br>旅行の日付を選ぶと、日付ごとにルートを作れます。',
+      sharedLabel: '共有'
+    },
+    'zh-tw': {
+      addTitle: '自行新增地點',
+      addHint: '',
+      searchPh: '搜尋韓國境內的地點（名稱或地址）',
+      searching: '搜尋中…',
+      noResults: '找不到地點',
+      searchFailed: '目前無法搜尋地點。',
+      added: '已新增：',
+      already: '已經在清單裡：',
+      tooManyPlaces: '最多可自行新增 40 個地點。',
+      myPlace: '我的地點',
+      remove: '刪除',
+      dateLabel: '日期',
+      undated: '尚未選日期',
+      saveFile: '把行程存成檔案',
+      loadFile: '開啟已儲存的行程',
+      fileSaved: '已建立行程檔案',
+      fileInvalid: '這不是 K-Rambles 的行程檔案。',
+      fileLoaded: '已開啟行程：{n} 個地點',
+      linkTooLong: '已複製連結。連結很長，行程較大時存成檔案會更保險。',
+      importShared: '加入我的行程',
+      sharedPlanNote: '喜歡的話，按下方按鈕存到你的規劃。<br>按下之前不會存在這台裝置上。',
+      toolsNote: '行程檔案適合在自己的手機和電腦之間轉移或備份。要傳給朋友時，請按「分享這條路線」並傳送連結。',
+      importedShared: '✓ 已加入你的行程',
+      sharedPlanTitle: '朋友分享給你的行程',
+      tooManyDay: '每天最多只能計算 10 個地點。',
+      pickOne: '請至少勾選一個地點。',
+      tipActive: '點地圖上的圖釘或清單中的名稱，同一個地點會在地圖和清單中一起標示出來。<br>選擇旅行日期，就能依日期安排路線。',
+      sharedLabel: '分享'
+    },
     en: {
       addTitle: 'Add your own places',
       addHint: '',
@@ -1109,7 +1265,7 @@
   function formatPlanDate(lang, iso) {
     var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
     if (!m) { return ''; }
-    var loc = lang === 'ko' ? 'ko-KR' : lang === 'vi' ? 'vi-VN' : lang === 'th' ? 'th-TH-u-ca-gregory' : 'en-US';
+    var loc = lang === 'ko' ? 'ko-KR' : lang === 'vi' ? 'vi-VN' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang === 'ja' ? 'ja-JP' : lang === 'zh-tw' ? 'zh-TW' : 'en-US';
     try {
       return new Intl.DateTimeFormat(loc, { month: 'long', day: 'numeric', weekday: 'short' }).format(new Date(+m[1], +m[2] - 1, +m[3]));
     } catch (e) { return iso; }
@@ -2091,7 +2247,7 @@
     var toast = document.createElement('div');
     toast.className = 'kr-mailto-toast';
     var lang = getLang();
-    var mailtoPrefix = lang === 'ko' ? '복사됨: ' : lang === 'vi' ? 'Đã sao chép: ' : lang === 'th' ? 'คัดลอกแล้ว: ' : 'Copied: ';
+    var mailtoPrefix = lang === 'ko' ? '복사됨: ' : lang === 'vi' ? 'Đã sao chép: ' : lang === 'th' ? 'คัดลอกแล้ว: ' : lang === 'ja' ? 'コピーしました: ' : lang === 'zh-tw' ? '已複製：' : 'Copied: ';
     toast.textContent = mailtoPrefix + email;
     document.body.appendChild(toast);
     requestAnimationFrame(function () { toast.classList.add('is-visible'); });
@@ -2144,7 +2300,7 @@
     var toast = document.createElement('div');
     toast.className = 'kr-mailto-toast';
     var copyLang = getLang();
-    var prefix = copyLang === 'ko' ? '복사됨: ' : copyLang === 'vi' ? 'Đã sao chép: ' : copyLang === 'th' ? 'คัดลอกแล้ว: ' : 'Copied: ';
+    var prefix = copyLang === 'ko' ? '복사됨: ' : copyLang === 'vi' ? 'Đã sao chép: ' : copyLang === 'th' ? 'คัดลอกแล้ว: ' : copyLang === 'ja' ? 'コピーしました: ' : copyLang === 'zh-tw' ? '已複製：' : 'Copied: ';
     toast.textContent = prefix + text;
     document.body.appendChild(toast);
     requestAnimationFrame(function () { toast.classList.add('is-visible'); });
@@ -2172,6 +2328,10 @@
         ? 'Các bài bạn đã thả tim và lộ trình nằm ở đây.'
         : hintLang === 'th'
         ? 'บทความที่กดหัวใจและเส้นทางของคุณอยู่ที่นี่'
+        : hintLang === 'ja'
+        ? 'ハートを押した記事と旅のルートはここで見られます。'
+        : hintLang === 'zh-tw'
+        ? '按過愛心的文章和旅遊路線都在這裡。'
         : 'Your hearted pieces and trip routes are here.';
 
       if (!document.getElementById('kr-header-hint-style')) {
@@ -2200,7 +2360,7 @@
       var closeBtn = document.createElement('button');
       closeBtn.type = 'button';
       closeBtn.className = 'kr-header-hint-close';
-      closeBtn.setAttribute('aria-label', hintLang === 'ko' ? '닫기' : hintLang === 'vi' ? 'Đóng' : hintLang === 'th' ? 'ปิด' : 'Close');
+      closeBtn.setAttribute('aria-label', hintLang === 'ko' ? '닫기' : hintLang === 'vi' ? 'Đóng' : hintLang === 'th' ? 'ปิด' : hintLang === 'ja' ? '閉じる' : hintLang === 'zh-tw' ? '關閉' : 'Close');
       closeBtn.textContent = '\u00d7';
       closeBtn.addEventListener('click', function () {
         bubble.classList.remove('is-visible');
@@ -2243,13 +2403,19 @@
     var lang = htmlLang.indexOf('ko') === 0 ? 'ko'
       : htmlLang.indexOf('vi') === 0 ? 'vi'
       : htmlLang.indexOf('th') === 0 ? 'th'
+      : htmlLang.indexOf('ja') === 0 ? 'ja'
+      : htmlLang.indexOf('zh') === 0 ? 'zh-tw'
       : /(^|\/)ko(\/|$)/.test(location.pathname) ? 'ko'
       : /(^|\/)vi(\/|$)/.test(location.pathname) ? 'vi'
       : /(^|\/)th(\/|$)/.test(location.pathname) ? 'th'
+      : /(^|\/)ja(\/|$)/.test(location.pathname) ? 'ja'
+      : /(^|\/)zh-tw(\/|$)/.test(location.pathname) ? 'zh-tw'
       : 'en';
     var label = lang === 'ko' ? '맨 위로 이동'
       : lang === 'vi' ? 'Lên đầu trang'
       : lang === 'th' ? 'กลับไปด้านบน'
+      : lang === 'ja' ? 'ページの先頭へ'
+      : lang === 'zh-tw' ? '回到頁首'
       : 'Back to top';
 
     var btn = document.createElement('button');
@@ -2299,7 +2465,9 @@
     ko: ['사진 크게 보기', '닫기', '이전 사진', '다음 사진'],
     en: ['View photo larger', 'Close', 'Previous photo', 'Next photo'],
     vi: ['Xem ảnh lớn', 'Đóng', 'Ảnh trước', 'Ảnh tiếp theo'],
-    th: ['ดูภาพขนาดใหญ่', 'ปิด', 'ภาพก่อนหน้า', 'ภาพถัดไป']
+    th: ['ดูภาพขนาดใหญ่', 'ปิด', 'ภาพก่อนหน้า', 'ภาพถัดไป'],
+    ja: ['写真を拡大', '閉じる', '前の写真', '次の写真'],
+    zh: ['放大照片', '關閉', '上一張', '下一張']
   };
   function boot() {
     if (document.getElementById('lb')) { return; }
@@ -2462,7 +2630,7 @@
     try { sessionStorage.setItem(KEY, pageCity); } catch (e) {}
   }
   var city = pageCity === 'korea' ? (remembered || 'busan') : pageCity;
-  var m = location.pathname.match(/^\/(ko|vi|th)\//);
+  var m = location.pathname.match(/^\/(ko|vi|th|ja|zh-tw)\//);
   var lang = m ? m[1] : 'en';
   var langPrefix = m ? '/' + m[1] + '/' : '/';
 
@@ -2470,7 +2638,7 @@
   function cityPath(c) { return c === 'busan' ? '' : c + '/'; }
 
   if (pageCity === 'korea' && city !== 'busan') {
-    var re = /^\/((?:ko|vi|th)\/)?(?:(trip-planner|getting-around|taste|long-stay)\/)?(index\.html)?$/;
+    var re = /^\/((?:ko|vi|th|ja|zh-tw)\/)?(?:(trip-planner|getting-around|taste|long-stay)\/)?(index\.html)?$/;
     Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
       var u;
       try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { return; }
@@ -2485,8 +2653,9 @@
   var slot = document.querySelector('[data-kr-cities]');
   if (!slot) { return; }
   fetch('/data/cities.json').then(function (r) { return r.json(); }).then(function (cities) {
-    var label = { en: 'Cities', ko: '도시', vi: 'Thành phố', th: 'เมือง' }[lang] || 'Cities';
-    var links = cities.filter(function (c) { return c.id !== city; }).map(function (c) {
+    var label = { en: 'Cities', ko: '도시', vi: 'Thành phố', th: 'เมือง', ja: '都市', 'zh-tw': '城市' }[lang] || 'Cities';
+    // A city may list "langs" in cities.json: it is only offered in those languages.
+    var links = cities.filter(function (c) { return c.id !== city && (!c.langs || c.langs.indexOf(lang) !== -1); }).map(function (c) {
       var name = (c.name && (c.name[lang] || c.name.en)) || c.id;
       return '<a href="' + langPrefix + cityPath(c.id) + '">' + name + '</a>';
     }).join('');

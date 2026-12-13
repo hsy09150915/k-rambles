@@ -20,6 +20,8 @@ LIKE = {
     "ko": ("이 글 저장하기", "이 기기에만 저장돼요 — 다른 폰·브라우저로 바꾸면 사라져요. 인기 있는 글을 파악하는 데도 도움돼요."),
     "vi": ("Lưu bài này", "Chỉ lưu trên thiết bị này — đổi điện thoại hoặc trình duyệt khác sẽ mất. Cũng giúp chúng tôi biết bài nào được quan tâm nhiều."),
     "th": ("บันทึกบทความนี้", "บันทึกไว้ในอุปกรณ์นี้เท่านั้น — หากเปลี่ยนโทรศัพท์หรือเบราว์เซอร์ ข้อมูลจะหายไป นอกจากนี้ยังช่วยให้เรารู้ว่าบทความไหนได้รับความนิยม"),
+    "ja": ("この記事を保存", "この端末にだけ保存されます。スマホやブラウザを変えると消えます。人気の記事を知る手がかりにもなります。"),
+    "zh-tw": ("收藏這篇文章", "只會存在這台裝置上，換手機或瀏覽器就會消失。也能幫我們了解哪些文章比較受歡迎。"),
     "en": ("Save this piece", "Saved on this device only — switch phones or browsers and it’s gone. Also helps us see what’s popular."),
 }
 
@@ -31,10 +33,11 @@ def esc(s):
 def lang_of(text, rel):
     m = re.search(r'<html\b[^>]*\blang="([^"]+)"', text, re.I)
     l = (m.group(1) if m else "").lower()
-    for k in ("ko", "vi", "th", "en"):
+    if l.startswith("zh"): return "zh-tw"
+    for k in ("ko", "vi", "th", "ja", "en"):
         if l.startswith(k): return k
     first = rel.split("/")[0]
-    return first if first in ("ko", "vi", "th") else "en"
+    return first if first in ("ko", "vi", "th", "ja", "zh-tw") else "en"
 
 def tile(item, asset_base, lang, article_base=""):
     label, title = LIKE[lang]
@@ -54,6 +57,8 @@ DISH_TXT = {
     "en": ("Pick a dish", "Tap a photo to jump to that dish in its guide.", ["All", "Seafood", "Meat", "Others"], "Dishes covered on this board", "Filter by type", "Scroll left", "Scroll right"),
     "ko": ("음식으로 고르기", "사진을 누르면 그 음식을 다룬 글의 해당 부분으로 바로 가요.", ["전체", "해산물", "고기류", "기타"], "이 보드에서 다루는 음식", "종류별로 보기", "왼쪽으로", "오른쪽으로"),
     "vi": ("Chọn theo món", "Bấm vào ảnh để đến đúng phần nói về món đó trong bài.", ["Tất cả", "Hải sản", "Thịt", "Khác"], "Các món trong mục này", "Lọc theo loại", "Cuộn sang trái", "Cuộn sang phải"),
+    "ja": ("料理から選ぶ", "写真を押すと、その料理を紹介している記事の該当部分に移動します。", ["すべて", "海鮮", "肉料理", "その他"], "このボードで紹介している料理", "種類で絞り込む", "左へスクロール", "右へスクロール"),
+    "zh-tw": ("依料理挑選", "點照片就會跳到介紹這道料理的文章段落。", ["全部", "海鮮", "肉類", "其他"], "這個分類介紹的料理", "依類型篩選", "向左捲動", "向右捲動"),
     "th": ("เลือกตามเมนู", "แตะรูปเพื่อไปยังส่วนของเมนูนั้นในบทความ", ["ทั้งหมด", "อาหารทะเล", "เนื้อสัตว์", "อื่น ๆ"], "เมนูที่มีในบอร์ดนี้", "กรองตามประเภท", "เลื่อนไปทางซ้าย", "เลื่อนไปทางขวา"),
 }
 CATS = ["all", "seafood", "meat", "other"]
@@ -71,6 +76,8 @@ def dish_strip(lang, items, article_base=""):
         if url(d["article"]) is None:
             continue  # 이 도시 허브에 없는 글의 음식은 띠에서 뺌
         href = article_base + url(d["article"]) + ("#" + d["anchor"] if d.get("anchor") else "")
+        if lang not in d["name"]:
+            continue  # 그 언어 이름이 아직 없는 음식은 띠에서 뺌(다른 언어 이름을 대신 쓰지 않음)
         name = d["name"][lang]
         ko = "" if lang == "ko" else '<span class="dish-ko">%s</span>' % esc(d["ko"])
         cards.append('<a class="dish" data-cat="%s" href="%s"><div class="dish-img"><img src="/assets/thumbs/dishes/%s.jpg" alt="%s" width="320" height="320" loading="lazy"></div><p class="dish-name">%s%s</p></a>'

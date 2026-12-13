@@ -1,4 +1,4 @@
 [
-  { "id": "busan", "name": { "en": "Busan", "ko": "부산", "vi": "Busan", "th": "ปูซาน" } },
-  { "id": "gyeongju", "name": { "en": "Gyeongju", "ko": "경주", "vi": "Gyeongju", "th": "คย็องจู" } }
+  { "id": "busan", "name": { "en": "Busan", "ko": "부산", "vi": "Busan", "th": "ปูซาน", "ja": "釜山", "zh-tw": "釜山" } },
+  { "id": "gyeongju", "name": { "en": "Gyeongju", "ko": "경주", "vi": "Gyeongju", "th": "คย็องจู", "ja": "慶州", "zh-tw": "慶州" }, "langs": ["en", "ko", "vi", "th"] }
 ]

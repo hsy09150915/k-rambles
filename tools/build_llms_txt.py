@@ -7,13 +7,16 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BASE = "https://k-rambles.com"
 SECTIONS = [("trip-planner", "Trip planning"), ("getting-around", "Getting around Busan"),
             ("taste", "Food"), ("long-stay", "Long-stay living")]
-LANGS = [("en", "English", ""), ("ko", "Korean (한국어)", "ko/"), ("vi", "Vietnamese (Tiếng Việt)", "vi/"), ("th", "Thai (ภาษาไทย)", "th/")]
+LANGS = [("en", "English", ""), ("ko", "Korean (한국어)", "ko/"), ("vi", "Vietnamese (Tiếng Việt)", "vi/"), ("th", "Thai (ภาษาไทย)", "th/"),
+         ("ja", "Japanese (日本語)", "ja/"), ("zh-tw", "Traditional Chinese (繁體中文)", "zh-tw/")]
+# 아직 페이지가 없는 언어는 건너뜀(일본어, 번체는 글을 차례로 옮기는 중)
+LANGS = [l for l in LANGS if l[2] == "" or os.path.exists(os.path.join(ROOT, l[2], "index.html"))]
 
 def clean(s): return re.sub(r"\s+", " ", s or "").strip()
 
 out = ["""# K-Rambles
 
-> Busan travel and long-stay information for visitors and foreign residents, checked against official sources (operator websites and official blogs, app-store listings tested by the author, Naver Map and Google Maps for transport, Busan local-government sites). Written by a Korean who has lived in Busan for decades. Available in English, Korean, Vietnamese and Thai. Each article shows its date; fares, schedules and opening details can change.
+> Busan travel and long-stay information for visitors and foreign residents, checked against official sources (operator websites and official blogs, app-store listings tested by the author, Naver Map and Google Maps for transport, Busan local-government sites). Written by a Korean who has lived in Busan for decades. Available in English, Korean, Vietnamese and Thai, with a growing set of articles in Japanese and Traditional Chinese (Taiwan). Each article shows its date; fares, schedules and opening details can change.
 
 - About and method: %s/about.html
 - Sitemap: %s/sitemap.xml
@@ -26,9 +29,11 @@ for code, label, prefix in LANGS:
         m = re.search(r'<link rel="canonical" href="([^"]+)"', open(os.path.join(ROOT, rel), encoding="utf-8").read())
         assert m, "canonical 없음: " + rel
         return m.group(1)
-    out.append("- Category pages: " + ", ".join("[%s](%s)" % (n, canon("%s%s/index.html" % (prefix, s))) for s, n in SECTIONS) + "\n")
-    for sec, name in SECTIONS:
-        items = json.load(open(os.path.join(ROOT, "data", "%s-%s.json" % (sec, code)), encoding="utf-8"))
+    secs = [(s, n) for s, n in SECTIONS if os.path.exists(os.path.join(ROOT, prefix, s, "index.html"))]  # 게시판이 없는 언어(ja, zh-tw의 장기체류)는 건너뜀
+    out.append("- Category pages: " + ", ".join("[%s](%s)" % (n, canon("%s%s/index.html" % (prefix, s))) for s, n in secs) + "\n")
+    for sec, name in secs:
+        jp = os.path.join(ROOT, "data", "%s-%s.json" % (sec, code))
+        items = json.load(open(jp, encoding="utf-8")) if os.path.exists(jp) else []
         items = sorted(items, key=lambda i: i.get("date") or "0000-00-00", reverse=True)
         out.append("### %s\n" % name)
         for i in items:
