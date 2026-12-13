@@ -213,7 +213,7 @@
   }
 
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Work Sans", ui-sans-serif, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Work Sans", ui-sans-serif, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; word-break: normal; line-break: strict; overflow-wrap: break-word; }
 
   html { font-size: 100%; }
   html[data-fs="xs"] { font-size: 85%; }
@@ -283,7 +283,7 @@
   .terminal-photo figcaption strong { color: var(--ink); }
 
   table.data-table { width: 100%; border-collapse: collapse; background: var(--paper-raised); font-size: 0.92rem; margin: 4px 0 18px; display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-  table.data-table th, table.data-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); word-break: keep-all; overflow-wrap: break-word; vertical-align: top; }
+  table.data-table th, table.data-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); word-break: normal; line-break: strict; overflow-wrap: break-word; vertical-align: top; }
   table.data-table th:first-child, table.data-table td:first-child { padding-left: 16px; }
   table.data-table th:last-child, table.data-table td:last-child { padding-right: 16px; }
   table.data-table thead th { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; color: var(--ink-soft); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.03em; border-bottom: 1px solid var(--line-strong); }
@@ -317,7 +317,7 @@
   .diagram-arrow { width: 14px; height: 14px; stroke: rgba(238,242,251,0.5); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; align-self: center; }
 
   table.transfer-table { width: 100%; border-collapse: collapse; background: rgba(255,255,255,0.06); font-size: 0.9rem; margin-top: 16px; border-radius: 10px; overflow: hidden; }
-  table.transfer-table th, table.transfer-table td { text-align: left; padding: 10px 14px; word-break: keep-all; overflow-wrap: break-word; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.14); }
+  table.transfer-table th, table.transfer-table td { text-align: left; padding: 10px 14px; word-break: normal; line-break: strict; overflow-wrap: break-word; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.14); }
   table.transfer-table thead th { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.7; font-weight: 700; }
   table.transfer-table tbody tr:last-child td { border-bottom: none; }
   .t-ok, .t-no { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }

@@ -134,9 +134,22 @@
   var LANG_ORDER = ['en', 'ja', 'zh-tw', 'vi', 'th', 'ko'];
   var LANG_LABEL = { en: 'EN', ko: '한글', vi: 'VI', th: 'TH', ja: '日本語', 'zh-tw': '繁中' };
 
+  // With six languages the switch no longer fits on one line on a phone (more so at the
+  // largest text size), so let it wrap and let the header's right side shrink.
+  function addLangSwitchCss() {
+    if (document.getElementById('kr-lang-switch-css')) { return; }
+    var st = document.createElement('style');
+    st.id = 'kr-lang-switch-css';
+    st.textContent = 'header.site .header-right{min-width:0}' +
+      '.lang-switch{flex-wrap:wrap;justify-content:flex-end;row-gap:4px;min-width:0}' +
+      '@media (max-width:480px){.lang-switch{gap:2px}.lang-switch a,.lang-switch span.current{padding:3px 5px}}';
+    document.head.appendChild(st);
+  }
+
   function renderLangSwitches() {
     var nodes = document.querySelectorAll('.lang-switch[data-key]');
     if (!nodes.length) { return; }
+    addLangSwitchCss();
     var myLang = getLang();
     fetchJSON('/data/translations.json').then(function (manifest) {
       nodes.forEach(function (node) {

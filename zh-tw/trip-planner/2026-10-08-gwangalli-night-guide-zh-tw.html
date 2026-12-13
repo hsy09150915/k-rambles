@@ -175,7 +175,7 @@
   }
 
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Work Sans", ui-sans-serif, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Work Sans", ui-sans-serif, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; word-break: normal; line-break: strict; overflow-wrap: break-word; }
 
   html { font-size: 100%; }
   html[data-fs="xs"] { font-size: 85%; }
@@ -370,7 +370,7 @@
   @media (max-width: 560px) { table.data-table.keep td, table.data-table.keep th { padding: 10px 11px; font-size: 0.92rem; } }
   table.data-table.keep td:first-child, table.data-table.keep th { white-space: normal; }
   /* keep-fit: 글자를 크게 하면 첫 칸도 줄바꿈 허용 */
-  html[data-fs] table.data-table.keep td:first-child, html[data-fs] table.data-table.keep th { white-space: normal; word-break: keep-all; overflow-wrap: normal; }
+  html[data-fs] table.data-table.keep td:first-child, html[data-fs] table.data-table.keep th { white-space: normal; word-break: normal; line-break: strict; overflow-wrap: normal; }
   .faq-list { margin: 6px 0 4px; border-top: 1px solid var(--line); }
   .faq-item { padding: 16px 4px; border-bottom: 1px solid var(--line); }
   .faq-q { font-size: 1.02rem; line-height: 1.45; margin: 0 0 8px; font-weight: 700; color: var(--navy-ink, var(--navy)); }
