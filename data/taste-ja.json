@@ -1,5 +1,18 @@
 [
   {
+    "title": "釜山の代表的な料理5つ：東莱パジョン、オムク、ナッコプセ、テジクッパ、ミルミョン",
+    "url": "2026-10-23-busan-signature-foods-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-signature-foods-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "木のテーブルに置かれた真鍮のお盆に、東莱パジョンとおかず",
+    "badge": null,
+    "like_id": "taste/2026-10-23-busan-signature-foods-guide-ja.html",
+    "date": "2026-10-23",
+    "kw": "釜山グルメ 名物料理 東莱パジョン パジョン オムク 練り物 三進オムク ムルトック ナッコプセ チョバンナクチ テジクッパ ミルミョン チャガルチ 釜田市場 アレルギー",
+    "city": "busan",
+    "locations": []
+  },
+  {
     "title": "釜山市民が選んだテジクッパ（豚肉クッパ）20店",
     "url": "2026-09-23-busan-dwaeji-gukbap-20-ja.html",
     "thumb": "assets/thumbs/taste/busan-dwaeji-gukbap-20.jpg",
@@ -130,6 +143,56 @@
         "address": "부산 해운대구 중동 1373-10",
         "lat": 35.1632254,
         "lng": 129.164877
+      }
+    ]
+  },
+  {
+    "title": "釜山の小麦粉の冷麺「ミルミョン」：冷麺とどう違う？",
+    "url": "2026-09-06-milmyeon-guide-ja.html",
+    "thumb": "assets/thumbs/taste/milmyeon-guide.jpg",
+    "label": "食の話 · 公開中",
+    "alt": "ゆで卵と薄切り肉がのった、氷の浮く冷たいスープの釜山のミルミョン",
+    "badge": null,
+    "like_id": "taste/2026-09-06-milmyeon-guide-ja.html",
+    "date": "2026-09-06",
+    "kw": "ミルミョン 小麦粉 冷麺 釜山 内浩冷麺 開琴ミルミョン 国際ミルミョン 草梁ミルミョン 海雲台 西面 milmyeon",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "内浩冷麺",
+        "address": "부산 남구 우암번영로26번길 17",
+        "lat": 35.1264806,
+        "lng": 129.0708398
+      },
+      {
+        "name": "開琴ミルミョン",
+        "address": "부산 부산진구 가야대로482번길 9-4",
+        "lat": 35.1525471,
+        "lng": 129.0250787
+      },
+      {
+        "name": "国際ミルミョン 本店",
+        "address": "부산 연제구 중앙대로1235번길 23-6",
+        "lat": 35.1969012,
+        "lng": 129.07784
+      },
+      {
+        "name": "草梁ミルミョン",
+        "address": "부산 동구 중앙대로 225",
+        "lat": 35.1173368,
+        "lng": 129.0405937
+      },
+      {
+        "name": "海雲台伽倻ミルミョン",
+        "address": "부산 해운대구 좌동순환로 27",
+        "lat": 35.1688511,
+        "lng": 129.1663484
+      },
+      {
+        "name": "春夏秋冬ミルミョン 西面本店",
+        "address": "부산 부산진구 서면문화로 48-1",
+        "lat": 35.1614774,
+        "lng": 129.0555153
       }
     ]
   },

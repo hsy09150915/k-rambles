@@ -1,5 +1,18 @@
 [
   {
+    "title": "釜山 5 大代表美食：東萊蔥餅、魚板、炒章魚蝦腸、豬肉湯飯和小麥冷麵",
+    "url": "2026-10-23-busan-signature-foods-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-signature-foods-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "木桌上的黃銅托盤，擺著東萊蔥餅和小菜",
+    "badge": null,
+    "like_id": "taste/2026-10-23-busan-signature-foods-guide-zh-tw.html",
+    "date": "2026-10-23",
+    "kw": "釜山美食 代表料理 東萊蔥餅 蔥餅 魚板 三進魚板 水年糕 炒章魚蝦腸 낙곱새 朝紡章魚 豬肉湯飯 小麥冷麵 札嘎其 釜田市場 過敏",
+    "city": "busan",
+    "locations": []
+  },
+  {
     "title": "釜山市民票選的 20 家豬肉湯飯",
     "url": "2026-09-23-busan-dwaeji-gukbap-20-zh-tw.html",
     "thumb": "assets/thumbs/taste/busan-dwaeji-gukbap-20.jpg",
@@ -130,6 +143,56 @@
         "address": "부산 해운대구 중동 1373-10",
         "lat": 35.1632254,
         "lng": 129.164877
+      }
+    ]
+  },
+  {
+    "title": "釜山的麵粉冷麵「小麥冷麵」：和冷麵有什麼不同？",
+    "url": "2026-09-06-milmyeon-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/milmyeon-guide.jpg",
+    "label": "美食故事 · 已發布",
+    "alt": "放著水煮蛋和肉片、湯裡浮著碎冰的釜山小麥冷麵",
+    "badge": null,
+    "like_id": "taste/2026-09-06-milmyeon-guide-zh-tw.html",
+    "date": "2026-09-06",
+    "kw": "小麥冷麵 麵粉 冷麵 釜山 內浩冷麵 開琴小麥冷麵 國際小麥冷麵 草梁小麥冷麵 海雲台 西面 milmyeon",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "Naeho Naengmyeon",
+        "address": "부산 남구 우암번영로26번길 17",
+        "lat": 35.1264806,
+        "lng": 129.0708398
+      },
+      {
+        "name": "Gaegeum Milmyeon",
+        "address": "부산 부산진구 가야대로482번길 9-4",
+        "lat": 35.1525471,
+        "lng": 129.0250787
+      },
+      {
+        "name": "Gukje Milmyeon 總店",
+        "address": "부산 연제구 중앙대로1235번길 23-6",
+        "lat": 35.1969012,
+        "lng": 129.07784
+      },
+      {
+        "name": "Choryang Milmyeon",
+        "address": "부산 동구 중앙대로 225",
+        "lat": 35.1173368,
+        "lng": 129.0405937
+      },
+      {
+        "name": "Haeundae Gaya Milmyeon",
+        "address": "부산 해운대구 좌동순환로 27",
+        "lat": 35.1688511,
+        "lng": 129.1663484
+      },
+      {
+        "name": "Chunhachudong Milmyeon 西面總店",
+        "address": "부산 부산진구 서면문화로 48-1",
+        "lat": 35.1614774,
+        "lng": 129.0555153
       }
     ]
   },
