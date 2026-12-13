@@ -25,7 +25,9 @@
     "en": "/taste/2026-11-10-busan-seaside-ramen-spots-en.html",
     "ko": "/ko/taste/2026-11-10-busan-seaside-ramen-spots-ko.html",
     "th": "/th/taste/2026-11-10-busan-seaside-ramen-spots-th.html",
-    "vi": "/vi/taste/2026-11-10-busan-seaside-ramen-spots-vi.html"
+    "vi": "/vi/taste/2026-11-10-busan-seaside-ramen-spots-vi.html",
+    "ja": "/ja/taste/2026-11-10-busan-seaside-ramen-spots-ja.html",
+    "zh-tw": "/zh-tw/taste/2026-11-10-busan-seaside-ramen-spots-zh-tw.html"
   },
   "taste/2026-10-28-busan-pork-stew-guide-en": {
     "en": "/taste/2026-10-28-busan-pork-stew-guide-en.html",
@@ -127,7 +129,9 @@
     "en": "/getting-around/2026-09-13-bus-riding-guide.html",
     "ko": "/ko/getting-around/2026-09-13-bus-riding-guide.html",
     "th": "/th/getting-around/2026-09-13-bus-riding-guide-th.html",
-    "vi": "/vi/getting-around/2026-09-13-bus-riding-guide-vi.html"
+    "vi": "/vi/getting-around/2026-09-13-bus-riding-guide-vi.html",
+    "ja": "/ja/getting-around/2026-09-13-bus-riding-guide-ja.html",
+    "zh-tw": "/zh-tw/getting-around/2026-09-13-bus-riding-guide-zh-tw.html"
   },
   "getting-around/2026-09-13-korea-sim-esim-guide": {
     "en": "/getting-around/2026-09-13-korea-sim-esim-guide.html",
@@ -149,19 +153,25 @@
     "en": "/getting-around/2026-09-23-busan-tax-refund-en.html",
     "ko": "/ko/getting-around/2026-09-23-busan-tax-refund-ko.html",
     "th": "/th/getting-around/2026-09-23-busan-tax-refund-th.html",
-    "vi": "/vi/getting-around/2026-09-23-busan-tax-refund-vi.html"
+    "vi": "/vi/getting-around/2026-09-23-busan-tax-refund-vi.html",
+    "ja": "/ja/getting-around/2026-09-23-busan-tax-refund-ja.html",
+    "zh-tw": "/zh-tw/getting-around/2026-09-23-busan-tax-refund-zh-tw.html"
   },
   "getting-around/2026-09-24-busan-luggage-storage-en": {
     "en": "/getting-around/2026-09-24-busan-luggage-storage-en.html",
     "ko": "/ko/getting-around/2026-09-24-busan-luggage-storage-ko.html",
     "th": "/th/getting-around/2026-09-24-busan-luggage-storage-th.html",
-    "vi": "/vi/getting-around/2026-09-24-busan-luggage-storage-vi.html"
+    "vi": "/vi/getting-around/2026-09-24-busan-luggage-storage-vi.html",
+    "ja": "/ja/getting-around/2026-09-24-busan-luggage-storage-ja.html",
+    "zh-tw": "/zh-tw/getting-around/2026-09-24-busan-luggage-storage-zh-tw.html"
   },
   "getting-around/2026-09-24-korea-card-payment-guide-en": {
     "en": "/getting-around/2026-09-24-korea-card-payment-guide-en.html",
     "ko": "/ko/getting-around/2026-09-24-korea-card-payment-guide-ko.html",
     "th": "/th/getting-around/2026-09-24-korea-card-payment-guide-th.html",
-    "vi": "/vi/getting-around/2026-09-24-korea-card-payment-guide-vi.html"
+    "vi": "/vi/getting-around/2026-09-24-korea-card-payment-guide-vi.html",
+    "ja": "/ja/getting-around/2026-09-24-korea-card-payment-guide-ja.html",
+    "zh-tw": "/zh-tw/getting-around/2026-09-24-korea-card-payment-guide-zh-tw.html"
   },
   "getting-around/2026-09-25-korea-pharmacy-hospital-guide-en": {
     "en": "/getting-around/2026-09-25-korea-pharmacy-hospital-guide-en.html",
@@ -283,7 +293,9 @@
     "en": "/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-en.html",
     "ko": "/ko/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-ko.html",
     "th": "/th/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-th.html",
-    "vi": "/vi/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-vi.html"
+    "vi": "/vi/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-vi.html",
+    "ja": "/ja/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-ja.html",
+    "zh-tw": "/zh-tw/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-zh-tw.html"
   },
   "taste/index": {
     "en": "/taste/",
@@ -363,7 +375,9 @@
     "en": "/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-en.html",
     "ko": "/ko/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-ko.html",
     "th": "/th/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-th.html",
-    "vi": "/vi/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-vi.html"
+    "vi": "/vi/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-vi.html",
+    "ja": "/ja/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-zh-tw.html"
   },
   "trip-planner/index": {
     "en": "/trip-planner/",
@@ -375,7 +389,9 @@
     "en": "/trip-planner/2026-09-29-best-busan-saunas-en.html",
     "ko": "/ko/trip-planner/2026-09-29-best-busan-saunas-ko.html",
     "th": "/th/trip-planner/2026-09-29-best-busan-saunas-th.html",
-    "vi": "/vi/trip-planner/2026-09-29-best-busan-saunas-vi.html"
+    "vi": "/vi/trip-planner/2026-09-29-best-busan-saunas-vi.html",
+    "ja": "/ja/trip-planner/2026-09-29-best-busan-saunas-ja.html",
+    "zh-tw": "/zh-tw/trip-planner/2026-09-29-best-busan-saunas-zh-tw.html"
   },
   "long-stay/2026-09-30-korea-long-stay-housing-guide-en": {
     "en": "/long-stay/2026-09-30-korea-long-stay-housing-guide-en.html",
@@ -515,7 +531,9 @@
     "en": "/taste/2026-11-16-korea-convenience-store-foods-en.html",
     "ko": "/ko/taste/2026-11-16-korea-convenience-store-foods-ko.html",
     "th": "/th/taste/2026-11-16-korea-convenience-store-foods-th.html",
-    "vi": "/vi/taste/2026-11-16-korea-convenience-store-foods-vi.html"
+    "vi": "/vi/taste/2026-11-16-korea-convenience-store-foods-vi.html",
+    "ja": "/ja/taste/2026-11-16-korea-convenience-store-foods-ja.html",
+    "zh-tw": "/zh-tw/taste/2026-11-16-korea-convenience-store-foods-zh-tw.html"
   },
   "gyeongju/index": {
     "en": "/gyeongju/",
@@ -643,7 +661,9 @@
     "en": "/getting-around/2026-11-27-busan-transit-without-cash-en.html",
     "ko": "/ko/getting-around/2026-11-27-busan-transit-without-cash-ko.html",
     "vi": "/vi/getting-around/2026-11-27-busan-transit-without-cash-vi.html",
-    "th": "/th/getting-around/2026-11-27-busan-transit-without-cash-th.html"
+    "th": "/th/getting-around/2026-11-27-busan-transit-without-cash-th.html",
+    "ja": "/ja/getting-around/2026-11-27-busan-transit-without-cash-ja.html",
+    "zh-tw": "/zh-tw/getting-around/2026-11-27-busan-transit-without-cash-zh-tw.html"
   },
   "trip-planner/2026-12-02-busan-tourist-pass-compare-en": {
     "en": "/trip-planner/2026-12-02-busan-tourist-pass-compare-en.html",

@@ -228,7 +228,7 @@
       <label for="expense-paidby" style="font-size:0.88rem;color:var(--ink-soft)">払った人</label>
       <select id="expense-paidby"></select>
     </div>
-    <p class="section-sub" style="margin:12px 0 0">割る人:</p>
+    <p class="section-sub" style="margin:12px 0 0">割り勘する人:</p>
     <div class="split-checks" id="split-checks"></div>
     <div class="row" style="margin-top:14px">
       <button class="btn btn-coral" id="add-expense-btn">費用を追加</button>
@@ -565,7 +565,7 @@
     var paidBy = paidBySelect.value;
     if (!paidBy) { alert('先にメンバーを追加してください。'); return; }
     var splitAmong = Array.prototype.slice.call(splitChecksEl.querySelectorAll('.split-check-box:checked')).map(function (el) { return el.value; });
-    if (!splitAmong.length) { alert('割る人を1人以上選んでください。'); return; }
+    if (!splitAmong.length) { alert('割り勘する人を1人以上選んでください。'); return; }
     state.expenses.push({
       id: Date.now() + '-' + Math.random().toString(36).slice(2, 7),
       desc: descInput.value.trim(),

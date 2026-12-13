@@ -324,6 +324,112 @@
     ]
   },
   {
+    "title": "釜山のおすすめスパとチムジルバン",
+    "url": "2026-09-29-best-busan-saunas-ja.html",
+    "thumb": "assets/thumbs/trip-planner/best-busan-saunas.jpg",
+    "label": "体験 · 公開中",
+    "alt": "釜山のおすすめスパとチムジルバン",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-29-best-busan-saunas-ja.html",
+    "date": "2026-09-29",
+    "kw": "スパ チムジルバン 癒し オーシャンビュー busan sauna jjimjilbang spa land centum city heosimcheong hill spa gwangan haesu world haeundae dongnae ocean view spa healing relaxation",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "スパランド センタムシティ",
+        "address": "35 Centum-namdae-ro, Haeundae-gu, Busan",
+        "lat": 35.169184,
+        "lng": 129.130367
+      },
+      {
+        "name": "虚心庁（農心ホテル温泉）",
+        "address": "137 Oncheon-dong, Dongnae-gu, Busan",
+        "lat": 35.2072,
+        "lng": 129.0784
+      },
+      {
+        "name": "ヒルスパ（海雲台 迎月路）",
+        "address": "11 Dalmaji-gil 117beon-gil, Haeundae-gu, Busan",
+        "lat": 35.16034,
+        "lng": 129.19245,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/ja/product/267802?cid=26774&ud1=Hillspa"
+          }
+        ]
+      },
+      {
+        "name": "広安海水ワールド（ホテル アクアパレス）",
+        "address": "192-5 Gwangan-dong, Suyeong-gu, Busan",
+        "lat": 35.15333,
+        "lng": 129.11889
+      }
+    ]
+  },
+  {
+    "title": "歩かずに楽しむ釜山の眺め：ケーブルカー、展望タワー、ヨット",
+    "url": "2026-09-23-busan-views-cablecar-tower-yacht-ja.html",
+    "thumb": "assets/thumbs/trip-planner/busan-views-cablecar-tower-yacht.jpg",
+    "label": "景色 · 公開中",
+    "alt": "歩かずに楽しむ釜山の眺め：ケーブルカー、展望タワー、ヨット",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-ja.html",
+    "date": "2026-09-23",
+    "kw": "釜山の韓服レンタルガイドを見る（英語） 太宗台（テジョンデ）の旅行ガイド 太宗台の海女村（ヘニョチョン）ガイド（英語） 影島区のほかの見どころを見る songdo marine cable car busan air cruise busan tower yongdusan park songdo yacht amnam park yonggung suspension bridge cloud walk observatory seo-gu jung-gu busan",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "松島海上ケーブルカー（下の駅、松島ベイステーション）",
+        "address": "171 Songdohaebyeon-ro, Seo-gu, Busan",
+        "lat": 35.0766433,
+        "lng": 129.0233986,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/ja/product/19674-busan-air-cruise-songdo-marine-cable-car-ticket-south-korea?cid=26774&ud1=SongdoCablecar"
+          }
+        ]
+      },
+      {
+        "name": "松島海上ケーブルカー（上の駅、松島スカイパーク）",
+        "address": "181 Amnamgongwon-ro, Seo-gu, Busan",
+        "lat": 35.0613785,
+        "lng": 129.0204196,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/ja/product/19674-busan-air-cruise-songdo-marine-cable-car-ticket-south-korea?cid=26774&ud1=SongdoCablecar"
+          }
+        ]
+      },
+      {
+        "name": "釜山タワー（龍頭山公園）",
+        "address": "37-30 Yongdusan-gil, Jung-gu, Busan",
+        "lat": 35.101154,
+        "lng": 129.032335,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/ja/product/19378?cid=26774&ud1=BusanTower"
+          }
+        ]
+      },
+      {
+        "name": "松島のヨット乗り場",
+        "address": "150 Songdohaebyeon-ro, Seo-gu, Busan",
+        "lat": 35.0765204,
+        "lng": 129.0223712,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/ja/product/593956?cid=26774&ud1=SongdoYacht"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "釜山・太宗台ガイド：展望台と影島灯台へ行く無料循環バス",
     "url": "2026-09-22-taejongdae-guide-ja.html",
     "thumb": "assets/thumbs/trip-planner/taejongdae-guide.jpg",

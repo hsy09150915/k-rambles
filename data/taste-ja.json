@@ -1,5 +1,115 @@
 [
   {
+    "title": "韓国のコンビニで外国人がいちばん買う食べもの、韓国人は何を買う？",
+    "url": "2026-11-16-korea-convenience-store-foods-ja.html",
+    "thumb": "assets/thumbs/taste/korea-convenience-store-foods.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "コンビニの冷蔵ケースにずらりと並んだバナナ牛乳",
+    "badge": null,
+    "like_id": "taste/2026-11-16-korea-convenience-store-foods-ja.html",
+    "date": "2026-11-16",
+    "kw": "コンビニ バナナ牛乳 トゥンバラテ ギリシャヨーグルト カムドンラン シッケ 三角キンパ 焼き芋 オルバクサ 釜山 コンビニ korean convenience store convenience store food what to buy at korean convenience store banana milk banana flavored milk ttungba latte banana latte greek yogurt gamdongran soft boiled egg roasted egg sikhye jjimjilbang samgak gimbap triangle gimbap kimbap ramen cup ramen roasted sweet potato dubai chewy cookie honey butter almond cold ramen curry ramen ulbaksa bacchus protein drink protein bar gs25 cu 7-eleven busan convenience store korean snacks 편의점 편의점음식 바나나맛우유 뚱바라떼 그릭요거트 감동란 식혜 삼각김밥 군고구마 얼박사 foods convenience store food",
+    "city": "korea"
+  },
+  {
+    "title": "釜山で海を見ながら韓国ラーメン：自分で作るコンビニから海鮮ラーメンの店まで",
+    "url": "2026-11-10-busan-seaside-ramen-spots-ja.html",
+    "thumb": "assets/thumbs/taste/busan-seaside-ramen-spots.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "海が見える窓辺で、即席ラーメン調理機で作ったラーメン",
+    "badge": null,
+    "like_id": "taste/2026-11-10-busan-seaside-ramen-spots-ja.html",
+    "date": "2026-11-10",
+    "kw": "釜山 ラーメン 漢江ラーメン ラーメン調理機 海鮮ラーメン コンビニ キンパ 多大浦 コンビニ ラーメン ラーメン図書館 海雲台 青沙浦 松亭 広安里 民楽水辺公園 機張 ヒンヨウル文化村 釜山 コンビニ busan ramen korean ramyeon instant ramen cooker ramen machine hangang ramyeon seaside convenience store ocean view ramen library seafood ramyeon haemul-ramyeon convenience store gimbap busan food korean food haeundae cheongsapo songjeong gwangalli millak waterfront park gijang yeonhwa-ri huinnyeoul dadaepo 부산 라면 한강라면 즉석라면 해물라면 편의점 김밥",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "セブンイレブン 釜山海雲台ヒルスパ店",
+        "address": "부산 해운대구 달맞이길117번길 11",
+        "lat": 35.15846719,
+        "lng": 129.17526895
+      },
+      {
+        "name": "emart24 R海雲台青沙浦店",
+        "address": "부산 해운대구 청사포로 129",
+        "lat": 35.16078829,
+        "lng": 129.19286913
+      },
+      {
+        "name": "GS25 松亭プレミアム店",
+        "address": "부산 해운대구 송정해변로 40",
+        "lat": 35.18060935,
+        "lng": 129.20162356
+      },
+      {
+        "name": "CU 民楽水辺公園店",
+        "address": "부산 수영구 민락수변로 95",
+        "lat": 35.1547383,
+        "lng": 129.13107051
+      },
+      {
+        "name": "CU ザ・サンヨン オシリア店",
+        "address": "부산 기장군 기장읍 연화길 24",
+        "lat": 35.21565037,
+        "lng": 129.22484468
+      },
+      {
+        "name": "セブンイレブン 釜山機張蓮花里店",
+        "address": "부산 기장군 기장읍 연화1길 143-2",
+        "lat": 35.21726833,
+        "lng": 129.22619225
+      },
+      {
+        "name": "青沙浦 パダラミョン カフェ",
+        "address": "부산 해운대구 청사포로 125-1",
+        "lat": 35.16085669,
+        "lng": 129.19267455
+      },
+      {
+        "name": "松亭 パダラミョン カフェ",
+        "address": "부산 해운대구 송정구덕포길 104",
+        "lat": 35.17118969,
+        "lng": 129.19746367
+      },
+      {
+        "name": "ヒンヨウル ラミョン",
+        "address": "부산 영도구 절영로 228",
+        "lat": 35.07772212,
+        "lng": 129.04618095
+      },
+      {
+        "name": "ヒンヨウル チョムパン",
+        "address": "부산 영도구 흰여울길 121",
+        "lat": 35.07902167,
+        "lng": 129.04441447
+      },
+      {
+        "name": "オクチョンフェッチプ",
+        "address": "부산 영도구 중리남로 2-21",
+        "lat": 35.06776406,
+        "lng": 129.06589986
+      },
+      {
+        "name": "多大浦ハルメチプ",
+        "address": "부산 사하구 몰운대1길 55",
+        "lat": 35.04523351,
+        "lng": 128.96933335
+      },
+      {
+        "name": "ミポックッチプ",
+        "address": "부산 해운대구 달맞이길62번길 77",
+        "lat": 35.15655089,
+        "lng": 129.17489423
+      },
+      {
+        "name": "松亭ヘニョチプ 機張オシリア店",
+        "address": "부산 기장군 기장읍 공수해안길 57-2",
+        "lat": 35.18599341,
+        "lng": 129.21334571
+      }
+    ]
+  },
+  {
     "title": "釜山の代表的な料理5つ：東莱パジョン、オムク、ナッコプセ、テジクッパ、ミルミョン",
     "url": "2026-10-23-busan-signature-foods-guide-ja.html",
     "thumb": "assets/thumbs/taste/busan-signature-foods-guide.jpg",
@@ -10,6 +120,19 @@
     "date": "2026-10-23",
     "kw": "釜山グルメ 名物料理 東莱パジョン パジョン オムク 練り物 三進オムク ムルトック ナッコプセ チョバンナクチ テジクッパ ミルミョン チャガルチ 釜田市場 アレルギー",
     "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "キャッチテーブルの使い方：韓国の電話番号なしで飲食店を予約する方法",
+    "url": "2026-10-12-busan-restaurant-reservation-waiting-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-restaurant-reservation-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "キャッチテーブルの使い方：韓国の電話番号なしで飲食店を予約する方法",
+    "badge": null,
+    "like_id": "taste/2026-10-12-busan-restaurant-reservation-waiting-guide-ja.html",
+    "date": "2026-10-12",
+    "kw": "飲食店の予約 順番待ち キャッチテーブル NAVERマップの予約 テーブリング 釜山グルメ restaurant reservation waitlist catchtable global naver map tabling busan restaurant foreigner korean phone number remote waitlist deposit",
+    "city": "korea",
     "locations": []
   },
   {
@@ -109,7 +232,7 @@
         "lng": 128.9578653
       },
       {
-        "name": "5ナンメ テジクッパ 鼎冠店",
+        "name": "オナンメ テジクッパ 鼎冠店",
         "address": "부산 기장군 정관읍 구연2로 6",
         "lat": 35.3211903,
         "lng": 129.1820592
@@ -147,7 +270,7 @@
     ]
   },
   {
-    "title": "釜山の小麦粉の冷麺「ミルミョン」：冷麺とどう違う？",
+    "title": "釜山の小麦粉の冷たい麺「ミルミョン」：冷麺とどう違う？",
     "url": "2026-09-06-milmyeon-guide-ja.html",
     "thumb": "assets/thumbs/taste/milmyeon-guide.jpg",
     "label": "食の話 · 公開中",

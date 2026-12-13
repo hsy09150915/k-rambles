@@ -1,6 +1,116 @@
 [
   {
-    "title": "釜山 5 大代表美食：東萊蔥餅、魚板、炒章魚蝦腸、豬肉湯飯和小麥冷麵",
+    "title": "外國人在韓國便利商店最常買的食物，韓國人又買什麼？",
+    "url": "2026-11-16-korea-convenience-store-foods-zh-tw.html",
+    "thumb": "assets/thumbs/taste/korea-convenience-store-foods.jpg",
+    "label": "美食 · 已發布",
+    "alt": "便利商店冰箱裡一排排的香蕉牛奶",
+    "badge": null,
+    "like_id": "taste/2026-11-16-korea-convenience-store-foods-zh-tw.html",
+    "date": "2026-11-16",
+    "kw": "便利商店 香蕉牛奶 胖香蕉拿鐵 希臘優格 感動蛋 甜米露 三角飯糰 烤地瓜 Ulbaksa（얼박사） 釜山便利商店 korean convenience store convenience store food what to buy at korean convenience store banana milk banana flavored milk ttungba latte banana latte greek yogurt gamdongran soft boiled egg roasted egg sikhye jjimjilbang samgak gimbap triangle gimbap kimbap ramen cup ramen roasted sweet potato dubai chewy cookie honey butter almond cold ramen curry ramen ulbaksa bacchus protein drink protein bar gs25 cu 7-eleven busan convenience store korean snacks 편의점 편의점음식 바나나맛우유 뚱바라떼 그릭요거트 감동란 식혜 삼각김밥 군고구마 얼박사 foods convenience store food",
+    "city": "korea"
+  },
+  {
+    "title": "釜山看海吃泡麵的地方：從自己煮的便利商店到海鮮泡麵店",
+    "url": "2026-11-10-busan-seaside-ramen-spots-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-seaside-ramen-spots.jpg",
+    "label": "美食 · 已發布",
+    "alt": "用自動煮麵機煮好的泡麵，放在看得到海的窗邊",
+    "badge": null,
+    "like_id": "taste/2026-11-10-busan-seaside-ramen-spots-zh-tw.html",
+    "date": "2026-11-10",
+    "kw": "釜山泡麵 漢江拉麵（한강라면） 自動煮麵機 海鮮泡麵 便利商店飯捲 多大浦 便利商店泡麵 泡麵圖書館 海雲台 青沙浦 松亭 廣安里 民樂水邊公園 機張 白淺灘文化村 釜山便利商店 busan ramen korean ramyeon instant ramen cooker ramen machine hangang ramyeon seaside convenience store ocean view ramen library seafood ramyeon haemul-ramyeon convenience store gimbap busan food korean food haeundae cheongsapo songjeong gwangalli millak waterfront park gijang yeonhwa-ri huinnyeoul dadaepo 부산 라면 한강라면 즉석라면 해물라면 편의점 김밥",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "7-ELEVEN 釜山海雲台 Hill Spa 店",
+        "address": "부산 해운대구 달맞이길117번길 11",
+        "lat": 35.15846719,
+        "lng": 129.17526895
+      },
+      {
+        "name": "emart24 R 海雲台青沙浦店",
+        "address": "부산 해운대구 청사포로 129",
+        "lat": 35.16078829,
+        "lng": 129.19286913
+      },
+      {
+        "name": "GS25 松亭 Premium 店",
+        "address": "부산 해운대구 송정해변로 40",
+        "lat": 35.18060935,
+        "lng": 129.20162356
+      },
+      {
+        "name": "CU 民樂水邊公園店",
+        "address": "부산 수영구 민락수변로 95",
+        "lat": 35.1547383,
+        "lng": 129.13107051
+      },
+      {
+        "name": "CU The 雙龍 Osiria 店",
+        "address": "부산 기장군 기장읍 연화길 24",
+        "lat": 35.21565037,
+        "lng": 129.22484468
+      },
+      {
+        "name": "7-ELEVEN 釜山機張蓮花里店",
+        "address": "부산 기장군 기장읍 연화1길 143-2",
+        "lat": 35.21726833,
+        "lng": 129.22619225
+      },
+      {
+        "name": "青沙浦 海洋泡麵咖啡廳",
+        "address": "부산 해운대구 청사포로 125-1",
+        "lat": 35.16085669,
+        "lng": 129.19267455
+      },
+      {
+        "name": "松亭 海洋泡麵咖啡廳",
+        "address": "부산 해운대구 송정구덕포길 104",
+        "lat": 35.17118969,
+        "lng": 129.19746367
+      },
+      {
+        "name": "白淺灘泡麵",
+        "address": "부산 영도구 절영로 228",
+        "lat": 35.07772212,
+        "lng": 129.04618095
+      },
+      {
+        "name": "白淺灘小舖",
+        "address": "부산 영도구 흰여울길 121",
+        "lat": 35.07902167,
+        "lng": 129.04441447
+      },
+      {
+        "name": "玉泉生魚片店",
+        "address": "부산 영도구 중리남로 2-21",
+        "lat": 35.06776406,
+        "lng": 129.06589986
+      },
+      {
+        "name": "多大浦奶奶家",
+        "address": "부산 사하구 몰운대1길 55",
+        "lat": 35.04523351,
+        "lng": 128.96933335
+      },
+      {
+        "name": "尾浦盡頭家",
+        "address": "부산 해운대구 달맞이길62번길 77",
+        "lat": 35.15655089,
+        "lng": 129.17489423
+      },
+      {
+        "name": "松亭海女之家 機張 Osiria 店",
+        "address": "부산 기장군 기장읍 공수해안길 57-2",
+        "lat": 35.18599341,
+        "lng": 129.21334571
+      }
+    ]
+  },
+  {
+    "title": "釜山 5 大代表美食：東萊蔥餅、魚板、章魚牛腸鮮蝦鍋、豬肉湯飯和小麥冷麵",
     "url": "2026-10-23-busan-signature-foods-guide-zh-tw.html",
     "thumb": "assets/thumbs/taste/busan-signature-foods-guide.jpg",
     "label": "美食 · 已發布",
@@ -8,8 +118,21 @@
     "badge": null,
     "like_id": "taste/2026-10-23-busan-signature-foods-guide-zh-tw.html",
     "date": "2026-10-23",
-    "kw": "釜山美食 代表料理 東萊蔥餅 蔥餅 魚板 三進魚板 水年糕 炒章魚蝦腸 낙곱새 朝紡章魚 豬肉湯飯 小麥冷麵 札嘎其 釜田市場 過敏",
+    "kw": "釜山美食 代表料理 東萊蔥餅 蔥餅 魚板 三進魚板 水年糕 章魚牛腸鮮蝦鍋 낙곱새 朝紡章魚 豬肉湯飯 小麥冷麵 札嘎其 釜田市場 過敏",
     "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "沒有韓國門號也能訂位、排隊：韓國餐廳 Catchtable Global 使用指南",
+    "url": "2026-10-12-busan-restaurant-reservation-waiting-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-restaurant-reservation-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "沒有韓國門號也能訂位、排隊：韓國餐廳 Catchtable Global 使用指南",
+    "badge": null,
+    "like_id": "taste/2026-10-12-busan-restaurant-reservation-waiting-guide-zh-tw.html",
+    "date": "2026-10-12",
+    "kw": "餐廳訂位 候位 Catchtable Naver 地圖訂位 Tabling 釜山美食 restaurant reservation waitlist catchtable global naver map tabling busan restaurant foreigner korean phone number remote waitlist deposit",
+    "city": "korea",
     "locations": []
   },
   {
