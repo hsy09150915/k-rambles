@@ -123,11 +123,11 @@
     "locations": []
   },
   {
-    "title": "キャッチテーブルの使い方：韓国の電話番号なしで飲食店を予約する方法",
+    "title": "キャッチテーブルの使い方：韓国の電話番号なしで飲食店を予約・順番待ちする方法",
     "url": "2026-10-12-busan-restaurant-reservation-waiting-guide-ja.html",
     "thumb": "assets/thumbs/taste/busan-restaurant-reservation-guide.jpg",
     "label": "グルメ · 公開中",
-    "alt": "キャッチテーブルの使い方：韓国の電話番号なしで飲食店を予約する方法",
+    "alt": "キャッチテーブルの使い方：韓国の電話番号なしで飲食店を予約・順番待ちする方法",
     "badge": null,
     "like_id": "taste/2026-10-12-busan-restaurant-reservation-waiting-guide-ja.html",
     "date": "2026-10-12",
@@ -278,11 +278,11 @@
     "badge": null,
     "like_id": "taste/2026-09-06-milmyeon-guide-ja.html",
     "date": "2026-09-06",
-    "kw": "ミルミョン 小麦粉 冷麺 釜山 内浩冷麺 開琴ミルミョン 国際ミルミョン 草梁ミルミョン 海雲台 西面 milmyeon",
+    "kw": "ミルミョン 小麦粉 冷麺 釜山 内湖冷麺 開琴ミルミョン 国際ミルミョン 草梁ミルミョン 海雲台 西面 milmyeon",
     "city": "busan",
     "locations": [
       {
-        "name": "内浩冷麺",
+        "name": "内湖冷麺",
         "address": "부산 남구 우암번영로26번길 17",
         "lat": 35.1264806,
         "lng": 129.0708398
