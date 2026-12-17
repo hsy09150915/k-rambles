@@ -1,5 +1,93 @@
 [
   {
+    "title": "釜山の体験クラス比較：韓国料理、螺鈿細工、シルバーリング、香水、キンパ、漬け込み酒、テコンドー",
+    "url": "2026-12-10-busan-experience-classes-compare-ja.html",
+    "thumb": "assets/thumbs/trip-planner/busan-experience-classes-compare.jpg",
+    "label": "旅の計画 · 公開中",
+    "alt": "釜山の体験クラス比較",
+    "badge": null,
+    "like_id": "trip-planner/2026-12-10-busan-experience-classes-compare-ja.html",
+    "date": "2026-12-10",
+    "kw": "釜山 体験 釜山 ワンデークラス 釜山 料理教室 螺鈿細工 釜山 シルバーリング 釜山 香水づくり キンパづくり 漬け込み酒づくり 釜山 テコンドー体験 雨の日の釜山 外国人向け 体験 Busan experience one-day class cooking class Korean cooking bibimbap milmyeon mother-of-pearl najeonchilgi Saitgil silver ring workshop Atelier Hosoo perfume making .NOTE FUTURUM kimbap infused liquor damgeumju Art Moiji taekwondo Daeyoung rainy day indoor Klook KKday Gwangalli Haeundae",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "Bapsang Cooking Class（밥상 쿠킹 클래스）",
+        "address": "37 Marine City 3-ro, Haeundae-gu, Busan",
+        "lat": 35.155437,
+        "lng": 129.146562
+      },
+      {
+        "name": "アイラブハンシク クッキングスタジオ（아이러브한식）",
+        "address": "17 Uam-ro 362beon-gil, Nam-gu, Busan",
+        "lat": 35.133938,
+        "lng": 129.068063
+      },
+      {
+        "name": "サイッキル釜山（사잇길부산）螺鈿工芸",
+        "address": "119 Dongmyeong-ro, Nam-gu, Busan",
+        "lat": 35.120188,
+        "lng": 129.110062
+      },
+      {
+        "name": "アトリエホス 広安里店（아뜰리에호수 광안리점）",
+        "address": "38 Gwanganhaebyeon-ro 284beon-gil, Suyeong-gu, Busan",
+        "lat": 35.153562,
+        "lng": 129.125313
+      },
+      {
+        "name": ".NOTE（닷노트）海雲台店",
+        "address": "24 Haeundaehaebyeon-ro 298beon-gil, Haeundae-gu, Busan",
+        "lat": 35.160187,
+        "lng": 129.166562
+      },
+      {
+        "name": "FUTURUM（퓨투룸）香水工房",
+        "address": "3-1 Jungang-daero 81beon-gil, Jung-gu, Busan",
+        "lat": 35.104812,
+        "lng": 129.035688
+      },
+      {
+        "name": "Art Moiji（아트모이지）",
+        "address": "26 Gwanganhaebyeon-ro 294beon-gil, Suyeong-gu, Busan",
+        "lat": 35.155313,
+        "lng": 129.126063
+      },
+      {
+        "name": "XTテヨン テコンドー（XT 대영태권도）",
+        "address": "8 Hwangnyeong-daero 492beon-gil, Nam-gu, Busan",
+        "lat": 35.138063,
+        "lng": 129.107063
+      }
+    ]
+  },
+  {
+    "title": "釜山の観光パス、買うべき？ビジット釜山パスとK-Tour Passの比較と元が取れるかの計算",
+    "url": "2026-12-02-busan-tourist-pass-compare-ja.html",
+    "thumb": "assets/thumbs/trip-planner/busan-tourist-pass-compare.jpg",
+    "label": "旅の計画 · 公開中",
+    "alt": "ビジット釜山パスとK-Tour Passの比較",
+    "badge": null,
+    "like_id": "trip-planner/2026-12-02-busan-tourist-pass-compare-ja.html",
+    "date": "2026-12-02",
+    "kw": "釜山 観光パス ビジット釜山パス K-Tour Pass ロッテワールド釜山 松島海上ケーブルカー 海雲台海辺列車 BUSAN X the SKY スカイラインリュージュ WOWPASS KTX 釜山 Busan pass Busan tourist pass Visit Busan Pass K-Tour Pass 24H 48H BIG3 BIG5 is it worth it Lotte World Busan Songdo cable car Songdo Marine Cable Car Haeundae Beach Train Busan X the Sky Skyline Luge Spa Land Centum City Busan City Tour Arte Museum Museum One Busan Tower SEA LIFE Busan Aquarium WOWPASS KTX Busan discount Korail Pass AREX Klook kiosk Busan Station Gimhae Airport",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "釜山駅（부산역）ビジット釜山パス公式カウンター",
+        "address": "206 Jungang-daero, Dong-gu, Busan",
+        "lat": 35.115225,
+        "lng": 129.042243
+      },
+      {
+        "name": "金海空港（김해공항）国際線ターミナル パスのキオスク",
+        "address": "108 Gonghangjinip-ro, Gangseo-gu, Busan",
+        "lat": 35.172489,
+        "lng": 128.946786
+      }
+    ]
+  },
+  {
     "title": "釜山の宿はどのエリアに？西面、海雲台、広安里、南浦洞、釜山駅を比較",
     "url": "2026-11-22-busan-where-to-stay-areas-ja.html",
     "thumb": "assets/thumbs/trip-planner/busan-where-to-stay-areas.jpg",
@@ -40,6 +128,68 @@
         "address": "206 Jungang-daero, Dong-gu, Busan",
         "lat": 35.1152,
         "lng": 129.0422
+      }
+    ]
+  },
+  {
+    "title": "釜山の伝統市場で買う韓国の生活雑貨：毛布から鍛冶屋の包丁まで",
+    "url": "2026-11-14-busan-market-korean-goods-guide-ja.html",
+    "thumb": "assets/thumbs/trip-planner/busan-market-korean-goods-guide.jpg",
+    "label": "旅の計画 · 公開中",
+    "alt": "人でにぎわう釜山の釜田市場の路地",
+    "badge": null,
+    "like_id": "trip-planner/2026-11-14-busan-market-korean-goods-guide-ja.html",
+    "date": "2026-11-14",
+    "kw": "釜山 ショッピング 伝統市場 釜山鎮市場 釜田市場 カントン市場 ミンク毛布 トゥッペギ 真鍮の器 スプーンと箸のセット 韓国 靴下 イテリタオル アカスリタオル おばあちゃんベスト キムジャンベスト モンペ 螺鈿 ポジャギ 鍛冶屋 カヤテジャンガン 釜山博物館 グッズ 釜山 おみやげ Busan shopping traditional market Busanjin Market Bujeon Market Bupyeong Kkangtong Market Gukje Market mink blanket Korean bedding ttukbaegi brassware yugi spoon chopsticks set Italy towel Korean scrub mitt bath goods Korean socks grandma vest kimjang vest momppae pants halmaenial grandmacore hanbok mother of pearl najeon bojagi knots forge Gaya Forge homi Gimhae Busan Museum goods MU:DS magpie tiger Busan souvenirs korean forge",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "釜山鎮市場（부산진시장）",
+        "address": "24 Jinsijang-ro, Dong-gu, Busan",
+        "lat": 35.1364,
+        "lng": 129.0587
+      },
+      {
+        "name": "海雲台伝統市場（해운대전통시장）",
+        "address": "22-1 Gunam-ro 41beon-gil, Haeundae-gu, Busan",
+        "lat": 35.1614,
+        "lng": 129.1623
+      },
+      {
+        "name": "富平カントン市場（부평깡통시장）",
+        "address": "48 Bupyeong 1-gil, Jung-gu, Busan",
+        "lat": 35.1018,
+        "lng": 129.0267
+      },
+      {
+        "name": "イテリチプ（이태리집）",
+        "address": "11-1 Jung-gu-ro 47beon-gil, Jung-gu, Busan",
+        "lat": 35.102087,
+        "lng": 129.027297
+      },
+      {
+        "name": "国際市場（국제시장）",
+        "address": "Sinchang-dong 4-ga 40-5, Jung-gu, Busan",
+        "lat": 35.1008,
+        "lng": 129.0287
+      },
+      {
+        "name": "釜田駅（부전역）釜田市場前",
+        "address": "783 Jungang-daero, Busanjin-gu, Busan",
+        "lat": 35.162378,
+        "lng": 129.062855
+      },
+      {
+        "name": "カヤテジャンガン（가야대장간）",
+        "address": "67-10 Bonghwangdae-gil, Gimhae-si, Gyeongnam",
+        "lat": 35.230563,
+        "lng": 128.879891
+      },
+      {
+        "name": "釜山博物館ミュージアムショップ",
+        "address": "63 UN pyeonghwa-ro, Nam-gu, Busan",
+        "lat": 35.129513,
+        "lng": 129.094141
       }
     ]
   },
@@ -200,7 +350,7 @@
     "badge": null,
     "like_id": "trip-planner/2026-10-15-busan-haeundae-day-course-ja.html",
     "date": "2026-10-15",
-    "kw": "海雲台 海雲台海水浴場 冬柏島 ヌリマル APEC ザ・ベイ101 マリンシティ 海雲台市場 九南路 海里団キル 東海南部線 ブルーラインパーク 海辺列車 スカイカプセル 尾浦 迎月路 ムーンテンロード 海月展望台 青沙浦 タリットル 釜山 1日コース haeundae",
+    "kw": "海雲台 海雲台海水浴場 冬柏島 ヌリマル APEC ザ・ベイ101 マリンシティ 海雲台市場 クナムロ 海里団キル 東海南部線 ブルーラインパーク 海辺列車 スカイカプセル 尾浦 迎月路 ムーンテンロード 海月展望台 青沙浦 タリットル 釜山 1日コース haeundae",
     "city": "busan",
     "locations": [
       {
@@ -258,6 +408,94 @@
         "address": "56 Millak Sub-yeonbyeon-ro 17beon-gil, Suyeong-gu, Busan",
         "lat": 35.1545,
         "lng": 129.1281
+      }
+    ]
+  },
+  {
+    "title": "二妓台海岸散策路：1993年にようやく開かれた火山岩の崖の道",
+    "url": "2026-10-07-igidae-coastal-walk-guide-ja.html",
+    "thumb": "assets/thumbs/trip-planner/igidae-coastal-walk-guide.jpg",
+    "label": "旅の計画 · 公開中",
+    "alt": "夜の二妓台海岸散策路。ライトアップされた橋と波の打ち寄せる岩の海岸",
+    "badge": null,
+    "like_id": "trip-planner/2026-10-07-igidae-coastal-walk-guide-ja.html",
+    "date": "2026-10-08",
+    "kw": "二妓台 五六島 海岸散策 南区 igidae oryukdo coastal walk nam-gu busan skywalk sea cliff geopark haeundae cruise dongsaengmal volcanic",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "二妓台トンセンマル展望台（이기대 동생말 전망대）",
+        "address": "San 1, Yongho-dong, Nam-gu, Busan",
+        "lat": 35.1319,
+        "lng": 129.1212
+      },
+      {
+        "name": "五六島スカイウォーク（오륙도 스카이워크）",
+        "address": "137 Oryukdo-ro, Nam-gu, Busan",
+        "lat": 35.1016,
+        "lng": 129.1231
+      },
+      {
+        "name": "海雲台遊覧船（해운대유람선、尾浦船着き場）",
+        "address": "33-1 Dalmaji-gil 62beon-gil, Haeundae-gu, Busan",
+        "lat": 35.1587,
+        "lng": 129.1767
+      },
+      {
+        "name": "UN記念公園（UN기념공원）",
+        "address": "93 UN Pyeonghwa-ro, Nam-gu, Busan",
+        "lat": 35.1277,
+        "lng": 129.0957
+      }
+    ]
+  },
+  {
+    "title": "釜山駅や国際旅客ターミナルで時間が空いたら：食事、カフェ、散歩",
+    "url": "2026-10-07-busan-station-layover-guide-ja.html",
+    "thumb": "assets/thumbs/trip-planner/busan-station-layover-guide.jpg",
+    "label": "旅の計画 · 公開中",
+    "alt": "釜山駅前の赤レンガの建物2つと、夜にライトアップされた北港の橋",
+    "badge": null,
+    "like_id": "trip-planner/2026-10-07-busan-station-layover-guide-ja.html",
+    "date": "2026-10-07",
+    "kw": "busan station international ferry terminal layover spare time choryang dwaeji gukbap bonjeon yeongdong milmyeon bokgyeok busandang jeongjitgan brown hands baekje bukhang north port waterfront park sunset night view cafe bakery luggage storage",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "ポンジョンテジクッパ（본전돼지국밥）",
+        "address": "1200-6 Choryang-dong, Dong-gu, Busan",
+        "lat": 35.116,
+        "lng": 129.0391
+      },
+      {
+        "name": "ヨンドンミルミョン＆テジクッパ（영동밀면&돼지국밥）",
+        "address": "12 Jungang-daero 209beon-gil, Dong-gu, Busan",
+        "lat": 35.1155,
+        "lng": 129.0392
+      },
+      {
+        "name": "ポッケオク（복계옥）",
+        "address": "1196-2 Choryang-dong, Dong-gu, Busan",
+        "lat": 35.1158,
+        "lng": 129.0388
+      },
+      {
+        "name": "プサンダン（부산당）",
+        "address": "11 Jungang-daero 209beon-gil, Dong-gu, Busan",
+        "lat": 35.1151,
+        "lng": 129.0397
+      },
+      {
+        "name": "ブラウンハンズペクチェ（브라운핸즈백제）",
+        "address": "Choryang-dong, Dong-gu, Busan",
+        "lat": 35.1153,
+        "lng": 129.0379
+      },
+      {
+        "name": "北港親水公園（북항 친수공원）",
+        "address": "Bukhang, Dong-gu, Busan",
+        "lat": 35.111,
+        "lng": 129.0445
       }
     ]
   },

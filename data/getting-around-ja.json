@@ -26,6 +26,149 @@
     "locations": []
   },
   {
+    "title": "釜山の地下鉄、バス、タクシーに忘れ物をしたときの探し方と遺失物センター",
+    "url": "2026-11-20-busan-subway-lost-items-ja.html",
+    "thumb": "assets/thumbs/getting-around/busan-subway-lost-items.jpg",
+    "label": "落とし物 · 公開中",
+    "alt": "釜山の地下鉄、バス、タクシーの遺失物センター",
+    "badge": null,
+    "like_id": "getting-around/2026-11-20-busan-subway-lost-items-ja.html",
+    "date": "2026-11-20",
+    "kw": "釜山 釜山 地下鉄 遺失物センター 忘れ物 釜山駅 西面 警察民願24 タクシー バス Busan subway lost and found lost item lost property Busan Station lost and found left something on the train Seomyeon Station Busan Transportation Corporation Police Minwon24 LOST112 found items search Donghae Line KTX Busan Station bus taxi Busan-Gimhae Light Rail 1330 phone wallet bag",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "西面駅遺失物センター（유실물센터）",
+        "address": "B730 Jungang-daero, Busanjin-gu, Busan (Seomyeon Station)",
+        "lat": 35.1569375,
+        "lng": 129.0591875
+      }
+    ]
+  },
+  {
+    "title": "釜山で夜に具合が悪くなったら：遅くまで開いている薬局と救急外来のある病院",
+    "url": "2026-11-18-busan-late-night-pharmacy-er-guide-ja.html",
+    "thumb": "assets/thumbs/getting-around/busan-late-night-pharmacy-er-guide.jpg",
+    "label": "健康 · 公開中",
+    "alt": "釜山の深夜薬局と救急外来",
+    "badge": null,
+    "like_id": "getting-around/2026-11-18-busan-late-night-pharmacy-er-guide-ja.html",
+    "date": "2026-11-18",
+    "kw": "釜山 薬局 深夜薬局 公共深夜薬局 救急外来 病院 海雲台 広安里 西面 南浦 チャガルチ Busan pharmacy late-night pharmacy public late-night pharmacy night pharmacy 24 hour pharmacy emergency room ER hospital sick at night Sunday pharmacy holiday Haeundae Gwangalli Seomyeon Nampo Jagalchi Centum City Kyungsung University tertiary hospital referral 119 1330 E-Gen",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "セジョン薬局（세종약국）公共深夜薬局",
+        "address": "151 Gwangnam-ro, Suyeong-gu, Busan",
+        "lat": 35.154888,
+        "lng": 129.117766
+      },
+      {
+        "name": "365ハナ薬局（365하나약국）エルシティ2階",
+        "address": "30 Dalmaji-gil, Haeundae-gu, Busan",
+        "lat": 35.160738,
+        "lng": 129.167828
+      },
+      {
+        "name": "センタムホンウン薬局（센텀홍은약국）公共深夜薬局",
+        "address": "10 Centum 2-ro, Haeundae-gu, Busan",
+        "lat": 35.167812,
+        "lng": 129.131547
+      },
+      {
+        "name": "サナ薬局（사나약국）公共深夜薬局",
+        "address": "701 Jungang-daero, Busanjin-gu, Busan",
+        "lat": 35.155462,
+        "lng": 129.058922
+      },
+      {
+        "name": "テギョン薬局（대경약국）公共深夜薬局",
+        "address": "10 Jagalchi-ro, Seo-gu, Busan",
+        "lat": 35.096037,
+        "lng": 129.025391
+      },
+      {
+        "name": "ポミ薬局（포미약국）公共深夜薬局",
+        "address": "15 Yongso-ro, Nam-gu, Busan",
+        "lat": 35.135937,
+        "lng": 129.100953
+      },
+      {
+        "name": "マリン薬局（마린약국）",
+        "address": "39 Gunam-ro, Haeundae-gu, Busan",
+        "lat": 35.160813,
+        "lng": 129.161516
+      },
+      {
+        "name": "ミユ薬局（미유약국）",
+        "address": "26 Gunam-ro, Haeundae-gu, Busan",
+        "lat": 35.161663,
+        "lng": 129.160203
+      },
+      {
+        "name": "ソミョンチャン薬局（서면짱약국）",
+        "address": "694 Jungang-daero, Busanjin-gu, Busan",
+        "lat": 35.154837,
+        "lng": 129.059422
+      },
+      {
+        "name": "メディスクエア薬局（메디스퀘어약국）",
+        "address": "25 BIFF Gwangjang-ro, Jung-gu, Busan",
+        "lat": 35.098962,
+        "lng": 129.028016
+      },
+      {
+        "name": "ナンポオン薬局（남포온약국）",
+        "address": "66 Gwangbok-ro, Jung-gu, Busan",
+        "lat": 35.098863,
+        "lng": 129.032016
+      },
+      {
+        "name": "東亜大学校病院（동아대학교병원）救急外来",
+        "address": "26 Daesingongwon-ro, Seo-gu, Busan",
+        "lat": 35.120288,
+        "lng": 129.017984
+      },
+      {
+        "name": "仁済大学校 釜山白病院（인제대학교 부산백병원）救急外来",
+        "address": "75 Bokji-ro, Busanjin-gu, Busan",
+        "lat": 35.146137,
+        "lng": 129.020859
+      },
+      {
+        "name": "仁済大学校 海雲台白病院（인제대학교 해운대백병원）救急外来",
+        "address": "875 Haeun-daero, Haeundae-gu, Busan",
+        "lat": 35.173488,
+        "lng": 129.181984
+      },
+      {
+        "name": "釜山大学校病院（부산대학교병원）救急外来",
+        "address": "179 Gudeok-ro, Seo-gu, Busan",
+        "lat": 35.100487,
+        "lng": 129.019047
+      },
+      {
+        "name": "高神大学校福音病院（고신대학교복음병원）救急外来",
+        "address": "262 Gamcheon-ro, Seo-gu, Busan",
+        "lat": 35.080388,
+        "lng": 129.015922
+      }
+    ]
+  },
+  {
+    "title": "ソウルから釜山へのKTX予約ガイド：外国人向け、コレイル公式サイトと海外カードでの予約方法",
+    "url": "2026-10-22-korea-ktx-booking-guide-ja.html",
+    "thumb": "assets/thumbs/getting-around/korea-ktx-booking-guide.jpg",
+    "label": "鉄道 · 公開中",
+    "alt": "春の景色の中、線路を走るKTXの列車",
+    "badge": null,
+    "like_id": "getting-around/2026-10-22-korea-ktx-booking-guide-ja.html",
+    "date": "2026-10-22",
+    "kw": "KTX コレイル コレイル+ コレイルパス ソウル駅 水西駅 釜山駅 列車予約 海外カード SRT KTX Korail Korail+ Korail Pass Seoul Station Suseo Station Busan Station Bujeon Gupo train booking overseas card SRT standing ticket refund high-speed train Seoul Busan",
+    "city": "busan",
+    "locations": []
+  },
+  {
     "title": "韓国でカードが使えないのはなぜ？ 海外カード決済の実践ガイド",
     "url": "2026-09-24-korea-card-payment-guide-ja.html",
     "thumb": "assets/thumbs/getting-around/korea-card-payment-guide.jpg",

@@ -110,6 +110,242 @@
     ]
   },
   {
+    "title": "釜山韓式烤豬肉指南：從五花肉到梅花肉、豬排骨、豬背肋排",
+    "url": "2026-10-28-busan-pork-bbq-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-pork-bbq-guide-v2.jpg",
+    "label": "美食 · 已發布",
+    "alt": "烤網和鐵板上烤著五花肉，桌上擺滿小菜",
+    "badge": null,
+    "like_id": "taste/2026-10-28-busan-pork-bbq-guide-zh-tw.html",
+    "date": "2026-10-28",
+    "kw": "釜山美食 五花肉（삼겹살） 梅花肉（목살） 松阪豬（항정살） 豬排骨（돼지갈비） 豬背肋排（등갈비） busan pork bbq korean pork belly samgyeopsal pork neck moksal hangjeongsal galmaegisal pork skin kkeopdegi dwitgogi yukhoe pork ribs dwaeji galbi charcoal grilled pork ribs pork back ribs deung galbi jjok galbi yangpuni galbijjim busan food korean food for visitors 부산 음식 돼지고기 삼겹살 목살 돼지갈비 등갈비 부산 맛집",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "더바른식당 온천장직영점（Deobareun Sikdang 溫泉場直營店）",
+        "address": "부산 동래구 온천동 210-84",
+        "lat": 35.2189349,
+        "lng": 129.0800979
+      },
+      {
+        "name": "돈베기 광안점（Donbegi 廣安店）",
+        "address": "부산 수영구 민락동 23-16",
+        "lat": 35.1575745,
+        "lng": 129.1268109
+      },
+      {
+        "name": "후발대 서면본점（Hubaldae 西面總店）",
+        "address": "부산 부산진구 부전동 521-25",
+        "lat": 35.1535022,
+        "lng": 129.0570312
+      },
+      {
+        "name": "완벌집 경성대본점（Wanbeoljip 慶星大總店）",
+        "address": "부산 남구 대연동 52-25",
+        "lat": 35.1369525,
+        "lng": 129.1024734
+      },
+      {
+        "name": "석화연 광안 본점（Seokhwayeon 廣安總店）",
+        "address": "부산 수영구 광안동 196-9",
+        "lat": 35.1520705,
+        "lng": 129.116959
+      },
+      {
+        "name": "전포 온담（Jeonpo Ondam）",
+        "address": "부산 부산진구 전포동 675-5",
+        "lat": 35.1566289,
+        "lng": 129.0650327
+      },
+      {
+        "name": "해운대 하선집（Haeundae Haseonjip）",
+        "address": "부산 해운대구 중동 1521-3",
+        "lat": 35.162343,
+        "lng": 129.1772227
+      },
+      {
+        "name": "길촌숯불갈비 서면본점（Gilchon Sutbul-galbi 西面總店）",
+        "address": "부산 부산진구 부전동 117-5",
+        "lat": 35.1583251,
+        "lng": 129.0609543
+      },
+      {
+        "name": "신촌양푼이 서면본점（Sinchon Yangpuni 西面總店）",
+        "address": "부산 부산진구 부전동 168-132",
+        "lat": 35.1564432,
+        "lng": 129.0602822
+      },
+      {
+        "name": "박복순 쪽갈비 연산동본점（Bak Boksun Jjok-galbi 蓮山洞總店）",
+        "address": "부산 연제구 연산동 603-21",
+        "lat": 35.1862068,
+        "lng": 129.0841426
+      },
+      {
+        "name": "부산삼겹살 하단본점（Busan Samgyeopsal 下端總店）",
+        "address": "부산 사하구 하단동 489-9",
+        "lat": 35.1113764,
+        "lng": 128.9637325
+      },
+      {
+        "name": "거북이동네 서면점（Geobugi Dongne 西面店）",
+        "address": "부산 부산진구 부전동 222-3",
+        "lat": 35.1541296,
+        "lng": 129.0622093
+      },
+      {
+        "name": "고반식당 해운대점（Goban Sikdang 海雲台店）",
+        "address": "부산 해운대구 우동 540-6",
+        "lat": 35.1624914,
+        "lng": 129.1585942
+      },
+      {
+        "name": "초필살돼지구이 광안직영점（Chopilsal Dwaeji-gui 廣安直營店）",
+        "address": "부산 수영구 광안동 198-5",
+        "lat": 35.1512296,
+        "lng": 129.1159112
+      },
+      {
+        "name": "두텁삼（Duteopsam）",
+        "address": "부산 기장군 정관읍 매학리 751-4",
+        "lat": 35.3210893,
+        "lng": 129.1815557
+      },
+      {
+        "name": "무쇠김치삼겹 광안점（Musoe Kimchi Samgyeop 廣安店）",
+        "address": "부산 수영구 광안동 202-7",
+        "lat": 35.1496909,
+        "lng": 129.1147545
+      },
+      {
+        "name": "산성식육점 동래본점（Sanseong Sigyukjeom 東萊總店）",
+        "address": "부산 동래구 명륜동 564-9",
+        "lat": 35.2068157,
+        "lng": 129.0819023
+      },
+      {
+        "name": "더금동 부산본점（Deogeumdong 釜山總店）",
+        "address": "부산 남구 대연동 53-10",
+        "lat": 35.1370457,
+        "lng": 129.1016852
+      },
+      {
+        "name": "학장도가 사상본점（Hakjangdoga 沙上總店）",
+        "address": "부산 사상구 학장동 585-91",
+        "lat": 35.1393947,
+        "lng": 128.978955
+      },
+      {
+        "name": "오늘김해뒷고기 하단 본점（Oneul Gimhae Dwitgogi 下端總店）",
+        "address": "부산 사하구 하단동 490-19",
+        "lat": 35.1122101,
+        "lng": 128.9637884
+      },
+      {
+        "name": "평화김해뒷고기 시청점（Pyeonghwa Gimhae Dwitgogi 市廳店）",
+        "address": "부산 연제구 연산동 1505-69",
+        "lat": 35.1830096,
+        "lng": 129.0745309
+      },
+      {
+        "name": "광안목 광안점（Gwanganmok 廣安店）",
+        "address": "부산 수영구 민락동 184-6",
+        "lat": 35.1549641,
+        "lng": 129.1184037
+      },
+      {
+        "name": "명성고깃집 송도점（Myeongseong Gogitjip 松島店）",
+        "address": "부산 서구 암남동 123-27",
+        "lat": 35.0767392,
+        "lng": 129.0242111
+      },
+      {
+        "name": "갈비가맛있다 해운대（Galbigamasitda 海雲台）",
+        "address": "부산 해운대구 우동 618-16",
+        "lat": 35.1624075,
+        "lng": 129.1602281
+      },
+      {
+        "name": "식당3선 센텀점（Sikdang Samseon Centum 店）",
+        "address": "부산 해운대구 재송동 672-1",
+        "lat": 35.1781008,
+        "lng": 129.1262518
+      },
+      {
+        "name": "백양숯불갈비 덕천점（Baegyang Sutbul-galbi 德川店）",
+        "address": "부산 북구 덕천동 401-22",
+        "lat": 35.2101409,
+        "lng": 129.0073528
+      },
+      {
+        "name": "해안숯불갈비 광안리 본점（Haean Sutbul-galbi 廣安里總店）",
+        "address": "부산 수영구 광안동 204-11",
+        "lat": 35.1485593,
+        "lng": 129.114205
+      },
+      {
+        "name": "기와집숯불갈비 화명본점（Giwajip Sutbul-galbi 華明總店）",
+        "address": "부산 북구 화명동 2271-3",
+        "lat": 35.235733,
+        "lng": 129.010496
+      },
+      {
+        "name": "부엉이마을（Bueongi Maeul）",
+        "address": "부산 중구 부평동3가 74-7",
+        "lat": 35.1023681,
+        "lng": 129.0245257
+      },
+      {
+        "name": "부산숯불갈비（Busan Sutbul-galbi）",
+        "address": "부산 중구 신창동3가 3-1",
+        "lat": 35.1022717,
+        "lng": 129.0288902
+      },
+      {
+        "name": "고담 동래직영점（Godam 東萊直營店）",
+        "address": "부산 동래구 명륜동 558-13",
+        "lat": 35.2058988,
+        "lng": 129.0809717
+      },
+      {
+        "name": "문이강 뼈도리（Mun Igang Ppyeodori）",
+        "address": "부산 부산진구 부전동 168-62",
+        "lat": 35.1565318,
+        "lng": 129.0607163
+      },
+      {
+        "name": "등짝（Deungjjak）",
+        "address": "부산 부산진구 부전동 168-107",
+        "lat": 35.155866,
+        "lng": 129.0604928
+      },
+      {
+        "name": "미친쪽갈비（Michin Jjok-galbi）",
+        "address": "부산 중구 부평동2가 55-4",
+        "lat": 35.0995831,
+        "lng": 129.0255493
+      },
+      {
+        "name": "부산쪽쪽갈비 본점（Busan Jjokjjok-galbi 總店）",
+        "address": "부산 부산진구 부전동 516-68",
+        "lat": 35.1557049,
+        "lng": 129.0555836
+      },
+      {
+        "name": "앞산큰골집 부산광안점（Apsan Keungoljip 釜山廣安店）",
+        "address": "부산 수영구 민락동 177-1",
+        "lat": 35.1556957,
+        "lng": 129.122576
+      },
+      {
+        "name": "오쪽이락 광안본점（Ojjogirak 廣安總店）",
+        "address": "부산 수영구 민락동 218-9",
+        "lat": 35.1559022,
+        "lng": 129.1223923
+      }
+    ]
+  },
+  {
     "title": "釜山 5 大代表美食：東萊蔥餅、魚板、章魚牛腸鮮蝦鍋、豬肉湯飯和小麥冷麵",
     "url": "2026-10-23-busan-signature-foods-guide-zh-tw.html",
     "thumb": "assets/thumbs/taste/busan-signature-foods-guide.jpg",
@@ -120,6 +356,19 @@
     "date": "2026-10-23",
     "kw": "釜山美食 代表料理 東萊蔥餅 蔥餅 魚板 三進魚板 水年糕 章魚牛腸鮮蝦鍋 낙곱새 朝紡章魚 豬肉湯飯 小麥冷麵 札嘎其 釜田市場 過敏",
     "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "在釜山上餐廳：外國人最常問的 12 個問題——一個人吃飯、自助、結帳、小費",
+    "url": "2026-10-14-busan-restaurant-etiquette-questions-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-restaurant-etiquette-questions.jpg",
+    "label": "美食 · 已發布",
+    "alt": "在釜山上餐廳：外國人最常問的 12 個問題——一個人吃飯、自助、結帳、小費",
+    "badge": null,
+    "like_id": "taste/2026-10-14-busan-restaurant-etiquette-questions-zh-tw.html",
+    "date": "2026-10-14",
+    "kw": "餐廳禮儀 一個人吃飯 小費 休息時間 過敏 釜山美食 restaurant etiquette eating alone solo dining honbap self service selpeu tipping tip banchan call bell paying allergy vegetarian vegan break time busan restaurant foreigner",
+    "city": "korea",
     "locations": []
   },
   {

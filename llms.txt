@@ -428,11 +428,16 @@
 
 ### Trip planning
 
+- [釜山の体験クラス比較：韓国料理、螺鈿細工、シルバーリング、香水、キンパ、漬け込み酒、テコンドー](https://k-rambles.com/ja/trip-planner/2026-12-10-busan-experience-classes-compare-ja.html) — 2026-12-10
+- [釜山の観光パス、買うべき？ビジット釜山パスとK-Tour Passの比較と元が取れるかの計算](https://k-rambles.com/ja/trip-planner/2026-12-02-busan-tourist-pass-compare-ja.html) — 2026-12-02
 - [釜山の宿はどのエリアに？西面、海雲台、広安里、南浦洞、釜山駅を比較](https://k-rambles.com/ja/trip-planner/2026-11-22-busan-where-to-stay-areas-ja.html) — 2026-11-22
+- [釜山の伝統市場で買う韓国の生活雑貨：毛布から鍛冶屋の包丁まで](https://k-rambles.com/ja/trip-planner/2026-11-14-busan-market-korean-goods-guide-ja.html) — 2026-11-14
 - [釜山の1日、2日、3日の旅行コース：自分の予定に合わせたルートの組み方](https://k-rambles.com/ja/trip-planner/2026-11-06-busan-itinerary-builder-guide-ja.html) — 2026-11-06
 - [釜山東海岸コース：松亭海水浴場、海東龍宮寺、オランデ公園を東海線とバスで](https://k-rambles.com/ja/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-ja.html) — 2026-10-20
 - [釜山・海雲台を1日で歩くルート：冬柏島、海水浴場、ブルーラインパーク、青沙浦](https://k-rambles.com/ja/trip-planner/2026-10-15-busan-haeundae-day-course-ja.html) — 2026-10-15
 - [夜の広安里：ドローンショーの時間、見る場所、行く前に知っておきたいこと](https://k-rambles.com/ja/trip-planner/2026-10-08-gwangalli-night-guide-ja.html) — 2026-10-08
+- [二妓台海岸散策路：1993年にようやく開かれた火山岩の崖の道](https://k-rambles.com/ja/trip-planner/2026-10-07-igidae-coastal-walk-guide-ja.html) — 2026-10-08
+- [釜山駅や国際旅客ターミナルで時間が空いたら：食事、カフェ、散歩](https://k-rambles.com/ja/trip-planner/2026-10-07-busan-station-layover-guide-ja.html) — 2026-10-07
 - [南浦洞と国際市場 — 釜山の旧市街を歩く1日](https://k-rambles.com/ja/trip-planner/2026-10-04-nampo-gukje-market-guide-ja.html) — 2026-10-06
 - [釜山のおすすめスパとチムジルバン](https://k-rambles.com/ja/trip-planner/2026-09-29-best-busan-saunas-ja.html) — 2026-09-29
 - [歩かずに楽しむ釜山の眺め：ケーブルカー、展望タワー、ヨット](https://k-rambles.com/ja/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-ja.html) — 2026-09-23
@@ -445,6 +450,9 @@
 
 - [外国人のための釜山の皮膚科ガイド：クリニックの選び方、料金と英語の相談、施術費の税金還付終了](https://k-rambles.com/ja/getting-around/2026-12-07-busan-skin-clinic-guide-ja.html) — 2026-12-07
 - [釜山のバスと地下鉄に現金なしで乗る方法：決済アプリのQR、海外カード、現金が使えないバス](https://k-rambles.com/ja/getting-around/2026-11-27-busan-transit-without-cash-ja.html) — 2026-11-27
+- [釜山の地下鉄、バス、タクシーに忘れ物をしたときの探し方と遺失物センター](https://k-rambles.com/ja/getting-around/2026-11-20-busan-subway-lost-items-ja.html) — 2026-11-20
+- [釜山で夜に具合が悪くなったら：遅くまで開いている薬局と救急外来のある病院](https://k-rambles.com/ja/getting-around/2026-11-18-busan-late-night-pharmacy-er-guide-ja.html) — 2026-11-18
+- [ソウルから釜山へのKTX予約ガイド：外国人向け、コレイル公式サイトと海外カードでの予約方法](https://k-rambles.com/ja/getting-around/2026-10-22-korea-ktx-booking-guide-ja.html) — 2026-10-22
 - [韓国でカードが使えないのはなぜ？ 海外カード決済の実践ガイド](https://k-rambles.com/ja/getting-around/2026-09-24-korea-card-payment-guide-ja.html) — 2026-09-24
 - [釜山で荷物を預けるには：釜山駅と地下鉄の大型コインロッカーでたいてい解決](https://k-rambles.com/ja/getting-around/2026-09-24-busan-luggage-storage-ja.html) — 2026-09-24
 - [釜山で買い物して税金を取り戻す方法](https://k-rambles.com/ja/getting-around/2026-09-23-busan-tax-refund-ja.html) — 2026-09-23
@@ -461,7 +469,9 @@
 
 - [韓国のコンビニで外国人がいちばん買う食べもの、韓国人は何を買う？](https://k-rambles.com/ja/taste/2026-11-16-korea-convenience-store-foods-ja.html) — 2026-11-16
 - [釜山で海を見ながら韓国ラーメン：自分で作るコンビニから海鮮ラーメンの店まで](https://k-rambles.com/ja/taste/2026-11-10-busan-seaside-ramen-spots-ja.html) — 2026-11-10
+- [釜山の豚焼肉ガイド：サムギョプサル、モクサル、豚カルビ、トゥンカルビ](https://k-rambles.com/ja/taste/2026-10-28-busan-pork-bbq-guide-ja.html) — 2026-10-28
 - [釜山の代表的な料理5つ：東莱パジョン、オムク、ナッコプセ、テジクッパ、ミルミョン](https://k-rambles.com/ja/taste/2026-10-23-busan-signature-foods-guide-ja.html) — 2026-10-23
+- [韓国の飲食店の使い方：外国人がよく聞く12のこと（ひとりごはん、セルフ、会計、チップ）](https://k-rambles.com/ja/taste/2026-10-14-busan-restaurant-etiquette-questions-ja.html) — 2026-10-14
 - [キャッチテーブルの使い方：韓国の電話番号なしで飲食店を予約・順番待ちする方法](https://k-rambles.com/ja/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-ja.html) — 2026-10-12
 - [釜山市民が選んだテジクッパ（豚肉クッパ）20店](https://k-rambles.com/ja/taste/2026-09-23-busan-dwaeji-gukbap-20-ja.html) — 2026-09-23
 - [釜山の小麦粉の冷たい麺「ミルミョン」：冷麺とどう違う？](https://k-rambles.com/ja/taste/2026-09-06-milmyeon-guide-ja.html) — 2026-09-06
@@ -476,11 +486,16 @@
 
 ### Trip planning
 
+- [釜山體驗課程比較：韓國料理、螺鈿工藝、銀戒指、香水、韓式飯捲、泡酒、跆拳道](https://k-rambles.com/zh-tw/trip-planner/2026-12-10-busan-experience-classes-compare-zh-tw.html) — 2026-12-10
+- [釜山觀光通行證值得買嗎？Visit Busan Pass 與 K-Tour Pass 比較與回本試算](https://k-rambles.com/zh-tw/trip-planner/2026-12-02-busan-tourist-pass-compare-zh-tw.html) — 2026-12-02
 - [釜山住哪一區？西面、海雲台、廣安里、南浦洞、釜山站比較](https://k-rambles.com/zh-tw/trip-planner/2026-11-22-busan-where-to-stay-areas-zh-tw.html) — 2026-11-22
+- [在釜山傳統市場買韓國生活用品：從毛毯到打鐵鋪的刀](https://k-rambles.com/zh-tw/trip-planner/2026-11-14-busan-market-korean-goods-guide-zh-tw.html) — 2026-11-14
 - [釜山一日、兩日、三日行程：依自己的計畫排路線](https://k-rambles.com/zh-tw/trip-planner/2026-11-06-busan-itinerary-builder-guide-zh-tw.html) — 2026-11-06
 - [釜山東海岸路線：搭東海線和公車遊松亭海水浴場、海東龍宮寺、Orangdae 公園](https://k-rambles.com/zh-tw/trip-planner/2026-10-19-busan-songjeong-yonggungsa-east-course-zh-tw.html) — 2026-10-20
 - [釜山海雲台一日路線：冬柏島、海水浴場、藍線公園、青沙浦](https://k-rambles.com/zh-tw/trip-planner/2026-10-15-busan-haeundae-day-course-zh-tw.html) — 2026-10-15
 - [廣安里夜晚：無人機表演時間、觀賞地點與出發前須知](https://k-rambles.com/zh-tw/trip-planner/2026-10-08-gwangalli-night-guide-zh-tw.html) — 2026-10-08
+- [釜山二妓台海岸步道：1993 年才開放的火山岩懸崖步道](https://k-rambles.com/zh-tw/trip-planner/2026-10-07-igidae-coastal-walk-guide-zh-tw.html) — 2026-10-08
+- [在釜山站、國際客運碼頭多出幾小時：吃飯、喝咖啡、散步](https://k-rambles.com/zh-tw/trip-planner/2026-10-07-busan-station-layover-guide-zh-tw.html) — 2026-10-07
 - [南浦洞與國際市場——漫步釜山舊城區的一天](https://k-rambles.com/zh-tw/trip-planner/2026-10-04-nampo-gukje-market-guide-zh-tw.html) — 2026-10-06
 - [釜山 SPA 與汗蒸幕推薦](https://k-rambles.com/zh-tw/trip-planner/2026-09-29-best-busan-saunas-zh-tw.html) — 2026-09-29
 - [不用走路看釜山：纜車、展望台和遊艇](https://k-rambles.com/zh-tw/trip-planner/2026-09-23-busan-views-cablecar-tower-yacht-zh-tw.html) — 2026-09-23
@@ -493,6 +508,9 @@
 
 - [外國人的釜山皮膚科指南：怎麼選診所、價格與英文諮詢、已結束的退稅](https://k-rambles.com/zh-tw/getting-around/2026-12-07-busan-skin-clinic-guide-zh-tw.html) — 2026-12-07
 - [釜山公車、地鐵不用現金怎麼搭：行動支付 App 掃 QR、海外信用卡、不收現金公車](https://k-rambles.com/zh-tw/getting-around/2026-11-27-busan-transit-without-cash-zh-tw.html) — 2026-11-27
+- [在釜山地鐵、公車、計程車上掉了東西？找回失物的方法與遺失物中心](https://k-rambles.com/zh-tw/getting-around/2026-11-20-busan-subway-lost-items-zh-tw.html) — 2026-11-20
+- [在釜山半夜不舒服時：晚上營業的藥局和有急診室的醫院](https://k-rambles.com/zh-tw/getting-around/2026-11-18-busan-late-night-pharmacy-er-guide-zh-tw.html) — 2026-11-18
+- [首爾到釜山 KTX 訂票教學：外國旅客用 Korail 官網、海外信用卡購票](https://k-rambles.com/zh-tw/getting-around/2026-10-22-korea-ktx-booking-guide-zh-tw.html) — 2026-10-22
 - [在韓國為什麼刷不了卡？海外信用卡付款實用指南](https://k-rambles.com/zh-tw/getting-around/2026-09-24-korea-card-payment-guide-zh-tw.html) — 2026-09-24
 - [釜山行李寄放：地鐵置物櫃大多就能搞定](https://k-rambles.com/zh-tw/getting-around/2026-09-24-busan-luggage-storage-zh-tw.html) — 2026-09-24
 - [在釜山購物退稅全攻略](https://k-rambles.com/zh-tw/getting-around/2026-09-23-busan-tax-refund-zh-tw.html) — 2026-09-23
@@ -509,7 +527,9 @@
 
 - [外國人在韓國便利商店最常買的食物，韓國人又買什麼？](https://k-rambles.com/zh-tw/taste/2026-11-16-korea-convenience-store-foods-zh-tw.html) — 2026-11-16
 - [釜山看海吃泡麵的地方：從自己煮的便利商店到海鮮泡麵店](https://k-rambles.com/zh-tw/taste/2026-11-10-busan-seaside-ramen-spots-zh-tw.html) — 2026-11-10
+- [釜山韓式烤豬肉指南：從五花肉到梅花肉、豬排骨、豬背肋排](https://k-rambles.com/zh-tw/taste/2026-10-28-busan-pork-bbq-guide-zh-tw.html) — 2026-10-28
 - [釜山 5 大代表美食：東萊蔥餅、魚板、章魚牛腸鮮蝦鍋、豬肉湯飯和小麥冷麵](https://k-rambles.com/zh-tw/taste/2026-10-23-busan-signature-foods-guide-zh-tw.html) — 2026-10-23
+- [在釜山上餐廳：外國人最常問的 12 個問題——一個人吃飯、自助、結帳、小費](https://k-rambles.com/zh-tw/taste/2026-10-14-busan-restaurant-etiquette-questions-zh-tw.html) — 2026-10-14
 - [沒有韓國門號也能訂位、排隊：韓國餐廳 Catchtable Global 使用指南](https://k-rambles.com/zh-tw/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-zh-tw.html) — 2026-10-12
 - [釜山市民票選的 20 家豬肉湯飯](https://k-rambles.com/zh-tw/taste/2026-09-23-busan-dwaeji-gukbap-20-zh-tw.html) — 2026-09-23
 - [釜山的麵粉冷麵「小麥冷麵」：和冷麵有什麼不同？](https://k-rambles.com/zh-tw/taste/2026-09-06-milmyeon-guide-zh-tw.html) — 2026-09-06
