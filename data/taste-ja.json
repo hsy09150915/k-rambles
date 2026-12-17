@@ -346,6 +346,344 @@
     ]
   },
   {
+    "title": "釜山の豚肉料理ガイド：カムジャタン、チェユクポックム、豚プルコギ定食、キムチチゲ",
+    "url": "2026-10-28-busan-pork-stew-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-pork-stew-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "ピョヘジャンクッ、チェユクポックム、テジプルベク、キムチチゲが並んだ韓国の食卓",
+    "badge": null,
+    "like_id": "taste/2026-10-28-busan-pork-stew-guide-ja.html",
+    "date": "2026-10-28",
+    "kw": "釜山グルメ ピョヘジャンクッ カムジャタン チェユクポックム テジプルベク キムチチゲ busan korean pork stew gamjatang pork back-bone stew ppyeo-haejangguk pork bone soup jeyuk-bokkeum spicy stir-fried pork duruchigi dwaeji-bulbaek pork bulgogi set meal kimchi-jjigae kimchi stew kimchi-jjim dwaeji-jjigae busan food korean food 부산 음식 뼈해장국 감자탕 제육볶음 두루치기 돼지불백 김치찌개 김치찜 부산 맛집 gamjatang spicy stir-fried pork bulgogi set meals kimchi jjigae",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "チェピョダグヘジャンクッ（최뼈다구해장국）",
+        "address": "부산 사상구 광장로 22",
+        "lat": 35.1622986,
+        "lng": 128.978925
+      },
+      {
+        "name": "ヌリマウルカムジャタン（누리마을감자탕）西面店",
+        "address": "부산 부산진구 중앙대로 675",
+        "lat": 35.152943,
+        "lng": 129.0588293
+      },
+      {
+        "name": "マンナカムジャタン（맛나감자탕）大淵店",
+        "address": "부산 남구 진남로 17",
+        "lat": 35.1365428,
+        "lng": 129.0913815
+      },
+      {
+        "name": "イバドムカムジャタン（이바돔감자탕）田浦店",
+        "address": "부산 부산진구 중앙대로 808",
+        "lat": 35.1635093,
+        "lng": 129.0641004
+      },
+      {
+        "name": "ナムダルンカムジャタン（남다른감자탕）東莱ラッキー店",
+        "address": "부산 동래구 중앙대로1335번길 81",
+        "lat": 35.2076046,
+        "lng": 129.0734356
+      },
+      {
+        "name": "チョマルカムジャタン（조마루감자탕）東莱店",
+        "address": "부산 동래구 명륜로 130-1",
+        "lat": 35.2055113,
+        "lng": 129.0824415
+      },
+      {
+        "name": "ウットゥクヘジャンクッカムジャタン（우뚝해장국감자탕）海雲台本店",
+        "address": "부산 해운대구 구남로 25",
+        "lat": 35.1618789,
+        "lng": 129.16073
+      },
+      {
+        "name": "チャバッコルトルソッカムジャタン（차밭골돌솥감자탕）",
+        "address": "부산 동래구 금강로124번길 25",
+        "lat": 35.2195379,
+        "lng": 129.0815026
+      },
+      {
+        "name": "ヤンピョンヘジャンクッ（양평해장국）広安本店",
+        "address": "부산 수영구 광일로 6",
+        "lat": 35.1621628,
+        "lng": 129.1134666
+      },
+      {
+        "name": "コダムヒョンプルコギ（고담현불고기）海雲台センタムシティ本店",
+        "address": "부산 해운대구 센텀동로 26",
+        "lat": 35.1719858,
+        "lng": 129.1324908
+      },
+      {
+        "name": "チョンソン食堂（정성식당）釜山大学店",
+        "address": "부산 금정구 금강로 249",
+        "lat": 35.2303732,
+        "lng": 129.0846752
+      },
+      {
+        "name": "ペクソンハンサン（백손한상）水営店",
+        "address": "부산 수영구 광안동 98-18",
+        "lat": 35.1642537,
+        "lng": 129.1147879
+      },
+      {
+        "name": "コンウォンカルビ（공원갈비）龍湖洞本店",
+        "address": "부산 남구 이기대공원로 14",
+        "lat": 35.1241362,
+        "lng": 129.1142181
+      },
+      {
+        "name": "プンウォンジャンシゴルパプサンチプ（풍원장시골밥상집）",
+        "address": "부산 기장군 기장해안로 250",
+        "lat": 35.1974154,
+        "lng": 129.2231972
+      },
+      {
+        "name": "サムデテジプルコギ（삼대돼지불고기）2号店",
+        "address": "부산 동래구 사직로 11",
+        "lat": 35.1961591,
+        "lng": 129.0645219
+      },
+      {
+        "name": "ハスクチプ（하숙집）センタム本店",
+        "address": "부산 해운대구 센텀중앙로 90",
+        "lat": 35.1754921,
+        "lng": 129.1260013
+      },
+      {
+        "name": "ソムンナンプルベク（소문난불백）",
+        "address": "부산 동구 초량로 36",
+        "lat": 35.1206197,
+        "lng": 129.0386264
+      },
+      {
+        "name": "チョリャンウォンジョプルベク（초량원조불백）",
+        "address": "부산 동구 초량로 36",
+        "lat": 35.1206197,
+        "lng": 129.0386264
+      },
+      {
+        "name": "モクァキサ食堂（목화기사식당）",
+        "address": "부산 동래구 차밭골로 19-1",
+        "lat": 35.2162963,
+        "lng": 129.0792433
+      },
+      {
+        "name": "プギョンプルベク（부경불백）",
+        "address": "부산 동구 구봉로 2",
+        "lat": 35.1206983,
+        "lng": 129.0384412
+      },
+      {
+        "name": "ヨンナムテジ（영남돼지）海雲台店",
+        "address": "부산 해운대구 해운대해변로209번가길 13",
+        "lat": 35.1599031,
+        "lng": 129.1553869
+      },
+      {
+        "name": "イ・ハクス ハノクチプキムチチム（이학수 한옥집김치찜）本店",
+        "address": "부산 남구 용소로7번길 79",
+        "lat": 35.1385378,
+        "lng": 129.1041274
+      },
+      {
+        "name": "シゴルトンテジポックム（시골통돼지볶음）釜山大学店",
+        "address": "부산 금정구 부산대학로50번길 37",
+        "lat": 35.2330166,
+        "lng": 129.0862675
+      },
+      {
+        "name": "コラン食堂（고랑식당）",
+        "address": "부산 북구 만덕대로28번길 22",
+        "lat": 35.2097715,
+        "lng": 129.0083848
+      },
+      {
+        "name": "ミョンドンチゲマウル（명동찌개마을）楊亭店",
+        "address": "부산 부산진구 양지로5번길 23",
+        "lat": 35.170686,
+        "lng": 129.0701324
+      },
+      {
+        "name": "ムグンジテジキムチチゲ（묵은지돼지김치찌개）本店",
+        "address": "부산 부산진구 가야대로784번길 43",
+        "lat": 35.1555074,
+        "lng": 129.0574111
+      },
+      {
+        "name": "ペクチェキムチチゲ（백채김치찌개）富民東亜大学店",
+        "address": "부산 서구 구덕로226번길 13",
+        "lat": 35.1048803,
+        "lng": 129.0208307
+      },
+      {
+        "name": "オンマネテジチゲ（엄마네돼지찌개）沙上アップルアウトレット店",
+        "address": "부산 사상구 사상로 201",
+        "lat": 35.1633264,
+        "lng": 128.9819712
+      },
+      {
+        "name": "ケンサンドシクテジチゲ（갱상도식 돼지찌개）楊亭本店",
+        "address": "부산 부산진구 연수로11번길 1",
+        "lat": 35.1736714,
+        "lng": 129.0725511
+      }
+    ]
+  },
+  {
+    "title": "釜山で食べるカニ料理ガイド：カンジャンケジャン、ヤンニョムケジャン、コッケタンの違いと食べ方",
+    "url": "2026-10-26-busan-gejang-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-gejang-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "カンジャンケジャン（간장게장）、醤油ダレに漬けた生のカニ",
+    "badge": null,
+    "like_id": "taste/2026-10-26-busan-gejang-guide-ja.html",
+    "date": "2026-10-26",
+    "kw": "釜山グルメ ケジャン カンジャンケジャン ヤンニョムケジャン コッケタン 釜山ケジャン busan crab busan gejang gejang korean marinated crab ganjang-gejang soy sauce marinated crab raw crab marinated in soy sauce yangnyeom-gejang spicy marinated crab raw crab spicy sauce kkotgetang kkotge-tang crab soup spicy crab soup blue swimming crab kkotge crab dishes korea crab jjim steamed crab kkotge jorim braised crab kkotge twigim fried crab daege jjim snow crab genak jjim how to eat crab korea shellfish allergy korea busan food busan local food korean food for visitors 부산 음식 부산 게장 게장 간장게장 양념게장 꽃게탕 꽃게 꽃게찜 꽃게조림 꽃게튀김 대게찜 게낙찜",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "パク・ミノ カンジャンケジャン研究所（박민호 간장게장 연구소）",
+        "address": "부산 기장군 기장읍 동부리 134-8",
+        "lat": 35.2474375,
+        "lng": 129.2140156
+      },
+      {
+        "name": "チャン・ジニョン カンジャンケジャン 機張ヨンファリ店（장지녕간장게장 기장연화리점）",
+        "address": "부산 기장군 기장읍 연화리 517",
+        "lat": 35.2157125,
+        "lng": 129.2248281
+      },
+      {
+        "name": "サチョン・ケジャンチプ（사천게장집）",
+        "address": "부산 사상구 삼락동 70-19",
+        "lat": 35.1934875,
+        "lng": 128.9855781
+      },
+      {
+        "name": "マサン・ケナクチム、ヘマッキ・カンジャンケジャン（마산게낙찜.해마끼 간장게장）",
+        "address": "부산 해운대구 중동 1124-2",
+        "lat": 35.1603375,
+        "lng": 129.1663594
+      },
+      {
+        "name": "シンサ・コッケダン 海雲台店（신사꽃게당 해운대점）",
+        "address": "부산 해운대구 해운대해변로 257",
+        "lat": 35.1597125,
+        "lng": 129.1595156
+      },
+      {
+        "name": "コッケワ・サランエ・パジダ（꽃게와사랑에빠지다）",
+        "address": "부산 해운대구 중동 1488-9",
+        "lat": 35.1587375,
+        "lng": 129.1827969
+      },
+      {
+        "name": "トド・ケジャン（더도게장）",
+        "address": "부산 해운대구 우동 1435-3",
+        "lat": 35.1554875,
+        "lng": 129.1466406
+      },
+      {
+        "name": "イ・ハジョン カンジャンケジャン（이하정간장게장）",
+        "address": "부산 수영구 광안동 1077-8",
+        "lat": 35.1660125,
+        "lng": 129.1142031
+      },
+      {
+        "name": "コルモク・ケジャン 釜山駅本店（골목게장 부산역본점）",
+        "address": "부산 동구 초량동 1197-8",
+        "lat": 35.1173875,
+        "lng": 129.0418281
+      }
+    ]
+  },
+  {
+    "title": "釜山の鶏料理ガイド：フライドチキンからタッカルビ、タッコムタンまで",
+    "url": "2026-10-26-busan-chicken-dishes-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-chicken-dishes-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "ビールジョッキで乾杯する2人とテーブルのフライドチキン",
+    "badge": null,
+    "like_id": "taste/2026-10-26-busan-chicken-dishes-guide-ja.html",
+    "date": "2026-10-26",
+    "kw": "釜山グルメ タッカルビ タッパル タッポックムタン コプトリタン サムゲタン タッコムタン タッカルグクス タッカンマリ busan chicken busan fried chicken korean fried chicken chimaek chicken and beer dakgalbi spicy stir-fried chicken chicken feet dakbal braised chicken dakbokkeumtang dakdoritang samgyetang ginseng chicken soup dakgomtang chicken noodle soup dak kalguksu dakhanmari whole chicken hot pot busan food busan local food korean food for visitors 부산 음식 닭 요리 치킨 닭갈비 삼계탕 부산 맛집",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "コヒャントンダク（고향통닭）本店",
+        "address": "부산 부산진구 범천동 869-9",
+        "lat": 35.1493007,
+        "lng": 129.0581932
+      },
+      {
+        "name": "チャンインタッカルビ（장인닭갈비）南浦店",
+        "address": "부산 중구 남포동2가 20-3",
+        "lat": 35.0987829,
+        "lng": 129.0307684
+      },
+      {
+        "name": "トルダク（돌닭）本店",
+        "address": "부산 수영구 광안동 183-11",
+        "lat": 35.1506825,
+        "lng": 129.1146501
+      },
+      {
+        "name": "ペジョングァントンネサムゲタン（배종관동래삼계탕）",
+        "address": "부산 동래구 동래로116번길 39",
+        "lat": 35.2052594,
+        "lng": 129.0847535
+      },
+      {
+        "name": "ネンスタンガーデン（냉수탕가든）",
+        "address": "부산 부산진구 가야동 471-2",
+        "lat": 35.14437,
+        "lng": 129.0285753
+      },
+      {
+        "name": "オニャンタッカルグクス（언양닭칼국수）下端店",
+        "address": "부산 사하구 하단동 590-14",
+        "lat": 35.105462,
+        "lng": 128.9655202
+      },
+      {
+        "name": "ミョンソンタッカンマリ（명성닭한마리）",
+        "address": "부산 영도구 대교동1가 163-2",
+        "lat": 35.0925041,
+        "lng": 129.039681
+      }
+    ]
+  },
+  {
+    "title": "釜山の海鮮鍋（ヘムルタン）とシジミ汁（チェチョプクッ）ガイド：頼み方と食べ方",
+    "url": "2026-10-24-busan-seafood-soup-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-seafood-soup-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "辛く煮立って湯気の立つヘムルタン（해물탕、海鮮鍋）の鍋",
+    "badge": null,
+    "like_id": "taste/2026-10-24-busan-seafood-soup-guide-ja.html",
+    "date": "2026-10-24",
+    "kw": "釜山グルメ 釜山の郷土料理 ヘムルタン ヘムルチム チェチョプクッ 釜山 ヘジャンクッ メウンタン busan seafood hot pot busan seafood soup haemultang haemuljjim haemuljeongol maeuntang spicy fish stew braised seafood seafood stew jaecheopguk jaecheop freshwater clam soup small clam soup corbicula clam soup busan hangover soup haejangguk busan local food busan food korean soup guk tang jjigae jeongol jjim difference nakdong river seomjin river crown daisy ssukgat 부산 음식 부산 향토 음식 부산 해장국 해물탕 해물찜 해물전골 재첩국 재첩 매운탕 국 탕 찌개 전골 찜",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "釜山のタコ料理ガイド：炒め物、焼き物から生きたタコまで",
+    "url": "2026-10-24-busan-nakji-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-nakji-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "生きたテナガダコを細かく刻み、青唐辛子、ネギ、ごまをのせて皿に盛ったナクチタンタンイ（낙지탕탕이）",
+    "badge": null,
+    "like_id": "taste/2026-10-24-busan-nakji-guide-ja.html",
+    "date": "2026-10-24",
+    "kw": "釜山グルメ 釜山の郷土料理 ナクチポックム ナクチタンタンイ サンナクチ ヨンポタン チュクミポックム busan octopus busan nakji busan jjukkumi nakji jjukkumi difference octopus dishes korea nakji bokkeum stir-fried octopus spicy stir-fried octopus jobang nakji nakgopsae naksam naksamsae yeonpotang octopus soup nakji horonggui grilled octopus nakji gui jjukkumi bokkeum jjusam jjugop jjugopsae jjukkumi shabu shabu sannakji live octopus raw octopus nakji tangtangi chopped live octopus how to eat live octopus safely busan local food busan food foreigners korea tourism organization 부산 음식 부산 향토 음식 낙지 주꾸미 낙지볶음 조방낙지 낙곱새 낙삼 연포탕 낙지호롱구이 낙지구이 주꾸미볶음 쭈삼 산낙지 낙지탕탕이",
+    "city": "busan",
+    "locations": []
+  },
+  {
     "title": "釜山の代表的な料理5つ：東莱パジョン、オムク、ナッコプセ、テジクッパ、ミルミョン",
     "url": "2026-10-23-busan-signature-foods-guide-ja.html",
     "thumb": "assets/thumbs/taste/busan-signature-foods-guide.jpg",
@@ -356,6 +694,45 @@
     "date": "2026-10-23",
     "kw": "釜山グルメ 名物料理 東莱パジョン パジョン オムク 練り物 三進オムク ムルトック ナッコプセ チョバンナクチ テジクッパ ミルミョン チャガルチ 釜田市場 アレルギー",
     "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "釜山の郷土料理3つ：ふぐスープ、アンコウの辛い蒸し煮、冷たい豚足の頼み方と食べ方",
+    "url": "2026-10-23-busan-local-foods-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-local-foods-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "ネンチェチョッパル（냉채족발）を真上から撮った写真。冷たい豚足のまわりに色とりどりのクラゲと野菜が並んでいる",
+    "badge": null,
+    "like_id": "taste/2026-10-23-busan-local-foods-guide-ja.html",
+    "date": "2026-10-23",
+    "kw": "釜山グルメ 釜山の郷土料理 ポックク 釜山 ふぐ アグチム アグィチム ネンチェチョッパル 富平洞チョッパル通り busan food busan local food busan regional food bokguk pufferfish soup busan pufferfish blowfish soup bokjiri jiri maeuntang agujjim agwijjim spicy braised monkfish monkfish spicy braised monkfish agutang agwitang aguaetang mideodeok bangah korean mint naengchae jokbal cold pig's trotters cold jokbal jellyfish mustard sauce bupyeong-dong jokbal alley geumsu bokguk chowon bokguk okmi agujjim busan jokbal allergy fish allergy shellfish allergy 부산 음식 부산 향토 음식 복국 복어탕 부산 복어 아구찜 아귀찜 아구탕 아귀탕 아구애탕 냉채족발 부평동 족발골목 금수복국 초원복국 옥미아구찜 부산족발",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "釜山のうなぎ料理ガイド：コムジャンオ（ヌタウナギ）、アナゴ、ウナギの見分け方と頼み方",
+    "url": "2026-10-23-busan-eel-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-eel-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "アナゴの刺身（붕장어회、아나고회）を皿に丸く並べたひと皿",
+    "badge": null,
+    "like_id": "taste/2026-10-23-busan-eel-guide-ja.html",
+    "date": "2026-10-23",
+    "kw": "釜山グルメ 釜山のうなぎ料理 コムジャンオ わら焼きコムジャンオ プンジャンオ アナゴの刺身 チャガルチのコムジャンオ横丁 busan eel busan eel dishes eel guide hagfish busan hagfish alley hagfish grilled hagfish kkomjangeo gomjangeo meokjangeo jipbul gomjangeo straw fire hagfish straw-grilled hagfish conger eel saltwater eel sea eel anago anagogui anago hoe conger eel sashimi freshwater eel grilled eel jangeo gui eel restaurant jagalchi market jagalchi hagfish alley gijang gijang hagfish gijang conger eel chilam yeonhwa hagfish is not an eel jawless fish busan food busan local food 부산 장어 곰장어 꼼장어 먹장어 짚불곰장어 붕장어 아나고 아나고회 민물장어 뱀장어 장어구이 자갈치 곰장어골목 기장 곰장어 기장 붕장어",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "韓国のカフェ文化ガイド：真冬のアイスアメリカーノから釜山の田浦カフェ通りまで",
+    "url": "2026-10-15-busan-cafe-culture-guide-ja.html",
+    "thumb": "assets/thumbs/taste/busan-cafe-culture-guide.jpg",
+    "label": "グルメ · 公開中",
+    "alt": "韓国のカフェ文化ガイド：真冬のアイスアメリカーノから釜山の田浦カフェ通りまで",
+    "badge": null,
+    "like_id": "taste/2026-10-15-busan-cafe-culture-guide-ja.html",
+    "date": "2026-10-15",
+    "kw": "カフェ文化 オルジュガ カゴン族 田浦カフェ通り カフェスイーツ 釜山カフェ cafe culture korean cafe eoljuga iced americano kagongjok study cafe instagrammable food photo meokseutageuraem jeonpo cafe street mullae-dong salt bread bingsu croffle dalgona cafe desserts busan cafe 카페 문화 얼죽아 카공족 전포카페거리",
+    "city": "korea",
     "locations": []
   },
   {

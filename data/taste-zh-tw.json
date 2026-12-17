@@ -346,6 +346,344 @@
     ]
   },
   {
+    "title": "釜山豬肉料理指南：從豬骨解酒湯到辣炒豬肉、豬肉烤肉套餐、泡菜鍋",
+    "url": "2026-10-28-busan-pork-stew-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-pork-stew-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "擺著豬骨解酒湯、辣炒豬肉、豬肉烤肉套餐和泡菜鍋的韓式餐桌",
+    "badge": null,
+    "like_id": "taste/2026-10-28-busan-pork-stew-guide-zh-tw.html",
+    "date": "2026-10-28",
+    "kw": "釜山美食 豬骨解酒湯（뼈해장국） 馬鈴薯排骨湯（감자탕） 辣炒豬肉（제육볶음） 豬肉烤肉套餐（돼지불백） 泡菜鍋（김치찌개） busan korean pork stew gamjatang pork back-bone stew ppyeo-haejangguk pork bone soup jeyuk-bokkeum spicy stir-fried pork duruchigi dwaeji-bulbaek pork bulgogi set meal kimchi-jjigae kimchi stew kimchi-jjim dwaeji-jjigae busan food korean food 부산 음식 뼈해장국 감자탕 제육볶음 두루치기 돼지불백 김치찌개 김치찜 부산 맛집 gamjatang spicy stir-fried pork bulgogi set meals kimchi jjigae",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "최뼈다구해장국（Choe Ppyeodagu Haejangguk）",
+        "address": "부산 사상구 광장로 22",
+        "lat": 35.1622986,
+        "lng": 128.978925
+      },
+      {
+        "name": "누리마을감자탕 서면점（Nuri Maeul Gamjatang 西面店）",
+        "address": "부산 부산진구 중앙대로 675",
+        "lat": 35.152943,
+        "lng": 129.0588293
+      },
+      {
+        "name": "맛나감자탕 대연점（Mannagamjatang 大淵店）",
+        "address": "부산 남구 진남로 17",
+        "lat": 35.1365428,
+        "lng": 129.0913815
+      },
+      {
+        "name": "이바돔감자탕 전포점（Ibadom Gamjatang 田浦店）",
+        "address": "부산 부산진구 중앙대로 808",
+        "lat": 35.1635093,
+        "lng": 129.0641004
+      },
+      {
+        "name": "남다른감자탕 동래럭키점（Namdareun Gamjatang 東萊 Lucky 店）",
+        "address": "부산 동래구 중앙대로1335번길 81",
+        "lat": 35.2076046,
+        "lng": 129.0734356
+      },
+      {
+        "name": "조마루감자탕 동래점（Jomaru Gamjatang 東萊店）",
+        "address": "부산 동래구 명륜로 130-1",
+        "lat": 35.2055113,
+        "lng": 129.0824415
+      },
+      {
+        "name": "우뚝해장국감자탕（Uttuk Haejangguk Gamjatang 海雲台總店）",
+        "address": "부산 해운대구 구남로 25",
+        "lat": 35.1618789,
+        "lng": 129.16073
+      },
+      {
+        "name": "차밭골돌솥감자탕（Chabatgol Dolsot Gamjatang）",
+        "address": "부산 동래구 금강로124번길 25",
+        "lat": 35.2195379,
+        "lng": 129.0815026
+      },
+      {
+        "name": "양평해장국 광안본점（Yangpyeong Haejangguk 廣安總店）",
+        "address": "부산 수영구 광일로 6",
+        "lat": 35.1621628,
+        "lng": 129.1134666
+      },
+      {
+        "name": "고담현불고기（Godamhyeon Bulgogi 海雲台 Centum City 總店）",
+        "address": "부산 해운대구 센텀동로 26",
+        "lat": 35.1719858,
+        "lng": 129.1324908
+      },
+      {
+        "name": "정성식당 부산대점（Jeongseong Sikdang 釜山大學店）",
+        "address": "부산 금정구 금강로 249",
+        "lat": 35.2303732,
+        "lng": 129.0846752
+      },
+      {
+        "name": "백손한상 수영점（Baekson Hansang 水營店）",
+        "address": "부산 수영구 광안동 98-18",
+        "lat": 35.1642537,
+        "lng": 129.1147879
+      },
+      {
+        "name": "공원갈비 용호동본점（Gongwon Galbi 龍湖洞總店）",
+        "address": "부산 남구 이기대공원로 14",
+        "lat": 35.1241362,
+        "lng": 129.1142181
+      },
+      {
+        "name": "풍원장시골밥상집（Pungwonjang Sigol Bapsangjip）",
+        "address": "부산 기장군 기장해안로 250",
+        "lat": 35.1974154,
+        "lng": 129.2231972
+      },
+      {
+        "name": "삼대돼지불고기 2호점（Samdae Dwaeji Bulgogi 2 號店）",
+        "address": "부산 동래구 사직로 11",
+        "lat": 35.1961591,
+        "lng": 129.0645219
+      },
+      {
+        "name": "하숙집 센텀본점（Hasukjip Centum 總店）",
+        "address": "부산 해운대구 센텀중앙로 90",
+        "lat": 35.1754921,
+        "lng": 129.1260013
+      },
+      {
+        "name": "소문난불백（Somunnan Bulbaek）",
+        "address": "부산 동구 초량로 36",
+        "lat": 35.1206197,
+        "lng": 129.0386264
+      },
+      {
+        "name": "초량원조불백（Choryang Wonjo Bulbaek）",
+        "address": "부산 동구 초량로 36",
+        "lat": 35.1206197,
+        "lng": 129.0386264
+      },
+      {
+        "name": "목화기사식당（Mokhwa Gisa Sikdang）",
+        "address": "부산 동래구 차밭골로 19-1",
+        "lat": 35.2162963,
+        "lng": 129.0792433
+      },
+      {
+        "name": "부경불백（Bugyeong Bulbaek）",
+        "address": "부산 동구 구봉로 2",
+        "lat": 35.1206983,
+        "lng": 129.0384412
+      },
+      {
+        "name": "영남돼지 해운대점（Yeongnam Dwaeji 海雲台店）",
+        "address": "부산 해운대구 해운대해변로209번가길 13",
+        "lat": 35.1599031,
+        "lng": 129.1553869
+      },
+      {
+        "name": "이학수 한옥집김치찜（Lee Hak-su Hanokjip Kimchi-jjim 總店）",
+        "address": "부산 남구 용소로7번길 79",
+        "lat": 35.1385378,
+        "lng": 129.1041274
+      },
+      {
+        "name": "시골통돼지볶음 부산대점（Sigol Tongdwaeji Bokkeum 釜山大學店）",
+        "address": "부산 금정구 부산대학로50번길 37",
+        "lat": 35.2330166,
+        "lng": 129.0862675
+      },
+      {
+        "name": "고랑식당（Gorang Sikdang）",
+        "address": "부산 북구 만덕대로28번길 22",
+        "lat": 35.2097715,
+        "lng": 129.0083848
+      },
+      {
+        "name": "명동찌개마을 양정점（Myeongdong Jjigae Maeul 楊亭店）",
+        "address": "부산 부산진구 양지로5번길 23",
+        "lat": 35.170686,
+        "lng": 129.0701324
+      },
+      {
+        "name": "묵은지돼지김치찌개（Mugeunji Dwaeji Kimchi-jjigae 總店）",
+        "address": "부산 부산진구 가야대로784번길 43",
+        "lat": 35.1555074,
+        "lng": 129.0574111
+      },
+      {
+        "name": "백채김치찌개（Baekchae Kimchi-jjigae 富民洞東亞大學店）",
+        "address": "부산 서구 구덕로226번길 13",
+        "lat": 35.1048803,
+        "lng": 129.0208307
+      },
+      {
+        "name": "엄마네돼지찌개（Eommane Dwaeji-jjigae 沙上 Apple Outlet 店）",
+        "address": "부산 사상구 사상로 201",
+        "lat": 35.1633264,
+        "lng": 128.9819712
+      },
+      {
+        "name": "갱상도식 돼지찌개（Gaengsangdo-sik Dwaeji-jjigae 楊亭總店）",
+        "address": "부산 부산진구 연수로11번길 1",
+        "lat": 35.1736714,
+        "lng": 129.0725511
+      }
+    ]
+  },
+  {
+    "title": "釜山螃蟹料理指南：醬油醃蟹、辣醬醃蟹和梭子蟹湯的差別與吃法",
+    "url": "2026-10-26-busan-gejang-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-gejang-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "一盤醬油醃蟹（간장게장），用醬油醃漬的生螃蟹",
+    "badge": null,
+    "like_id": "taste/2026-10-26-busan-gejang-guide-zh-tw.html",
+    "date": "2026-10-26",
+    "kw": "釜山美食 醃蟹（게장） 醬油醃蟹（간장게장） 辣醬醃蟹（양념게장） 梭子蟹湯（꽃게탕） 釜山醃蟹（부산 게장） busan crab busan gejang gejang korean marinated crab ganjang-gejang soy sauce marinated crab raw crab marinated in soy sauce yangnyeom-gejang spicy marinated crab raw crab spicy sauce kkotgetang kkotge-tang crab soup spicy crab soup blue swimming crab kkotge crab dishes korea crab jjim steamed crab kkotge jorim braised crab kkotge twigim fried crab daege jjim snow crab genak jjim how to eat crab korea shellfish allergy korea busan food busan local food korean food for visitors 부산 음식 부산 게장 게장 간장게장 양념게장 꽃게탕 꽃게 꽃게찜 꽃게조림 꽃게튀김 대게찜 게낙찜",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "박민호 간장게장 연구소（Bak Min-ho Ganjang-gejang 研究所）",
+        "address": "부산 기장군 기장읍 동부리 134-8",
+        "lat": 35.2474375,
+        "lng": 129.2140156
+      },
+      {
+        "name": "장지녕간장게장（Jang Ji-nyeong Ganjang-gejang 機張蓮花里店）",
+        "address": "부산 기장군 기장읍 연화리 517",
+        "lat": 35.2157125,
+        "lng": 129.2248281
+      },
+      {
+        "name": "사천게장집（Sacheon Gejangjip）",
+        "address": "부산 사상구 삼락동 70-19",
+        "lat": 35.1934875,
+        "lng": 128.9855781
+      },
+      {
+        "name": "마산게낙찜.해마끼 간장게장（Masan Genak-jjim, Haemakki Ganjang-gejang）",
+        "address": "부산 해운대구 중동 1124-2",
+        "lat": 35.1603375,
+        "lng": 129.1663594
+      },
+      {
+        "name": "신사꽃게당 해운대점（Sinsa Kkotgedang 海雲台店）",
+        "address": "부산 해운대구 해운대해변로 257",
+        "lat": 35.1597125,
+        "lng": 129.1595156
+      },
+      {
+        "name": "꽃게와사랑에빠지다（Kkotge-wa Sarang-e Ppajida）",
+        "address": "부산 해운대구 중동 1488-9",
+        "lat": 35.1587375,
+        "lng": 129.1827969
+      },
+      {
+        "name": "더도게장（Deodo Gejang）",
+        "address": "부산 해운대구 우동 1435-3",
+        "lat": 35.1554875,
+        "lng": 129.1466406
+      },
+      {
+        "name": "이하정간장게장（Lee Ha-jeong Ganjang-gejang）",
+        "address": "부산 수영구 광안동 1077-8",
+        "lat": 35.1660125,
+        "lng": 129.1142031
+      },
+      {
+        "name": "골목게장 부산역본점（Golmok Gejang 釜山站總店）",
+        "address": "부산 동구 초량동 1197-8",
+        "lat": 35.1173875,
+        "lng": 129.0418281
+      }
+    ]
+  },
+  {
+    "title": "釜山雞肉料理指南：從炸雞到辣炒雞排、雞湯飯",
+    "url": "2026-10-26-busan-chicken-dishes-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-chicken-dishes-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "兩個人在一盤盤炸雞上方舉起啤酒杯乾杯",
+    "badge": null,
+    "like_id": "taste/2026-10-26-busan-chicken-dishes-guide-zh-tw.html",
+    "date": "2026-10-26",
+    "kw": "釜山美食 辣炒雞排（닭갈비） 雞腳（닭발） 辣燉雞（닭볶음탕） 牛小腸辣燉雞（곱도리탕） 人蔘雞湯（삼계탕） 雞湯飯（닭곰탕） 雞湯刀切麵（닭칼국수） 一隻雞火鍋（닭한마리） busan chicken busan fried chicken korean fried chicken chimaek chicken and beer dakgalbi spicy stir-fried chicken chicken feet dakbal braised chicken dakbokkeumtang dakdoritang samgyetang ginseng chicken soup dakgomtang chicken noodle soup dak kalguksu dakhanmari whole chicken hot pot busan food busan local food korean food for visitors 부산 음식 닭 요리 치킨 닭갈비 삼계탕 부산 맛집",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "고향통닭 본점（Gohyang Tongdak 總店）",
+        "address": "부산 부산진구 범천동 869-9",
+        "lat": 35.1493007,
+        "lng": 129.0581932
+      },
+      {
+        "name": "장인닭갈비 남포점（Jangin Dakgalbi 南浦店）",
+        "address": "부산 중구 남포동2가 20-3",
+        "lat": 35.0987829,
+        "lng": 129.0307684
+      },
+      {
+        "name": "돌닭 본점（Doldak 總店）",
+        "address": "부산 수영구 광안동 183-11",
+        "lat": 35.1506825,
+        "lng": 129.1146501
+      },
+      {
+        "name": "배종관동래삼계탕（Baejonggwan Dongnae Samgyetang）",
+        "address": "부산 동래구 동래로116번길 39",
+        "lat": 35.2052594,
+        "lng": 129.0847535
+      },
+      {
+        "name": "냉수탕가든（Naengsutang Garden）",
+        "address": "부산 부산진구 가야동 471-2",
+        "lat": 35.14437,
+        "lng": 129.0285753
+      },
+      {
+        "name": "언양닭칼국수 하단점（Eonyang Dak Kalguksu 下端店）",
+        "address": "부산 사하구 하단동 590-14",
+        "lat": 35.105462,
+        "lng": 128.9655202
+      },
+      {
+        "name": "명성닭한마리（Myeongseong Dakhanmari）",
+        "address": "부산 영도구 대교동1가 163-2",
+        "lat": 35.0925041,
+        "lng": 129.039681
+      }
+    ]
+  },
+  {
+    "title": "釜山海鮮湯和蜆湯指南：怎麼點、怎麼吃",
+    "url": "2026-10-24-busan-seafood-soup-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-seafood-soup-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "一鍋煮得香辣、熱氣騰騰的海鮮湯（해물탕）",
+    "badge": null,
+    "like_id": "taste/2026-10-24-busan-seafood-soup-guide-zh-tw.html",
+    "date": "2026-10-24",
+    "kw": "釜山美食 釜山鄉土料理 海鮮湯（해물탕） 燉海鮮（해물찜） 蜆湯（재첩국） 釜山解酒湯 辣魚湯（매운탕） busan seafood hot pot busan seafood soup haemultang haemuljjim haemuljeongol maeuntang spicy fish stew braised seafood seafood stew jaecheopguk jaecheop freshwater clam soup small clam soup corbicula clam soup busan hangover soup haejangguk busan local food busan food korean soup guk tang jjigae jeongol jjim difference nakdong river seomjin river crown daisy ssukgat 부산 음식 부산 향토 음식 부산 해장국 해물탕 해물찜 해물전골 재첩국 재첩 매운탕 국 탕 찌개 전골 찜",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "釜山長腕章魚與短爪章魚料理指南：從辣炒長腕章魚到活章魚、剁碎活章魚",
+    "url": "2026-10-24-busan-nakji-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-nakji-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "盤子上剁成小塊的生活章魚，配青辣椒、蔥和芝麻，剁碎活章魚（낙지탕탕이）",
+    "badge": null,
+    "like_id": "taste/2026-10-24-busan-nakji-guide-zh-tw.html",
+    "date": "2026-10-24",
+    "kw": "釜山美食 釜山鄉土料理 辣炒長腕章魚（낙지볶음） 剁碎活章魚（낙지탕탕이） 活章魚（산낙지） 長腕章魚清湯（연포탕） 辣炒短爪章魚（주꾸미볶음） busan octopus busan nakji busan jjukkumi nakji jjukkumi difference octopus dishes korea nakji bokkeum stir-fried octopus spicy stir-fried octopus jobang nakji nakgopsae naksam naksamsae yeonpotang octopus soup nakji horonggui grilled octopus nakji gui jjukkumi bokkeum jjusam jjugop jjugopsae jjukkumi shabu shabu sannakji live octopus raw octopus nakji tangtangi chopped live octopus how to eat live octopus safely busan local food busan food foreigners korea tourism organization 부산 음식 부산 향토 음식 낙지 주꾸미 낙지볶음 조방낙지 낙곱새 낙삼 연포탕 낙지호롱구이 낙지구이 주꾸미볶음 쭈삼 산낙지 낙지탕탕이",
+    "city": "busan",
+    "locations": []
+  },
+  {
     "title": "釜山 5 大代表美食：東萊蔥餅、魚板、章魚牛腸鮮蝦鍋、豬肉湯飯和小麥冷麵",
     "url": "2026-10-23-busan-signature-foods-guide-zh-tw.html",
     "thumb": "assets/thumbs/taste/busan-signature-foods-guide.jpg",
@@ -356,6 +694,45 @@
     "date": "2026-10-23",
     "kw": "釜山美食 代表料理 東萊蔥餅 蔥餅 魚板 三進魚板 水年糕 章魚牛腸鮮蝦鍋 낙곱새 朝紡章魚 豬肉湯飯 小麥冷麵 札嘎其 釜田市場 過敏",
     "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "釜山 3 種鄉土料理：河豚湯、辣燉鮟鱇魚、涼拌豬腳的點法和吃法",
+    "url": "2026-10-23-busan-local-foods-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-local-foods-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "從上方拍的一盤涼拌豬腳（냉채족발），冷豬腳周圍鋪滿五顏六色的海蜇皮和蔬菜",
+    "badge": null,
+    "like_id": "taste/2026-10-23-busan-local-foods-guide-zh-tw.html",
+    "date": "2026-10-23",
+    "kw": "釜山美食 釜山鄉土料理 河豚湯 釜山河豚 辣燉鮟鱇魚 鮟鱇魚 涼拌豬腳 富平洞豬腳街 busan food busan local food busan regional food bokguk pufferfish soup busan pufferfish blowfish soup bokjiri jiri maeuntang agujjim agwijjim spicy braised monkfish monkfish spicy braised monkfish agutang agwitang aguaetang mideodeok bangah korean mint naengchae jokbal cold pig's trotters cold jokbal jellyfish mustard sauce bupyeong-dong jokbal alley geumsu bokguk chowon bokguk okmi agujjim busan jokbal allergy fish allergy shellfish allergy 부산 음식 부산 향토 음식 복국 복어탕 부산 복어 아구찜 아귀찜 아구탕 아귀탕 아구애탕 냉채족발 부평동 족발골목 금수복국 초원복국 옥미아구찜 부산족발",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "釜山鰻魚料理指南：盲鰻、星鰻、淡水鰻怎麼分、怎麼點",
+    "url": "2026-10-23-busan-eel-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-eel-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "盤子上排成一圈的星鰻生魚片（붕장어회、아나고회）",
+    "badge": null,
+    "like_id": "taste/2026-10-23-busan-eel-guide-zh-tw.html",
+    "date": "2026-10-23",
+    "kw": "釜山美食 釜山鰻魚 盲鰻（곰장어） 稻草烤盲鰻（짚불곰장어） 星鰻（붕장어） 星鰻生魚片（아나고회） 札嘎其盲鰻巷（자갈치 곰장어골목） busan eel busan eel dishes eel guide hagfish busan hagfish alley hagfish grilled hagfish kkomjangeo gomjangeo meokjangeo jipbul gomjangeo straw fire hagfish straw-grilled hagfish conger eel saltwater eel sea eel anago anagogui anago hoe conger eel sashimi freshwater eel grilled eel jangeo gui eel restaurant jagalchi market jagalchi hagfish alley gijang gijang hagfish gijang conger eel chilam yeonhwa hagfish is not an eel jawless fish busan food busan local food 부산 장어 곰장어 꼼장어 먹장어 짚불곰장어 붕장어 아나고 아나고회 민물장어 뱀장어 장어구이 자갈치 곰장어골목 기장 곰장어 기장 붕장어",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "韓國咖啡廳文化指南：從冬天也喝冰美式到釜山田浦咖啡街",
+    "url": "2026-10-15-busan-cafe-culture-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/busan-cafe-culture-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "韓國咖啡廳文化指南：從冬天也喝冰美式到釜山田浦咖啡街",
+    "badge": null,
+    "like_id": "taste/2026-10-15-busan-cafe-culture-guide-zh-tw.html",
+    "date": "2026-10-15",
+    "kw": "咖啡廳文化 冬天喝冰美式 咖啡廳讀書 田浦咖啡街 咖啡廳甜點 釜山咖啡廳 cafe culture korean cafe eoljuga iced americano kagongjok study cafe instagrammable food photo meokseutageuraem jeonpo cafe street mullae-dong salt bread bingsu croffle dalgona cafe desserts busan cafe 카페 문화 얼죽아 카공족 전포카페거리",
+    "city": "korea",
     "locations": []
   },
   {
