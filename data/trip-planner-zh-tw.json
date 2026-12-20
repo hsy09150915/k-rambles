@@ -771,6 +771,141 @@
     ]
   },
   {
+    "title": "釜山韓服租借，該去哪裡租？",
+    "url": "2026-09-06-busan-hanbok-rental-guide-zh-tw.html",
+    "thumb": "assets/thumbs/trip-planner/busan-hanbok-rental-guide-en.jpg",
+    "label": "體驗 · 已發布",
+    "alt": "釜山韓服租借，該去哪裡租？",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-06-busan-hanbok-rental-guide-zh-tw.html",
+    "date": "2026-09-06",
+    "kw": "白淺灘文化村 甘川文化村 影島 busan hanbok rental experience gamcheon culture village nampo-dong jungang-dong gwangalli saha-gu jung-gu suyeong-gu cheolsu younghee hanminyeo ipgo gagye noir hair",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "Cheolsu & Younghee（철수와영희）",
+        "address": "123 Okcheon-ro, Saha-gu, Busan",
+        "lat": 35.0973228,
+        "lng": 129.0102269,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/zh-tw/product/18874-busan-hanbok-costume-experience-gamcheon-culture-village-korea?cid=26774&ud1=ChulsooYounghee"
+          }
+        ]
+      },
+      {
+        "name": "Ipgo-gage（입고가게）",
+        "address": "2-9 Gamcheon-dong, Saha-gu, Busan",
+        "lat": 35.0984206,
+        "lng": 129.0099704,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/zh-tw/product/135365?cid=26774&ud1=Ipgogage"
+          }
+        ]
+      },
+      {
+        "name": "Hanminyeo（한미녀）",
+        "address": "A17, Gwangbok Underground Arcade, 17 Jungang-daero, Jung-gu, Busan",
+        "lat": 35.1004731,
+        "lng": 129.0365592,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/zh-tw/product/580327?cid=26774&ud1=Hanminyeo"
+          }
+        ]
+      },
+      {
+        "name": "Noir Hair 廣安里 2 號店（누아르헤어2호점）",
+        "address": "1F, 127 Gwanganhaebyeon-ro, Suyeong-gu, Busan",
+        "lat": 35.1462967,
+        "lng": 129.1143554,
+        "affiliateLinks": [
+          {
+            "platform": "Klook",
+            "url": "https://invl.me/clnwyfm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "釜山峨嵋洞碑石文化村：出發前要知道的事",
+    "url": "2026-09-05-amidong-tombstone-village-zh-tw.html",
+    "thumb": "assets/thumbs/trip-planner/amidong-tombstone-village.jpg",
+    "label": "街區散步 · 已發布",
+    "alt": "釜山峨嵋洞碑石文化村：出發前要知道的事",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-05-amidong-tombstone-village-zh-tw.html",
+    "date": "2026-09-05",
+    "kw": "busan amidong tombstone village gravestone gamcheon seo-gu graveyard alley history photo spot",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "峨嵋洞碑石文化村（비석문화마을）",
+        "address": "49 Ami-ro, Seo-gu, Busan",
+        "lat": 35.0998143,
+        "lng": 129.0124203
+      }
+    ]
+  },
+  {
+    "title": "釜山 Amisan 展望台：大家都公認的夕陽美景",
+    "url": "2026-09-04-amisan-observatory-zh-tw.html",
+    "thumb": "assets/thumbs/trip-planner/amisan-observatory.jpg",
+    "label": "旅遊規劃 · 已發布",
+    "alt": "釜山 Amisan 展望台：大家都公認的夕陽美景",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-04-amisan-observatory-zh-tw.html",
+    "date": "2026-09-04",
+    "kw": "busan amisan observatory sunset view dadaepo saha-gu viewpoint nature scenic",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "Amisan 展望台（아미산전망대）",
+        "address": "77 Daedaenakjo 2-gil, Saha-gu, Busan",
+        "lat": 35.052753,
+        "lng": 128.9607821
+      }
+    ]
+  },
+  {
+    "title": "釜山威尼斯長林浦口：彩色漁港的真實評價",
+    "url": "2026-09-03-busan-venice-jangnimpogu-zh-tw.html",
+    "thumb": "assets/thumbs/trip-planner/busan-venice-jangnimpogu.jpg",
+    "label": "街區散步 · 已發布",
+    "alt": "釜山威尼斯長林浦口：彩色漁港的真實評價",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-03-busan-venice-jangnimpogu-zh-tw.html",
+    "date": "2026-09-03",
+    "kw": "jangnimpogu busan venice harbor boats sunset saha-gu fishing port sea view scenic",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "長林港（釜山威尼斯）",
+        "address": "74 Jangnim-ro 93beon-gil, Saha-gu, Busan",
+        "lat": 35.0793069,
+        "lng": 128.9516016
+      }
+    ]
+  },
+  {
+    "title": "在金海國際機場轉機，能去釜山哪裡走走？",
+    "url": "2026-09-03-gimhae-layover-guide-zh-tw.html",
+    "thumb": "assets/thumbs/trip-planner/gimhae-layover-guide.jpg",
+    "label": "行程工具 · 已發布",
+    "alt": "在金海國際機場轉機，能去釜山哪裡走走？",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-03-gimhae-layover-guide-zh-tw.html",
+    "date": "2026-09-03",
+    "kw": "busan gimhae airport layover itinerary transit time gangseo-gu airport transit",
+    "city": "busan",
+    "locations": []
+  },
+  {
     "title": "甘川文化村：拍照景點與出發前要知道的事",
     "url": "2026-09-02-gamcheon-culture-village-zh-tw.html",
     "thumb": "assets/thumbs/trip-planner/gamcheon-culture-village.jpg",
