@@ -445,8 +445,6 @@
 - [釜山・太宗台ガイド：展望台と影島灯台へ行く無料循環バス](https://k-rambles.com/ja/trip-planner/2026-09-22-taejongdae-guide-ja.html) — 2026-09-22
 - [韓国の入国申告書とK-ETAの違いは？ 2027年末までの免除延長に対応](https://k-rambles.com/ja/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-ja.html) — 2026-09-19
 - [ヒンヨウル文化村、海にいちばん近い路地 — 営業中のカフェだけを紹介](https://k-rambles.com/ja/trip-planner/2026-09-06-huinnyeoul-culture-village-ja.html) — 2026-09-06
-- [釜山の韓服レンタル、どこで借りる？](https://k-rambles.com/ja/trip-planner/2026-09-06-busan-hanbok-rental-guide-ja.html) — 2026-09-06
-- [釜山・峨嵋洞の墓石の村：行く前に知っておきたいこと](https://k-rambles.com/ja/trip-planner/2026-09-05-amidong-tombstone-village-ja.html) — 2026-09-05
 - [釜山のアミサン展望台：誰もが認める夕日の絶景](https://k-rambles.com/ja/trip-planner/2026-09-04-amisan-observatory-ja.html) — 2026-09-04
 - [釜山のベネチア、長林浦口：カラフルな漁港の正直レビュー](https://k-rambles.com/ja/trip-planner/2026-09-03-busan-venice-jangnimpogu-ja.html) — 2026-09-03
 - [金海国際空港の乗り継ぎ時間で、釜山のどこまで行ける？](https://k-rambles.com/ja/trip-planner/2026-09-03-gimhae-layover-guide-ja.html) — 2026-09-03
@@ -520,8 +518,6 @@
 - [釜山太宗台指南：搭免費循環巴士到展望台和影島燈塔](https://k-rambles.com/zh-tw/trip-planner/2026-09-22-taejongdae-guide-zh-tw.html) — 2026-09-22
 - [韓國入境卡和 K-ETA 有什麼不同？已更新免除延長至 2027 年底](https://k-rambles.com/zh-tw/trip-planner/2026-09-19-korea-entry-eta-arrival-card-guide-zh-tw.html) — 2026-09-19
 - [白淺灘文化村，離海最近的巷弄——只介紹仍在營業的咖啡廳](https://k-rambles.com/zh-tw/trip-planner/2026-09-06-huinnyeoul-culture-village-zh-tw.html) — 2026-09-06
-- [釜山韓服租借，該去哪裡租？](https://k-rambles.com/zh-tw/trip-planner/2026-09-06-busan-hanbok-rental-guide-zh-tw.html) — 2026-09-06
-- [釜山峨嵋洞碑石文化村：出發前要知道的事](https://k-rambles.com/zh-tw/trip-planner/2026-09-05-amidong-tombstone-village-zh-tw.html) — 2026-09-05
 - [釜山 Amisan 展望台：大家都公認的夕陽美景](https://k-rambles.com/zh-tw/trip-planner/2026-09-04-amisan-observatory-zh-tw.html) — 2026-09-04
 - [釜山威尼斯長林浦口：彩色漁港的真實評價](https://k-rambles.com/zh-tw/trip-planner/2026-09-03-busan-venice-jangnimpogu-zh-tw.html) — 2026-09-03
 - [在金海國際機場轉機，能去釜山哪裡走走？](https://k-rambles.com/zh-tw/trip-planner/2026-09-03-gimhae-layover-guide-zh-tw.html) — 2026-09-03
@@ -565,7 +561,7 @@
 - [在釜山上餐廳：外國人最常問的 12 個問題——一個人吃飯、自助、結帳、小費](https://k-rambles.com/zh-tw/taste/2026-10-14-busan-restaurant-etiquette-questions-zh-tw.html) — 2026-10-14
 - [沒有韓國門號也能訂位、排隊：韓國餐廳 Catchtable Global 使用指南](https://k-rambles.com/zh-tw/taste/2026-10-12-busan-restaurant-reservation-waiting-guide-zh-tw.html) — 2026-10-12
 - [釜山市民票選的 20 家豬肉湯飯](https://k-rambles.com/zh-tw/taste/2026-09-23-busan-dwaeji-gukbap-20-zh-tw.html) — 2026-09-23
-- [釜山太宗台海女村：海邊的生猛海鮮，現在還在大臉盆裡現切嗎？](https://k-rambles.com/zh-tw/taste/2026-09-21-taejongdae-haenyeo-raw-seafood-zh-tw.html) — 2026-09-21
+- [釜山太宗台海女村：在海邊吃生魚片，現在還在大臉盆裡現切嗎？](https://k-rambles.com/zh-tw/taste/2026-09-21-taejongdae-haenyeo-raw-seafood-zh-tw.html) — 2026-09-21
 - [釜山的麵粉冷麵「小麥冷麵」：和冷麵有什麼不同？](https://k-rambles.com/zh-tw/taste/2026-09-06-milmyeon-guide-zh-tw.html) — 2026-09-06
 - [釜山札嘎其市場生魚片怎麼吃](https://k-rambles.com/zh-tw/taste/2026-09-04-jagalchi-hoe-guide-zh-tw.html) — 2026-09-04
 
