@@ -771,6 +771,88 @@
     ]
   },
   {
+    "title": "釜山の韓服レンタル、どこで借りる？",
+    "url": "2026-09-06-busan-hanbok-rental-guide-ja.html",
+    "thumb": "assets/thumbs/trip-planner/busan-hanbok-rental-guide-en.jpg",
+    "label": "体験 · 公開中",
+    "alt": "釜山の韓服レンタル、どこで借りる？",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-06-busan-hanbok-rental-guide-ja.html",
+    "date": "2026-09-06",
+    "kw": "ヒンヨウル文化村 甘川文化村 影島 busan hanbok rental experience gamcheon culture village nampo-dong jungang-dong gwangalli saha-gu jung-gu suyeong-gu cheolsu younghee hanminyeo ipgo gagye noir hair",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "チョルスとヨンヒ（철수와영희）",
+        "address": "123 Okcheon-ro, Saha-gu, Busan",
+        "lat": 35.0973228,
+        "lng": 129.0102269,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/ja/product/18874-busan-hanbok-costume-experience-gamcheon-culture-village-korea?cid=26774&ud1=ChulsooYounghee"
+          }
+        ]
+      },
+      {
+        "name": "イプコカゲ（입고가게）",
+        "address": "2-9 Gamcheon-dong, Saha-gu, Busan",
+        "lat": 35.0984206,
+        "lng": 129.0099704,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/ja/product/135365?cid=26774&ud1=Ipgogage"
+          }
+        ]
+      },
+      {
+        "name": "ハンミニョ（한미녀）",
+        "address": "A17, Gwangbok Underground Arcade, 17 Jungang-daero, Jung-gu, Busan",
+        "lat": 35.1004731,
+        "lng": 129.0365592,
+        "affiliateLinks": [
+          {
+            "platform": "KKday",
+            "url": "https://www.kkday.com/ja/product/580327?cid=26774&ud1=Hanminyeo"
+          }
+        ]
+      },
+      {
+        "name": "ノワールヘア広安里2号店（누아르헤어2호점）",
+        "address": "1F, 127 Gwanganhaebyeon-ro, Suyeong-gu, Busan",
+        "lat": 35.1462967,
+        "lng": 129.1143554,
+        "affiliateLinks": [
+          {
+            "platform": "Klook",
+            "url": "https://invl.me/clnwyfm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "釜山・峨嵋洞の墓石の村：行く前に知っておきたいこと",
+    "url": "2026-09-05-amidong-tombstone-village-ja.html",
+    "thumb": "assets/thumbs/trip-planner/amidong-tombstone-village.jpg",
+    "label": "街歩き · 公開中",
+    "alt": "釜山・峨嵋洞の墓石の村：行く前に知っておきたいこと",
+    "badge": null,
+    "like_id": "trip-planner/2026-09-05-amidong-tombstone-village-ja.html",
+    "date": "2026-09-05",
+    "kw": "busan amidong tombstone village gravestone gamcheon seo-gu graveyard alley history photo spot",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "峨嵋洞の碑石文化村（비석문화마을）",
+        "address": "49 Ami-ro, Seo-gu, Busan",
+        "lat": 35.0998143,
+        "lng": 129.0124203
+      }
+    ]
+  },
+  {
     "title": "釜山のアミサン展望台：誰もが認める夕日の絶景",
     "url": "2026-09-04-amisan-observatory-ja.html",
     "thumb": "assets/thumbs/trip-planner/amisan-observatory.jpg",
