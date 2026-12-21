@@ -585,31 +585,41 @@
     "en": "/gyeongju/",
     "ko": "/ko/gyeongju/",
     "vi": "/vi/gyeongju/",
-    "th": "/th/gyeongju/"
+    "th": "/th/gyeongju/",
+    "ja": "/ja/gyeongju/",
+    "zh-tw": "/zh-tw/gyeongju/"
   },
   "gyeongju/trip-planner/index": {
     "en": "/gyeongju/trip-planner/",
     "ko": "/ko/gyeongju/trip-planner/",
     "vi": "/vi/gyeongju/trip-planner/",
-    "th": "/th/gyeongju/trip-planner/"
+    "th": "/th/gyeongju/trip-planner/",
+    "ja": "/ja/gyeongju/trip-planner/",
+    "zh-tw": "/zh-tw/gyeongju/trip-planner/"
   },
   "gyeongju/getting-around/index": {
     "en": "/gyeongju/getting-around/",
     "ko": "/ko/gyeongju/getting-around/",
     "vi": "/vi/gyeongju/getting-around/",
-    "th": "/th/gyeongju/getting-around/"
+    "th": "/th/gyeongju/getting-around/",
+    "ja": "/ja/gyeongju/getting-around/",
+    "zh-tw": "/zh-tw/gyeongju/getting-around/"
   },
   "gyeongju/taste/index": {
     "en": "/gyeongju/taste/",
     "ko": "/ko/gyeongju/taste/",
     "vi": "/vi/gyeongju/taste/",
-    "th": "/th/gyeongju/taste/"
+    "th": "/th/gyeongju/taste/",
+    "ja": "/ja/gyeongju/taste/",
+    "zh-tw": "/zh-tw/gyeongju/taste/"
   },
   "gyeongju/long-stay/index": {
     "en": "/gyeongju/long-stay/",
     "ko": "/ko/gyeongju/long-stay/",
     "vi": "/vi/gyeongju/long-stay/",
-    "th": "/th/gyeongju/long-stay/"
+    "th": "/th/gyeongju/long-stay/",
+    "ja": "/ja/gyeongju/long-stay/",
+    "zh-tw": "/zh-tw/gyeongju/long-stay/"
   },
   "getting-around/2026-11-17-busan-to-gyeongju-transport-guide-en": {
     "en": "/getting-around/2026-11-17-busan-to-gyeongju-transport-guide-en.html",
