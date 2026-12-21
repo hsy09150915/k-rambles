@@ -2675,3 +2675,199 @@
     if (links) { slot.innerHTML = '<p class="menu-label">' + label + '</p>' + links; }
   }).catch(function () {});
 })();
+
+/*
+ * Article save (heart) + share card.
+ * Runs on every article page (any page with a header .lang-switch[data-key]).
+ *  - header: a round heart button next to the share button, plus a one-time hint bubble
+ *  - end of article (just above "related keywords"): a card with a save row and a share row
+ *  - saving uses the same localStorage list ('krambles-likes') as the hub tiles and liked.html,
+ *    with the same id (data-key + '.html'), so saves made here show up there unchanged
+ * No article file needs editing: add a language here and every page gets it.
+ */
+(function () {
+  'use strict';
+  var LIKE_KEY = 'krambles-likes';
+  var HINT_KEY = 'krambles-art-like-hint-seen';
+
+  var T = {
+    ko: { save: '저장', saved: '저장됨', hint: '♥로 글을 저장하고 동선을 짜 보세요',
+          card: '♥ 저장하고 동선 짜기', sub: '저장한 글이 지도 위에 모여요. 날짜별로 나눠 여행 코스를 만드세요.',
+          subOn: '이 글을 저장했어요. 지도를 열고 날짜별 코스를 만드세요.', link: '내 여행 코스 만들기',
+          toastOn: '저장했어요', toastOff: '저장을 취소했어요', toastLink: '코스 만들러 가기',
+          share: '친구에게 공유하기', shareSub: '여행 같이 갈 사람에게 이 글을 보내 보세요.', copied: '링크를 복사했어요', liked: '/ko/liked.html' },
+    en: { save: 'Save', saved: 'Saved', hint: 'Save guides with ♥ and plan your route',
+          card: '♥ Save and plan your route', sub: 'Saved guides gather on one map. Split them by day to build your trip.',
+          subOn: 'Saved. Open the map and build your day-by-day route.', link: 'Build my trip route',
+          toastOn: 'Saved', toastOff: 'Removed', toastLink: 'Build my route',
+          share: 'Share with a friend', shareSub: 'Send this guide to whoever is travelling with you.', copied: 'Link copied', liked: '/liked.html' },
+    vi: { save: 'Lưu', saved: 'Đã lưu', hint: 'Lưu bài bằng ♥ rồi lên lộ trình nhé',
+          card: '♥ Lưu bài và lên lộ trình', sub: 'Bài đã lưu sẽ hiện chung trên một bản đồ. Chia theo ngày để tạo lộ trình chuyến đi.',
+          subOn: 'Đã lưu bài này. Mở bản đồ và tạo lộ trình theo từng ngày.', link: 'Tạo lộ trình của tôi',
+          toastOn: 'Đã lưu', toastOff: 'Đã bỏ lưu', toastLink: 'Tạo lộ trình',
+          share: 'Chia sẻ với bạn bè', shareSub: 'Gửi bài này cho người sẽ đi cùng bạn.', copied: 'Đã sao chép liên kết', liked: '/vi/liked.html' },
+    th: { save: 'บันทึก', saved: 'บันทึกแล้ว', hint: 'กด ♥ เก็บบทความ แล้วลองวางแผนเส้นทางดู',
+          card: '♥ เก็บบทความแล้ววางแผนเส้นทาง', sub: 'บทความที่เก็บไว้จะรวมอยู่บนแผนที่เดียว แบ่งตามวันเพื่อสร้างเส้นทางทริปของคุณ',
+          subOn: 'เก็บบทความนี้แล้ว เปิดแผนที่แล้วสร้างเส้นทางแบบแบ่งตามวัน', link: 'สร้างเส้นทางทริปของฉัน',
+          toastOn: 'บันทึกแล้ว', toastOff: 'ยกเลิกการบันทึกแล้ว', toastLink: 'ไปสร้างเส้นทาง',
+          share: 'แชร์ให้เพื่อน', shareSub: 'ส่งบทความนี้ให้คนที่จะไปเที่ยวด้วยกัน', copied: 'คัดลอกลิงก์แล้ว', liked: '/th/liked.html' },
+    ja: { save: '保存', saved: '保存済み', hint: '♥で記事を保存して、ルートを組んでみよう',
+          card: '♥ 保存してルートを組む', sub: '保存した記事がひとつの地図に集まります。日ごとに分けて旅のルートを作りましょう。',
+          subOn: 'この記事を保存しました。地図を開いて日ごとのルートを作りましょう。', link: '旅のルートを作る',
+          toastOn: '保存しました', toastOff: '保存を取り消しました', toastLink: 'ルートを作る',
+          share: '友だちにシェア', shareSub: '一緒に旅行する人にこの記事を送ってみましょう。', copied: 'リンクをコピーしました', liked: '/ja/liked.html' },
+    'zh-tw': { save: '收藏', saved: '已收藏', hint: '用 ♥ 收藏文章，排一條自己的路線吧',
+          card: '♥ 收藏並排路線', sub: '收藏的文章會集中在同一張地圖上。按天分組，排出你的旅行路線。',
+          subOn: '已收藏這篇。打開地圖，按天排出路線吧。', link: '排我的旅行路線',
+          toastOn: '已收藏', toastOff: '已取消收藏', toastLink: '去排路線',
+          share: '分享給朋友', shareSub: '把這篇傳給要一起旅行的人。', copied: '已複製連結', liked: '/zh-tw/liked.html' }
+  };
+
+  var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.2-4.6-9.1-9.1C1.5 7.9 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.5 3.4 4.1 6.7-1.9 4.5-9.1 9.1-9.1 9.1z"/></svg>';
+  var SHARE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/></svg>';
+
+  function getLang() {
+    var m = location.pathname.match(/^\/(ko|vi|th|ja|zh-tw)\//);
+    return m ? m[1] : 'en';
+  }
+  function getLikes() { try { return JSON.parse(localStorage.getItem(LIKE_KEY) || '[]'); } catch (e) { return []; } }
+  function setLikes(a) { try { localStorage.setItem(LIKE_KEY, JSON.stringify(a)); } catch (e) {} }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+
+  function addCss() {
+    if (document.getElementById('kr-art-like-css')) { return; }
+    var s = document.createElement('style');
+    s.id = 'kr-art-like-css';
+    s.textContent =
+      '.kr-like-top{position:relative;font:inherit;cursor:pointer;width:38px;height:38px;border-radius:50%;border:1px solid var(--line,#ddd);background:transparent;color:var(--ink,#222);display:inline-flex;align-items:center;justify-content:center;padding:0;flex-shrink:0}' +
+      '.kr-like-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}' +
+      '.kr-like-top:hover{border-color:var(--coral,#d9532a);color:var(--coral-ink,#b8431f)}' +
+      '.kr-like-top.is-liked{border-color:var(--coral,#d9532a);color:var(--coral,#d9532a)}' +
+      '.kr-like-top.is-liked svg,.kr-act-btn.is-liked svg{fill:currentColor}' +
+      '.kr-like-hint{position:absolute;top:calc(100% + 10px);right:0;background:var(--ink,#222);color:#fff;font-size:.82rem;line-height:1.4;padding:8px 12px;border-radius:10px;white-space:nowrap;width:max-content;max-width:min(260px,calc(100vw - 32px));z-index:60;opacity:0;transform:translateY(-4px);transition:opacity .25s,transform .25s;pointer-events:none;text-align:left}' +
+      '.kr-like-hint::before{content:"";position:absolute;top:-6px;right:13px;border:6px solid transparent;border-top:none;border-bottom-color:var(--ink,#222)}' +
+      '.kr-like-hint.is-on{opacity:1;transform:none}' +
+      '@media (max-width:480px){.kr-like-hint{font-size:.8rem;white-space:normal}}' +
+      '.kr-act-card{border:1.5px dashed var(--coral,#d9532a);border-radius:16px;padding:6px 18px;margin:0 0 8px;background:rgba(217,83,42,.05)}' +
+      '.kr-act-row{display:flex;align-items:center;gap:14px;padding:12px 0}' +
+      '.kr-act-row + .kr-act-row{border-top:1px dashed rgba(0,0,0,.12)}' +
+      '.kr-act-btn{font:inherit;cursor:pointer;flex-shrink:0;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--coral,#d9532a);background:#fff;color:var(--coral,#d9532a);display:inline-flex;align-items:center;justify-content:center;padding:0}' +
+      '.kr-act-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}' +
+      '.kr-act-txt{flex:1 1 auto;min-width:0}' +
+      '.kr-act-title{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.05rem;margin:0 0 3px;color:var(--ink,#222)}' +
+      '.kr-act-sub{margin:0;font-size:.9rem;color:var(--ink-soft,#555);line-height:1.5}' +
+      '.kr-act-link{display:inline-block;margin-top:4px;font-size:.88rem;font-weight:700;color:var(--coral-ink,#b8431f);text-decoration:none}' +
+      '.kr-act-link:hover{text-decoration:underline}' +
+      '.kr-like-toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,12px);background:var(--ink,#222);color:#fff;font-size:.9rem;padding:12px 16px;border-radius:999px;display:flex;align-items:center;gap:12px;opacity:0;transition:opacity .3s,transform .3s;z-index:70;max-width:calc(100vw - 32px);box-sizing:border-box;pointer-events:none}' +
+      '.kr-like-toast.is-visible{opacity:1;transform:translate(-50%,0);pointer-events:auto}' +
+      '.kr-like-toast span{white-space:nowrap}' +
+      '.kr-like-toast a{color:#ffd9cc;font-weight:700;text-decoration:none;white-space:nowrap}' +
+      '.kr-like-toast a:hover{text-decoration:underline}';
+    document.head.appendChild(s);
+  }
+
+  var toastEl, toastTimer;
+  function toast(msg, linkHref, linkText) {
+    if (!toastEl) { toastEl = document.createElement('div'); toastEl.className = 'kr-like-toast'; toastEl.setAttribute('role', 'status'); document.body.appendChild(toastEl); }
+    toastEl.innerHTML = '<span>' + esc(msg) + '</span>' + (linkHref ? '<a href="' + esc(linkHref) + '">' + esc(linkText) + ' →</a>' : '');
+    clearTimeout(toastTimer);
+    requestAnimationFrame(function () { toastEl.classList.add('is-visible'); });
+    toastTimer = setTimeout(function () { toastEl.classList.remove('is-visible'); }, 4000);
+  }
+
+  function init() {
+    var ls = document.querySelector('.header-right .lang-switch[data-key]');
+    if (!ls) { return; }
+    var key = ls.getAttribute('data-key');
+    if (!key || key === 'liked' || key === 'about' || key === 'split-calculator') { return; }
+    /* like_id convention (same as data/*.json and the hub tiles): the page path without the
+       language folder, e.g. /ko/taste/x-ko.html -> taste/x-ko.html, /taste/x-en.html -> taste/x-en.html */
+    var pm = location.pathname.match(/^\/(?:(?:ko|vi|th|ja|zh-tw)\/)?((?:trip-planner|getting-around|taste|long-stay)\/[^/]+\.html)$/);
+    if (!pm) { return; }
+    var id = pm[1];
+    var t = T[getLang()] || T.en;
+    addCss();
+
+    var buttons = [];
+    var subEl = null;
+    function liked() { return getLikes().indexOf(id) !== -1; }
+    function paint() {
+      var on = liked();
+      buttons.forEach(function (b) {
+        b.classList.toggle('is-liked', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.setAttribute('aria-label', on ? t.saved : t.save);
+      });
+      if (subEl) { subEl.textContent = on ? t.subOn : t.sub; }
+    }
+    var hint = null;
+    function hideHint() { if (hint) { hint.classList.remove('is-on'); var h = hint; hint = null; setTimeout(function () { h.remove(); }, 300); } }
+    function toggle() {
+      var arr = getLikes(), i = arr.indexOf(id);
+      if (i === -1) { arr.push(id); } else { arr.splice(i, 1); }
+      setLikes(arr);
+      paint();
+      if (i === -1) { toast(t.toastOn, t.liked, t.toastLink); } else { toast(t.toastOff); }
+      hideHint();
+    }
+
+    /* header heart, right before the language switch */
+    var top = document.createElement('button');
+    top.type = 'button'; top.className = 'kr-like-top';
+    top.setAttribute('data-goatcounter-click', 'like:' + id);
+    top.innerHTML = HEART;
+    ls.parentNode.insertBefore(top, ls);
+    buttons.push(top);
+
+    /* one-time hint bubble (per device) */
+    var seen = false; try { seen = !!localStorage.getItem(HINT_KEY); } catch (e) {}
+    if (!seen && !liked()) {
+      hint = document.createElement('div'); hint.className = 'kr-like-hint'; hint.textContent = t.hint;
+      top.appendChild(hint);
+      setTimeout(function () { if (hint) { hint.classList.add('is-on'); } }, 600);
+      setTimeout(hideHint, 5600);
+      try { localStorage.setItem(HINT_KEY, '1'); } catch (e) {}
+    }
+
+    /* end-of-article card: save row + share row, just above the "related keywords" block */
+    var kw = document.querySelector('.keyword-links');
+    var sec = (kw && kw.closest('section')) || document.querySelector('section.next-board') || document.querySelector('footer.site');
+    if (sec) {
+      var card = document.createElement('div');
+      card.className = 'kr-act-card';
+      card.innerHTML =
+        '<div class="kr-act-row">' +
+          '<button type="button" class="kr-act-btn kr-like-card-btn" data-goatcounter-click="like:' + esc(id) + '">' + HEART + '</button>' +
+          '<div class="kr-act-txt"><p class="kr-act-title">' + esc(t.card) + '</p>' +
+          '<p class="kr-act-sub" data-role="like-sub">' + esc(t.sub) + '</p>' +
+          '<a class="kr-act-link" href="' + esc(t.liked) + '">' + esc(t.link) + ' →</a></div>' +
+        '</div>' +
+        '<div class="kr-act-row">' +
+          '<button type="button" class="kr-act-btn kr-share-card-btn" data-share="link" data-goatcounter-click="share:bottom-card" aria-label="' + esc(t.share) + '">' + SHARE + '</button>' +
+          '<div class="kr-act-txt"><p class="kr-act-title">' + esc(t.share) + '</p>' +
+          '<p class="kr-act-sub">' + esc(t.shareSub) + '</p></div>' +
+        '</div>';
+      var wrap = document.createElement('section'); wrap.className = 'block section-gap'; wrap.appendChild(card);
+      sec.parentNode.insertBefore(wrap, sec);
+      buttons.push(card.querySelector('.kr-like-card-btn'));
+      subEl = card.querySelector('[data-role=like-sub]');
+      /* Pages with a header share button already handle data-share="link" (phone: share sheet, PC: copy link).
+         Older pages without one get the same behavior here. */
+      if (!document.querySelector('.share-icon-btn')) {
+        card.querySelector('.kr-share-card-btn').addEventListener('click', function () {
+          var url = (document.querySelector('link[rel="canonical"]') || {}).href || location.href;
+          var title = document.title.replace(/ \| K-Rambles$/, '');
+          var mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+          if (mobile && navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+          var done = function () { toast(t.copied); };
+          if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(done, done); } else { done(); }
+        });
+      }
+    }
+
+    buttons.forEach(function (b) { b.addEventListener('click', toggle); });
+    paint();
+  }
+
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+})();
