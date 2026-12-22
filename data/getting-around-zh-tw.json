@@ -26,6 +26,118 @@
     "locations": []
   },
   {
+    "title": "慶州自行車租借：旅客可以在哪裡租、價格與推薦路線",
+    "url": "2026-11-23-gyeongju-bike-rental-zh-tw.html",
+    "thumb": "assets/thumbs/getting-around/gyeongju-bike-rental.jpg",
+    "label": "租自行車 · 已發布",
+    "alt": "慶州自行車租借店與自行車路線",
+    "badge": null,
+    "like_id": "getting-around/2026-11-23-gyeongju-bike-rental-zh-tw.html",
+    "date": "2026-11-23",
+    "kw": "慶州 慶州自行車 自行車租借 Tasilla 慶州客運站 大陵苑 皇理團路 瞻星臺 東宮與月池 電動觀光車 Gyeongju bike rental bicycle rental cycling e-bike electric bike Tasilla public bike Gyeongju bus terminal express bus terminal Daereungwon Hwangnidan-gil Cheomseongdae Donggung Palace Wolji Pond Gyeongju National Museum Seongdong Market Gyochon Village Woljeonggyo Namcheon Oreung Poseokjeong Samneung Bukcheon Hyeongsan River Hwangseong Park Bunhwangsa Hwangnyongsa Bomun Lake Donggungwon electric cart scooter passport International Driving Permit",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "慶州巴士客運站前的自行車租借店",
+        "address": "2 Taejong-ro 685beon-gil, Gyeongju",
+        "lat": 35.838677,
+        "lng": 129.2035
+      },
+      {
+        "name": "大陵苑正門前的自行車租借店",
+        "address": "Around 8 Gyerim-ro, Gyeongju",
+        "lat": 35.8358426,
+        "lng": 129.215988
+      },
+      {
+        "name": "校村村（교촌마을）（沿著南川路線的起點）",
+        "address": "39-2 Gyochon-gil, Gyeongju",
+        "lat": 35.8298626,
+        "lng": 129.2150361
+      },
+      {
+        "name": "皇城公園（황성공원）（北川與兄山江路線的起點）",
+        "address": "Hwangseong-dong, Gyeongju",
+        "lat": 35.85844,
+        "lng": 129.21444
+      },
+      {
+        "name": "東宮園（동궁원）（普門湖一圈路線）",
+        "address": "74-14 Bomun-ro, Gyeongju",
+        "lat": 35.8497687,
+        "lng": 129.2627204
+      }
+    ]
+  },
+  {
+    "title": "慶州行李寄放：車站置物櫃、客運站周邊寄放處、行李送到住宿",
+    "url": "2026-11-22-gyeongju-luggage-storage-zh-tw.html",
+    "thumb": "assets/thumbs/getting-around/gyeongju-luggage-storage.jpg",
+    "label": "行李寄放 · 已發布",
+    "alt": "慶州的行李寄放處與行李配送",
+    "badge": null,
+    "like_id": "getting-around/2026-11-22-gyeongju-luggage-storage-zh-tw.html",
+    "date": "2026-11-22",
+    "kw": "慶州 慶州 行李寄放 慶州站 置物櫃 ZimCarry 行李配送 慶州 客運站 皇理團路 釜山 慶州 KTX Gyeongju luggage storage left luggage baggage storage lockers coin lockers Gyeongju Station KTX Zimcarry luggage delivery hotel delivery Gyeongju bus terminal express bus terminal intercity bus Jimbottari Jimcare Hwangnidan-gil free lockers Hwangnam Market Ttubeogi Cafe 242 Gyeongju National Museum KTX Express send luggage to Busan Station Seoul Station day trip Busan",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "慶州站（경주역）置物櫃和 ZimCarry 櫃台",
+        "address": "80 Gyeongjuyeok-ro, Geoncheon-eup, Gyeongju",
+        "lat": 35.7986381,
+        "lng": 129.1389468
+      },
+      {
+        "name": "慶州高速巴士客運站（경주고속버스터미널）置物櫃",
+        "address": "2 Taejong-ro 685beon-gil, Gyeongju",
+        "lat": 35.838677,
+        "lng": 129.2034999
+      },
+      {
+        "name": "Jimbottari（짐보따리）",
+        "address": "693 Taejong-ro, Gyeongju",
+        "lat": 35.8386894,
+        "lng": 129.2039251
+      },
+      {
+        "name": "Jimcare（짐케어）",
+        "address": "710 Taejong-ro, Gyeongju",
+        "lat": 35.8386422,
+        "lng": 129.2056474
+      },
+      {
+        "name": "皇理團路生活文化中心（황리단길 생활문화센터）免費置物櫃",
+        "address": "1058-26 Poseok-ro, Gyeongju",
+        "lat": 35.8353419,
+        "lng": 129.2104467
+      },
+      {
+        "name": "皇南市場公營置物櫃（황남시장 공영 물품보관함）",
+        "address": "10 Poseok-ro 1068beon-gil, Gyeongju",
+        "lat": 35.8354907,
+        "lng": 129.2102692
+      },
+      {
+        "name": "Ttubeogi 行李寄放處（뚜벅이 물품보관소）",
+        "address": "751 Taejong-ro, Gyeongju",
+        "lat": 35.8398334,
+        "lng": 129.2103503
+      },
+      {
+        "name": "Cafe 242（카페242）",
+        "address": "242 Geumseong-ro, Gyeongju",
+        "lat": 35.8392841,
+        "lng": 129.207358
+      },
+      {
+        "name": "國立慶州博物館（국립경주박물관）",
+        "address": "186 Iljeong-ro, Gyeongju",
+        "lat": 35.8293965,
+        "lng": 129.2279056
+      }
+    ]
+  },
+  {
     "title": "在釜山地鐵、公車、計程車上掉了東西？找回失物的方法與遺失物中心",
     "url": "2026-11-20-busan-subway-lost-items-zh-tw.html",
     "thumb": "assets/thumbs/getting-around/busan-subway-lost-items.jpg",
@@ -152,6 +264,192 @@
         "address": "262 Gamcheon-ro, Seo-gu, Busan",
         "lat": 35.080388,
         "lng": 129.015922
+      }
+    ]
+  },
+  {
+    "title": "在慶州半夜不舒服時：晚上營業的藥局和急診室",
+    "url": "2026-11-18-gyeongju-late-night-pharmacy-er-guide-zh-tw.html",
+    "thumb": "assets/thumbs/getting-around/gyeongju-late-night-pharmacy-er-guide.jpg",
+    "label": "健康 · 已發布",
+    "alt": "慶州晚上營業的藥局和急診室",
+    "badge": null,
+    "like_id": "getting-around/2026-11-18-gyeongju-late-night-pharmacy-er-guide-zh-tw.html",
+    "date": "2026-11-18",
+    "kw": "慶州 慶州旅遊 慶州藥局 深夜藥局 公共深夜藥局 急診室 東國大學慶州醫院 週日藥局 Gyeongju pharmacy late-night pharmacy public late-night pharmacy night pharmacy Sunday pharmacy holiday emergency room ER hospital sick at night Dongguk University Gyeongju Hospital Keimyung Dongsan Bomun Bulguksa tertiary hospital Ulsan Daegu 119 1330 E-Gen Gyeongju trip",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "Neulbom 藥局（늘봄약국）公共深夜藥局",
+        "address": "139 Hwarang-ro, Gyeongju",
+        "lat": 35.844612,
+        "lng": 129.216047
+      },
+      {
+        "name": "Jungang 藥局（중앙약국）公共深夜藥局",
+        "address": "140-1 Hwarang-ro, Gyeongju",
+        "lat": 35.844262,
+        "lng": 129.216234
+      },
+      {
+        "name": "Hansol 藥局（한솔약국）公共深夜藥局",
+        "address": "32 Yongdam-ro, Gyeongju",
+        "lat": 35.861863,
+        "lng": 129.217766
+      },
+      {
+        "name": "Samgwang 藥局（삼광약국）公共深夜藥局",
+        "address": "13 Yangjeong-ro 251beon-gil, Gyeongju",
+        "lat": 35.855063,
+        "lng": 129.222797
+      },
+      {
+        "name": "慶州 Plaza 藥局（경주프라자약국）公共深夜藥局",
+        "address": "25 Hwangseong-ro, Gyeongju",
+        "lat": 35.865488,
+        "lng": 129.214141
+      },
+      {
+        "name": "Hubase Mom 藥局（휴베이스맘약국）公共深夜藥局",
+        "address": "36 Yonghwang-ro 11-gil, Gyeongju",
+        "lat": 35.885312,
+        "lng": 129.231297
+      },
+      {
+        "name": "東國大學慶州醫院（동국대학교 경주병원）急診室",
+        "address": "87 Dongdae-ro, Gyeongju",
+        "lat": 35.858212,
+        "lng": 129.196891
+      },
+      {
+        "name": "啟明大學慶州東山醫院（계명대학교 경주동산병원）急診室",
+        "address": "65 Bonghwang-ro, Gyeongju",
+        "lat": 35.845512,
+        "lng": 129.209328
+      }
+    ]
+  },
+  {
+    "title": "釜山到慶州怎麼去：火車、巴士，以及前往佛國寺、皇理團路的市區公車",
+    "url": "2026-11-17-busan-to-gyeongju-transport-guide-zh-tw.html",
+    "thumb": "assets/thumbs/getting-around/busan-to-gyeongju-transport-guide.jpg",
+    "label": "火車、公車 · 已發布",
+    "alt": "從釜山到慶州的交通方式",
+    "badge": null,
+    "like_id": "getting-around/2026-11-17-busan-to-gyeongju-transport-guide-zh-tw.html",
+    "date": "2026-11-17",
+    "kw": "慶州 慶州交通 釜山到慶州 慶州站 新慶州站 佛國寺 石窟庵 皇理團路 慶州公車 慶州一日遊 Gyeongju busan to gyeongju how to get to gyeongju gyeongju station singyeongju station KTX KTX-Eum ITX-Maeum Bujeon Station Busan Station Haeundae intercity bus stop Nopo Busan Central Bus Terminal Seobu Sasang express bus intercity bus gyeongju bus terminal gyeongju bus city bus 10 11 12 700 Woljeong circular bus Bulguksa Seokguram Hwangnidan-gil Daereungwon Bomun Lake Resort Gimhae Airport day trip T-money",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "釜山站（부산역）",
+        "address": "206 Jungang-daero, Dong-gu, Busan",
+        "lat": 35.115225,
+        "lng": 129.042243
+      },
+      {
+        "name": "釜田站（부전역）",
+        "address": "181 Bujeon-ro, Busanjin-gu, Busan",
+        "lat": 35.1640413,
+        "lng": 129.0604598
+      },
+      {
+        "name": "海雲台市外巴士站（해운대 시외버스정류소）",
+        "address": "Near Exit 2, Haeundae Station, Haeundae-gu, Busan",
+        "lat": 35.164737,
+        "lng": 129.160443
+      },
+      {
+        "name": "釜山綜合巴士客運站（부산종합버스터미널、老圃）",
+        "address": "133 Nopo-dong, Geumjeong-gu, Busan",
+        "lat": 35.2847494,
+        "lng": 129.0953841
+      },
+      {
+        "name": "西部巴士客運站（서부버스터미널、沙上）",
+        "address": "201 Sasang-ro, Sasang-gu, Busan",
+        "lat": 35.16332,
+        "lng": 128.98232
+      },
+      {
+        "name": "慶州站（경주역、KTX）",
+        "address": "80 Singyeongjuyeok-ro, Geoncheon-eup, Gyeongju",
+        "lat": 35.7986381,
+        "lng": 129.1389468
+      },
+      {
+        "name": "慶州高速巴士客運站、慶州市外巴士客運站（경주고속버스터미널, 경주시외버스터미널）",
+        "address": "243-5 Jungbu-dong, Gyeongju",
+        "lat": 35.838677,
+        "lng": 129.2035
+      },
+      {
+        "name": "佛國寺（불국사）",
+        "address": "385 Bulguk-ro, Gyeongju",
+        "lat": 35.7898804,
+        "lng": 129.3318909
+      },
+      {
+        "name": "石窟庵（석굴암）",
+        "address": "238 Seokgul-ro, Gyeongju",
+        "lat": 35.7951981,
+        "lng": 129.3503599
+      }
+    ]
+  },
+  {
+    "title": "首爾到慶州：KTX 與高速巴士比較，還有途中休息站怎麼玩",
+    "url": "2026-11-17-seoul-to-gyeongju-ktx-bus-guide-zh-tw.html",
+    "thumb": "assets/thumbs/getting-around/seoul-to-gyeongju-ktx-bus-guide.jpg",
+    "label": "火車、公車 · 已發布",
+    "alt": "首爾到慶州路線的插畫地圖",
+    "badge": null,
+    "like_id": "getting-around/2026-11-17-seoul-to-gyeongju-ktx-bus-guide-zh-tw.html",
+    "date": "2026-11-17",
+    "kw": "慶州 首爾 慶州 慶州交通 KTX 高速巴士 慶州站 休息站 香腸年糕串 核桃餅 慶州一日遊 仁川機場 慶州 KTX-Eum 慶州旅遊 Gyeongju seoul to gyeongju how to get to gyeongju gyeongju station KTX KTX-Eum SRT Seoul Station Suseo Station Cheongnyangni express bus Seoul Express Bus Terminal Gyeongbu Line premium deluxe bus rest stop rest area highway Nakdonggang hodu-gwaja walnut cakes sotteok-sotteok kiosk incheon airport bus incheon airport to gyeongju day trip Bulguksa Hwangnidan-gil Busan",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "首爾站（서울역）",
+        "address": "405 Hangang-daero, Yongsan-gu, Seoul",
+        "lat": 37.555946,
+        "lng": 126.972317
+      },
+      {
+        "name": "水西站（수서역）",
+        "address": "99 Bamgogae-ro, Gangnam-gu, Seoul",
+        "lat": 37.485544,
+        "lng": 127.10438
+      },
+      {
+        "name": "清涼里站（청량리역）",
+        "address": "214 Wangsan-ro, Dongdaemun-gu, Seoul",
+        "lat": 37.5804671,
+        "lng": 127.0462574
+      },
+      {
+        "name": "首爾高速巴士客運站 京釜線（서울고속버스터미널 경부선）",
+        "address": "194 Sinbanpo-ro, Seocho-gu, Seoul",
+        "lat": 37.506572,
+        "lng": 127.006848
+      },
+      {
+        "name": "洛東江義城休息站 往慶州方向（낙동강의성휴게소）",
+        "address": "757-67 Doan-ro, Danmil-myeon, Uiseong-gun",
+        "lat": 36.3457594,
+        "lng": 128.2959912
+      },
+      {
+        "name": "慶州站（경주역、KTX）",
+        "address": "80 Singyeongjuyeok-ro, Geoncheon-eup, Gyeongju",
+        "lat": 35.7986381,
+        "lng": 129.1389468
+      },
+      {
+        "name": "慶州高速巴士客運站、慶州市外巴士客運站（경주고속버스터미널, 경주시외버스터미널）",
+        "address": "243-5 Jungbu-dong, Gyeongju",
+        "lat": 35.838677,
+        "lng": 129.2035
       }
     ]
   },

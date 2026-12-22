@@ -1,5 +1,267 @@
 [
   {
+    "title": "慶州肉類料理指南：燉排骨、燉豬背肋排、烤韓牛、五花肉、鐵網烤肉",
+    "url": "2026-11-20-gyeongju-meat-dishes-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/gyeongju-meat-dishes-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "慶州肉類料理：燉排骨、燉豬背肋排、烤韓牛、五花肉、鐵網烤肉",
+    "badge": null,
+    "like_id": "taste/2026-11-20-gyeongju-meat-dishes-guide-zh-tw.html",
+    "date": "2026-11-20",
+    "kw": "慶州美食 慶州餐廳 燉排骨 燉牛排骨 燉豬背肋排 韓牛 炭烤排骨 五花肉 鐵網烤肉 慶州旅遊 Gyeongju food Gyeongju restaurants meat dishes Korean BBQ galbi-jjim galbijjim braised short ribs beef ribs pork ribs deunggalbi-jjim pork back ribs mugeunji hanwoo hanu Korean beef beef BBQ butcher galbisal charcoal grill samgyeopsal pork belly dwaeji-galbi pork galbi marinated ribs bulgogi seoksoe bulgogi grilled bulgogi squid bulgogi grilled mackerel Hwangnidan-gil Daereungwon Bomun Bulguksa Gyeongju trip galbi-jjim deunggalbi-jjim samgyeopsal braised short ribs pork back ribs korean beef bbq pork belly",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "Poseokro Sogalbijjim（포석로 소갈비찜）",
+        "address": "22 Poseok-ro 1068beon-gil, Gyeongju",
+        "lat": 35.8359155,
+        "lng": 129.2118338
+      },
+      {
+        "name": "Cheongonchae（청온채）",
+        "address": "8-5 Poseok-ro 1079beon-gil, Gyeongju",
+        "lat": 35.8376128,
+        "lng": 129.2088054
+      },
+      {
+        "name": "Bomun-tteul（보문뜰）",
+        "address": "142-3 Gyeonggam-ro, Gyeongju",
+        "lat": 35.842713,
+        "lng": 129.251641
+      },
+      {
+        "name": "Geosong Galbijjim（거송갈비찜）",
+        "address": "20-2 Poseok-ro 1068beon-gil, Gyeongju",
+        "lat": 35.8359882,
+        "lng": 129.2115485
+      },
+      {
+        "name": "Chwihyang Gaok（취향가옥）",
+        "address": "7 Poseok-ro 1095beon-gil, Gyeongju",
+        "lat": 35.8387196,
+        "lng": 129.2093515
+      },
+      {
+        "name": "Hwangnam Dukkeobi 食堂（황남두꺼비식당）",
+        "address": "16 Poseok-ro 1050beon-gil, Gyeongju",
+        "lat": 35.8344708,
+        "lng": 129.2109261
+      },
+      {
+        "name": "Pungmi Galbijjim（풍미갈비찜）",
+        "address": "28-13 Cheomseong-ro 81beon-gil, Gyeongju",
+        "lat": 35.8355295,
+        "lng": 129.2117655
+      },
+      {
+        "name": "Dain Maeun Deunggalbijjim（다인매운등갈비찜）",
+        "address": "25 Wonhwa-ro 181beon-gil, Gyeongju",
+        "lat": 35.8362234,
+        "lng": 129.2172496
+      },
+      {
+        "name": "Daereung Galbi（대릉갈비）",
+        "address": "27 Poseok-ro 1068beon-gil, Gyeongju",
+        "lat": 35.8358964,
+        "lng": 129.2123888
+      },
+      {
+        "name": "Yeongyang Sutbul Galbi（영양숯불갈비）",
+        "address": "79 Bonghwang-ro, Gyeongju",
+        "lat": 35.8466002,
+        "lng": 129.209979
+      },
+      {
+        "name": "Udu Galbi（우두갈비）",
+        "address": "730 Taejong-ro, Gyeongju",
+        "lat": 35.8389795,
+        "lng": 129.2079705
+      },
+      {
+        "name": "Yeojeong 1998（여정1998）",
+        "address": "3-44 Yonghwang-ro 4-gil, Gyeongju",
+        "lat": 35.8816998,
+        "lng": 129.2233287
+      },
+      {
+        "name": "慶州 Hanwoo Cheonguk（경주 한우천국）",
+        "address": "109-2 Dongseong-ro, Gyeongju",
+        "lat": 35.8433702,
+        "lng": 129.2124863
+      },
+      {
+        "name": "Seomin 食堂（서민식당）",
+        "address": "633 Gyeonggam-ro, Gyeongju",
+        "lat": 35.8336866,
+        "lng": 129.2921556
+      },
+      {
+        "name": "Bomun Galbi（보문갈비）",
+        "address": "529 Bomun-ro, Gyeongju",
+        "lat": 35.8371628,
+        "lng": 129.2853732
+      },
+      {
+        "name": "Dongcheon Bugyeong Sutbul Galbi（동천부경숯불갈비）",
+        "address": "76 Baengnyul-ro, Gyeongju",
+        "lat": 35.8564412,
+        "lng": 129.2275269
+      },
+      {
+        "name": "Bonghwang Dwaejijip（봉황돼지집）",
+        "address": "89 Wonhyo-ro, Gyeongju",
+        "lat": 35.842134,
+        "lng": 129.2106581
+      },
+      {
+        "name": "Baengnyeon Sonnim（백년손님）",
+        "address": "20 Cheomseong-ro 99beon-gil, Gyeongju",
+        "lat": 35.834927,
+        "lng": 129.212755
+      },
+      {
+        "name": "慶州 Dangol 食堂（경주단골식당）",
+        "address": "30 Chunghyonokji-gil, Gyeongju",
+        "lat": 35.8415059,
+        "lng": 129.1875847
+      },
+      {
+        "name": "Chowon Seoksoe Bulgogi（초원석쇠불고기）",
+        "address": "54 Jinhyeon-ro 2-gil, Gyeongju",
+        "lat": 35.7858897,
+        "lng": 129.3276047
+      }
+    ]
+  },
+  {
+    "title": "慶州美食指南：包飯、嫩豆腐、熱豆漿、拌飯、排骨肉餅、飯捲",
+    "url": "2026-11-19-gyeongju-food-guide-zh-tw.html",
+    "thumb": "assets/thumbs/taste/gyeongju-food-guide.jpg",
+    "label": "美食 · 已發布",
+    "alt": "慶州美食：包飯、嫩豆腐、韓式熱豆漿、拌飯、韓式排骨肉餅、飯捲",
+    "badge": null,
+    "like_id": "taste/2026-11-19-gyeongju-food-guide-zh-tw.html",
+    "date": "2026-11-19",
+    "kw": "慶州美食 慶州餐廳 包飯 嫩豆腐 韓式熱豆漿 血蚶拌飯 生牛肉拌飯 韓式排骨肉餅 Gyori 飯捲 牛蒡飯捲 慶州旅遊 Gyeongju food Gyeongju restaurants what to eat in Gyeongju Korean food ssambap lettuce wraps Daereungwon sundubu soft tofu tofu stew sundubu-jjigae ttukbaegi Bomun Lake Resort breakfast kongguk soy milk kongguksu bibimbap cockle bibimbap kkomak yukhoe bibimbap raw beef hand-rolled beef sonmari-gogi tteokgalbi short rib patties galbi-jjim hanu Bulguksa gimbap Gyori gimbap egg gimbap burdock gimbap Hwangnidan-gil Cheomseongdae Gyeongju trip ssambap sundubu kongguk tteokgalbi leaf wraps soft tofu soy milk rib patties",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "Jeongnok Ssambap（정록쌈밥）",
+        "address": "48 Gyerim-ro, Gyeongju",
+        "lat": 35.838688,
+        "lng": 129.213953
+      },
+      {
+        "name": "Lee Pung-nyeo Guro Ssambap（이풍녀구로쌈밥）",
+        "address": "155 Cheomseong-ro, Gyeongju",
+        "lat": 35.835913,
+        "lng": 129.217891
+      },
+      {
+        "name": "Sigol Ssambap（시골쌈밥）",
+        "address": "10 Gyerim-ro, Gyeongju",
+        "lat": 35.835938,
+        "lng": 129.215766
+      },
+      {
+        "name": "Neulbom（늘봄）",
+        "address": "107 Bobul-ro, Gyeongju",
+        "lat": 35.793813,
+        "lng": 129.313078
+      },
+      {
+        "name": "Yusujeong Ssambap（유수정쌈밥）",
+        "address": "24-7 Bobul-ro, Gyeongju",
+        "lat": 35.787987,
+        "lng": 129.318234
+      },
+      {
+        "name": "Ureong Gaksi（경주우렁각시）",
+        "address": "198 Bobul-ro, Gyeongju",
+        "lat": 35.802212,
+        "lng": 129.313266
+      },
+      {
+        "name": "Maetdol Sundubu（맷돌순두부）",
+        "address": "7 Bukgun-gil, Gyeongju",
+        "lat": 35.851512,
+        "lng": 129.262828
+      },
+      {
+        "name": "Jeontong Maetdol Sundubu（전통맷돌순두부）",
+        "address": "111 Supmeori-gil, Gyeongju",
+        "lat": 35.840812,
+        "lng": 129.248391
+      },
+      {
+        "name": "Giwagol Maetdol Sundubu（기와골맷돌순두부）",
+        "address": "142 Supmeori-gil, Gyeongju",
+        "lat": 35.841837,
+        "lng": 129.251547
+      },
+      {
+        "name": "Gyeongju Gyodong Sundubu（경주교동순두부）",
+        "address": "77 Cheomseong-ro, Gyeongju",
+        "lat": 35.8332418,
+        "lng": 129.2105589
+      },
+      {
+        "name": "Gyeongju Wonjo Kongguk（경주원조콩국）",
+        "address": "113 Cheomseong-ro, Gyeongju",
+        "lat": 35.833438,
+        "lng": 129.214766
+      },
+      {
+        "name": "Hyanghwajeong（향화정）",
+        "address": "17 Sajeong-ro 57beon-gil, Gyeongju",
+        "lat": 35.838013,
+        "lng": 129.209203
+      },
+      {
+        "name": "Sohyangmong（소향몽）",
+        "address": "16 Sajeong-ro 57beon-gil, Gyeongju",
+        "lat": 35.837838,
+        "lng": 129.209328
+      },
+      {
+        "name": "Yeomion（여미온）",
+        "address": "22-12 Cheomseong-ro 81beon-gil, Gyeongju",
+        "lat": 35.834913,
+        "lng": 129.212391
+      },
+      {
+        "name": "Danhyanghoe（단향회）",
+        "address": "28-1 Cheomseong-ro 81beon-gil, Gyeongju",
+        "lat": 35.835538,
+        "lng": 129.211234
+      },
+      {
+        "name": "Bomun-tteul（보문뜰）",
+        "address": "142-3 Gyeonggam-ro, Gyeongju",
+        "lat": 35.842713,
+        "lng": 129.251641
+      },
+      {
+        "name": "Wonjo Tteokgalbi（원조떡갈비）",
+        "address": "69 Bobul-ro, Gyeongju",
+        "lat": 35.790662,
+        "lng": 129.313578
+      },
+      {
+        "name": "Gyori Gimbap 總店（교리김밥 본점）",
+        "address": "2 Tamni 3-gil, Gyeongju",
+        "lat": 35.821713,
+        "lng": 129.210766
+      },
+      {
+        "name": "Hwangnam Ueong Gimbap（황남우엉김밥）",
+        "address": "1074 Poseok-ro, Gyeongju",
+        "lat": 35.836763,
+        "lng": 129.209734
+      }
+    ]
+  },
+  {
     "title": "外國人在韓國便利商店最常買的食物，韓國人又買什麼？",
     "url": "2026-11-16-korea-convenience-store-foods-zh-tw.html",
     "thumb": "assets/thumbs/taste/korea-convenience-store-foods.jpg",
