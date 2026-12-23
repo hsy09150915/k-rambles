@@ -1024,7 +1024,7 @@
     "locations": []
   },
   {
-    "title": "부산 시민이 뽑은 돼지국밥집 20곳",
+    "title": "부산 돼지국밥 가이드: 유래, 주문하는 법, 시민이 뽑은 가게 20곳",
     "url": "2026-09-23-busan-dwaeji-gukbap-20-ko.html",
     "thumb": "assets/thumbs/taste/busan-dwaeji-gukbap-20.jpg",
     "label": "미식 · 공개중",
@@ -1032,7 +1032,7 @@
     "badge": null,
     "like_id": "taste/2026-09-23-busan-dwaeji-gukbap-20-ko.html",
     "date": "2026-09-23",
-    "kw": "돼지국밥 국밥 부산돼지국밥대전 시민추천 로컬맛집 부산 음식",
+    "kw": "돼지국밥 국밥 부산돼지국밥대전 시민추천 로컬맛집 부산 음식 유래 피란 밀양식 부산식 따로국밥 새우젓 주문법",
     "city": "busan",
     "locations": [
       {
@@ -1232,18 +1232,6 @@
         "lng": 129.0555153
       }
     ]
-  },
-  {
-    "title": "전쟁이 남긴 국밥 한 그릇",
-    "url": "taste-dwaeji-gukbap.html",
-    "thumb": "assets/thumbs/taste/taste-dwaeji-gukbap.jpg",
-    "label": "음식 이야기 · 공개중",
-    "alt": "돼지국밥과 밥, 김치, 반찬이 놓인 상차림",
-    "badge": null,
-    "like_id": "taste/taste-dwaeji-gukbap.html",
-    "date": null,
-    "kw": "돼지국밥 국밥 부산 음식 로컬맛집 위로음식",
-    "city": "busan"
   },
   {
     "title": "자갈치시장에서 회 제대로 먹는 법",
