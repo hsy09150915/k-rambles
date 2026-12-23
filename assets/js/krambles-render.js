@@ -2744,7 +2744,7 @@
       '.kr-like-top:hover{border-color:var(--coral,#d9532a);color:var(--coral-ink,#b8431f)}' +
       '.kr-like-top.is-liked{border-color:var(--coral,#d9532a);color:var(--coral,#d9532a)}' +
       '.kr-like-top.is-liked svg,.kr-act-btn.is-liked svg{fill:currentColor}' +
-      '.kr-like-hint{position:absolute;top:calc(100% + 10px);right:0;background:var(--ink,#222);color:#fff;font-size:.82rem;line-height:1.4;padding:8px 12px;border-radius:10px;white-space:nowrap;width:max-content;max-width:min(260px,calc(100vw - 32px));z-index:60;opacity:0;transform:translateY(-4px);transition:opacity .25s,transform .25s;pointer-events:none;text-align:left}' +
+      '.kr-like-hint{position:absolute;top:calc(100% + 10px);right:0;background:var(--ink,#222);color:#fff;font-size:.82rem;line-height:1.4;padding:8px 12px;border-radius:10px;white-space:normal;width:max-content;max-width:min(340px,calc(100vw - 32px));z-index:60;opacity:0;transform:translateY(-4px);transition:opacity .25s,transform .25s;pointer-events:none;text-align:left}' +
       '.kr-like-hint::before{content:"";position:absolute;top:-6px;right:13px;border:6px solid transparent;border-top:none;border-bottom-color:var(--ink,#222)}' +
       '.kr-like-hint.is-on{opacity:1;transform:none}' +
       '@media (max-width:480px){.kr-like-hint{font-size:.8rem;white-space:normal}}' +

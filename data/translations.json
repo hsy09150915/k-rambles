@@ -233,25 +233,33 @@
     "en": "/long-stay/2026-09-02-tap-water-safety.html",
     "ko": "/ko/long-stay/2026-09-02-tap-water-safety.html",
     "th": "/th/long-stay/2026-09-02-tap-water-safety-th.html",
-    "vi": "/vi/long-stay/2026-09-02-tap-water-safety-vi.html"
+    "vi": "/vi/long-stay/2026-09-02-tap-water-safety-vi.html",
+    "ja": "/ja/long-stay/2026-09-02-tap-water-safety-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-09-02-tap-water-safety-zh-tw.html"
   },
   "long-stay/2026-09-19-korea-arc-foreign-registration-guide-en": {
     "en": "/long-stay/2026-09-19-korea-arc-foreign-registration-guide-en.html",
     "ko": "/ko/long-stay/2026-09-19-korea-arc-foreign-registration-guide-ko.html",
     "th": "/th/long-stay/2026-09-19-korea-arc-foreign-registration-guide-th.html",
-    "vi": "/vi/long-stay/2026-09-19-korea-arc-foreign-registration-guide-vi.html"
+    "vi": "/vi/long-stay/2026-09-19-korea-arc-foreign-registration-guide-vi.html",
+    "ja": "/ja/long-stay/2026-09-19-korea-arc-foreign-registration-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-09-19-korea-arc-foreign-registration-guide-zh-tw.html"
   },
   "long-stay/2026-09-20-korea-bank-account-guide-en": {
     "en": "/long-stay/2026-09-20-korea-bank-account-guide-en.html",
     "ko": "/ko/long-stay/2026-09-20-korea-bank-account-guide-ko.html",
     "th": "/th/long-stay/2026-09-20-korea-bank-account-guide-th.html",
-    "vi": "/vi/long-stay/2026-09-20-korea-bank-account-guide-vi.html"
+    "vi": "/vi/long-stay/2026-09-20-korea-bank-account-guide-vi.html",
+    "ja": "/ja/long-stay/2026-09-20-korea-bank-account-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-09-20-korea-bank-account-guide-zh-tw.html"
   },
   "long-stay/2026-09-20-korea-phone-plan-guide-en": {
     "en": "/long-stay/2026-09-20-korea-phone-plan-guide-en.html",
     "ko": "/ko/long-stay/2026-09-20-korea-phone-plan-guide-ko.html",
     "th": "/th/long-stay/2026-09-20-korea-phone-plan-guide-th.html",
-    "vi": "/vi/long-stay/2026-09-20-korea-phone-plan-guide-vi.html"
+    "vi": "/vi/long-stay/2026-09-20-korea-phone-plan-guide-vi.html",
+    "ja": "/ja/long-stay/2026-09-20-korea-phone-plan-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-09-20-korea-phone-plan-guide-zh-tw.html"
   },
   "long-stay/index": {
     "en": "/long-stay/",
@@ -427,43 +435,57 @@
     "en": "/long-stay/2026-09-30-korea-long-stay-housing-guide-en.html",
     "ko": "/ko/long-stay/2026-09-30-korea-long-stay-housing-guide-ko.html",
     "vi": "/vi/long-stay/2026-09-30-korea-long-stay-housing-guide-vi.html",
-    "th": "/th/long-stay/2026-09-30-korea-long-stay-housing-guide-th.html"
+    "th": "/th/long-stay/2026-09-30-korea-long-stay-housing-guide-th.html",
+    "ja": "/ja/long-stay/2026-09-30-korea-long-stay-housing-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-09-30-korea-long-stay-housing-guide-zh-tw.html"
   },
   "long-stay/2026-09-30-korea-utility-bills-guide-en": {
     "en": "/long-stay/2026-09-30-korea-utility-bills-guide-en.html",
     "ko": "/ko/long-stay/2026-09-30-korea-utility-bills-guide-ko.html",
     "vi": "/vi/long-stay/2026-09-30-korea-utility-bills-guide-vi.html",
-    "th": "/th/long-stay/2026-09-30-korea-utility-bills-guide-th.html"
+    "th": "/th/long-stay/2026-09-30-korea-utility-bills-guide-th.html",
+    "ja": "/ja/long-stay/2026-09-30-korea-utility-bills-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-09-30-korea-utility-bills-guide-zh-tw.html"
   },
   "long-stay/2026-10-01-korea-internet-iptv-guide-en": {
     "en": "/long-stay/2026-10-01-korea-internet-iptv-guide-en.html",
     "ko": "/ko/long-stay/2026-10-01-korea-internet-iptv-guide-ko.html",
     "vi": "/vi/long-stay/2026-10-01-korea-internet-iptv-guide-vi.html",
-    "th": "/th/long-stay/2026-10-01-korea-internet-iptv-guide-th.html"
+    "th": "/th/long-stay/2026-10-01-korea-internet-iptv-guide-th.html",
+    "ja": "/ja/long-stay/2026-10-01-korea-internet-iptv-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-01-korea-internet-iptv-guide-zh-tw.html"
   },
   "long-stay/2026-10-01-korea-health-insurance-guide-en": {
     "en": "/long-stay/2026-10-01-korea-health-insurance-guide-en.html",
     "ko": "/ko/long-stay/2026-10-01-korea-health-insurance-guide-ko.html",
     "vi": "/vi/long-stay/2026-10-01-korea-health-insurance-guide-vi.html",
-    "th": "/th/long-stay/2026-10-01-korea-health-insurance-guide-th.html"
+    "th": "/th/long-stay/2026-10-01-korea-health-insurance-guide-th.html",
+    "ja": "/ja/long-stay/2026-10-01-korea-health-insurance-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-01-korea-health-insurance-guide-zh-tw.html"
   },
   "long-stay/2026-10-01-korea-national-pension-guide-en": {
     "en": "/long-stay/2026-10-01-korea-national-pension-guide-en.html",
     "ko": "/ko/long-stay/2026-10-01-korea-national-pension-guide-ko.html",
     "vi": "/vi/long-stay/2026-10-01-korea-national-pension-guide-vi.html",
-    "th": "/th/long-stay/2026-10-01-korea-national-pension-guide-th.html"
+    "th": "/th/long-stay/2026-10-01-korea-national-pension-guide-th.html",
+    "ja": "/ja/long-stay/2026-10-01-korea-national-pension-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-01-korea-national-pension-guide-zh-tw.html"
   },
   "long-stay/2026-10-02-korea-employment-accident-insurance-guide-en": {
     "en": "/long-stay/2026-10-02-korea-employment-accident-insurance-guide-en.html",
     "ko": "/ko/long-stay/2026-10-02-korea-employment-accident-insurance-guide-ko.html",
     "vi": "/vi/long-stay/2026-10-02-korea-employment-accident-insurance-guide-vi.html",
-    "th": "/th/long-stay/2026-10-02-korea-employment-accident-insurance-guide-th.html"
+    "th": "/th/long-stay/2026-10-02-korea-employment-accident-insurance-guide-th.html",
+    "ja": "/ja/long-stay/2026-10-02-korea-employment-accident-insurance-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-02-korea-employment-accident-insurance-guide-zh-tw.html"
   },
   "long-stay/2026-10-02-korea-employment-contract-severance-guide-en": {
     "en": "/long-stay/2026-10-02-korea-employment-contract-severance-guide-en.html",
     "ko": "/ko/long-stay/2026-10-02-korea-employment-contract-severance-guide-ko.html",
     "vi": "/vi/long-stay/2026-10-02-korea-employment-contract-severance-guide-vi.html",
-    "th": "/th/long-stay/2026-10-02-korea-employment-contract-severance-guide-th.html"
+    "th": "/th/long-stay/2026-10-02-korea-employment-contract-severance-guide-th.html",
+    "ja": "/ja/long-stay/2026-10-02-korea-employment-contract-severance-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-02-korea-employment-contract-severance-guide-zh-tw.html"
   },
   "trip-planner/2026-10-04-nampo-gukje-market-guide-en": {
     "en": "/trip-planner/2026-10-04-nampo-gukje-market-guide-en.html",
@@ -525,31 +547,41 @@
     "en": "/long-stay/2026-10-09-korea-housing-types-guide-en.html",
     "ko": "/ko/long-stay/2026-10-09-korea-housing-types-guide-ko.html",
     "vi": "/vi/long-stay/2026-10-09-korea-housing-types-guide-vi.html",
-    "th": "/th/long-stay/2026-10-09-korea-housing-types-guide-th.html"
+    "th": "/th/long-stay/2026-10-09-korea-housing-types-guide-th.html",
+    "ja": "/ja/long-stay/2026-10-09-korea-housing-types-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-09-korea-housing-types-guide-zh-tw.html"
   },
   "long-stay/2026-10-10-korea-everyday-culture-questions-en": {
     "en": "/long-stay/2026-10-10-korea-everyday-culture-questions-en.html",
     "ko": "/ko/long-stay/2026-10-10-korea-everyday-culture-questions-ko.html",
     "vi": "/vi/long-stay/2026-10-10-korea-everyday-culture-questions-vi.html",
-    "th": "/th/long-stay/2026-10-10-korea-everyday-culture-questions-th.html"
+    "th": "/th/long-stay/2026-10-10-korea-everyday-culture-questions-th.html",
+    "ja": "/ja/long-stay/2026-10-10-korea-everyday-culture-questions-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-10-korea-everyday-culture-questions-zh-tw.html"
   },
   "long-stay/2026-10-10-korea-workplace-school-questions-en": {
     "en": "/long-stay/2026-10-10-korea-workplace-school-questions-en.html",
     "ko": "/ko/long-stay/2026-10-10-korea-workplace-school-questions-ko.html",
     "vi": "/vi/long-stay/2026-10-10-korea-workplace-school-questions-vi.html",
-    "th": "/th/long-stay/2026-10-10-korea-workplace-school-questions-th.html"
+    "th": "/th/long-stay/2026-10-10-korea-workplace-school-questions-th.html",
+    "ja": "/ja/long-stay/2026-10-10-korea-workplace-school-questions-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-10-korea-workplace-school-questions-zh-tw.html"
   },
   "long-stay/2026-10-10-korea-busan-people-dialect-questions-en": {
     "en": "/long-stay/2026-10-10-korea-busan-people-dialect-questions-en.html",
     "ko": "/ko/long-stay/2026-10-10-korea-busan-people-dialect-questions-ko.html",
     "vi": "/vi/long-stay/2026-10-10-korea-busan-people-dialect-questions-vi.html",
-    "th": "/th/long-stay/2026-10-10-korea-busan-people-dialect-questions-th.html"
+    "th": "/th/long-stay/2026-10-10-korea-busan-people-dialect-questions-th.html",
+    "ja": "/ja/long-stay/2026-10-10-korea-busan-people-dialect-questions-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-10-korea-busan-people-dialect-questions-zh-tw.html"
   },
   "long-stay/2026-10-10-korea-trash-recycling-guide-en": {
     "en": "/long-stay/2026-10-10-korea-trash-recycling-guide-en.html",
     "ko": "/ko/long-stay/2026-10-10-korea-trash-recycling-guide-ko.html",
     "vi": "/vi/long-stay/2026-10-10-korea-trash-recycling-guide-vi.html",
-    "th": "/th/long-stay/2026-10-10-korea-trash-recycling-guide-th.html"
+    "th": "/th/long-stay/2026-10-10-korea-trash-recycling-guide-th.html",
+    "ja": "/ja/long-stay/2026-10-10-korea-trash-recycling-guide-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-10-10-korea-trash-recycling-guide-zh-tw.html"
   },
   "taste/2026-10-14-busan-restaurant-etiquette-questions-en": {
     "en": "/taste/2026-10-14-busan-restaurant-etiquette-questions-en.html",
@@ -731,7 +763,9 @@
     "en": "/long-stay/2026-11-26-korea-mobile-payments-foreigners-en.html",
     "ko": "/ko/long-stay/2026-11-26-korea-mobile-payments-foreigners-ko.html",
     "vi": "/vi/long-stay/2026-11-26-korea-mobile-payments-foreigners-vi.html",
-    "th": "/th/long-stay/2026-11-26-korea-mobile-payments-foreigners-th.html"
+    "th": "/th/long-stay/2026-11-26-korea-mobile-payments-foreigners-th.html",
+    "ja": "/ja/long-stay/2026-11-26-korea-mobile-payments-foreigners-ja.html",
+    "zh-tw": "/zh-tw/long-stay/2026-11-26-korea-mobile-payments-foreigners-zh-tw.html"
   },
   "getting-around/2026-11-27-busan-transit-without-cash-en": {
     "en": "/getting-around/2026-11-27-busan-transit-without-cash-en.html",
