@@ -1,5 +1,524 @@
 [
   {
+    "title": "外国人的釜山皮肤科指南：怎么选诊所、价格与英语咨询、已结束的退税",
+    "url": "2026-12-07-busan-skin-clinic-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/busan-skin-clinic-guide.jpg",
+    "label": "医疗 · 已发布",
+    "alt": "外国人的釜山皮肤科指南",
+    "badge": null,
+    "like_id": "getting-around/2026-12-07-busan-skin-clinic-guide-zh-cn.html",
+    "date": "2026-12-07",
+    "kw": "釜山 皮肤科 西面 海云台 Centum City 皮肤科专科医师 招牌 外国病患 登记 Medical Korea 英文咨询 翻译 Medical Call Center 1577-7129 1330 报价 加值税 美容疗程 退税 结束 整形外科 K-medi 医疗观光 skin clinic 西面皮肤科 海云台皮肤科 皮肤科专科医生 外国患者 增值税 医疗旅游",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "釜山公交车、地铁不用现金怎么坐：移动支付 App 扫 QR、海外信用卡、不收现金公交车",
+    "url": "2026-11-27-busan-transit-without-cash-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/busan-transit-without-cash.jpg",
+    "label": "交通付款 · 已发布",
+    "alt": "不用现金搭釜山公交车和地铁",
+    "badge": null,
+    "like_id": "getting-around/2026-11-27-busan-transit-without-cash-zh-cn.html",
+    "date": "2026-11-27",
+    "kw": "釜山公交车 釜山地铁 不收现金公交车 ZeroPay 支付宝 微信支付 海外信用卡 T-money 交通卡 QR 付款 Busan bus Busan subway without cash cashless bus ZeroPay QR payment Alipay Alipay+ WeChat Pay UnionPay MoMo Zalopay TrueMoney GCash Touch n Go foreign card Visa Mastercard ticket machine single journey ticket Busan Metro app 1-day pass 3-day pass Busan-Gimhae Light Rail Gimhae Airport Sasang Seomyeon Haeundae T-money transit card MobileTmoney Apple Pay transfer discount Seoul Jeju Climate Card",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "庆州自行车租赁：旅客可以在哪里租、价格与推荐路线",
+    "url": "2026-11-23-gyeongju-bike-rental-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/gyeongju-bike-rental.jpg",
+    "label": "租自行车 · 已发布",
+    "alt": "庆州自行车租车店与自行车路线",
+    "badge": null,
+    "like_id": "getting-around/2026-11-23-gyeongju-bike-rental-zh-cn.html",
+    "date": "2026-11-23",
+    "kw": "庆州 庆州自行车 自行车租借 Tasilla 庆州客运站 大陵苑 皇理团路 瞻星台 东宫与月池 电动观光车 Gyeongju bike rental bicycle rental cycling e-bike electric bike Tasilla public bike Gyeongju bus terminal express bus terminal Daereungwon Hwangnidan-gil Cheomseongdae Donggung Palace Wolji Pond Gyeongju National Museum Seongdong Market Gyochon Village Woljeonggyo Namcheon Oreung Poseokjeong Samneung Bukcheon Hyeongsan River Hwangseong Park Bunhwangsa Hwangnyongsa Bomun Lake Donggungwon electric cart scooter passport International Driving Permit",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "庆州巴士客运站前的自行车租借店",
+        "address": "2 Taejong-ro 685beon-gil, Gyeongju",
+        "lat": 35.838677,
+        "lng": 129.2035
+      },
+      {
+        "name": "大陵苑正门前的自行车租借店",
+        "address": "Around 8 Gyerim-ro, Gyeongju",
+        "lat": 35.8358426,
+        "lng": 129.215988
+      },
+      {
+        "name": "校村村（교촌마을）（沿着南川路线的起点）",
+        "address": "39-2 Gyochon-gil, Gyeongju",
+        "lat": 35.8298626,
+        "lng": 129.2150361
+      },
+      {
+        "name": "皇城公园（황성공원）（北川与兄山江路线的起点）",
+        "address": "Hwangseong-dong, Gyeongju",
+        "lat": 35.85844,
+        "lng": 129.21444
+      },
+      {
+        "name": "东宫园（동궁원）（普门湖一圈路线）",
+        "address": "74-14 Bomun-ro, Gyeongju",
+        "lat": 35.8497687,
+        "lng": 129.2627204
+      }
+    ]
+  },
+  {
+    "title": "庆州行李寄存：车站储物柜、客运站周边寄存处、行李送到住宿",
+    "url": "2026-11-22-gyeongju-luggage-storage-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/gyeongju-luggage-storage.jpg",
+    "label": "行李寄存 · 已发布",
+    "alt": "庆州的行李寄存处与行李配送",
+    "badge": null,
+    "like_id": "getting-around/2026-11-22-gyeongju-luggage-storage-zh-cn.html",
+    "date": "2026-11-22",
+    "kw": "庆州 庆州 行李寄放 庆州站 储物柜 ZimCarry 行李配送 庆州 客运站 皇理团路 釜山 庆州 KTX Gyeongju luggage storage left luggage baggage storage lockers coin lockers Gyeongju Station KTX Zimcarry luggage delivery hotel delivery Gyeongju bus terminal express bus terminal intercity bus Jimbottari Jimcare Hwangnidan-gil free lockers Hwangnam Market Ttubeogi Cafe 242 Gyeongju National Museum KTX Express send luggage to Busan Station Seoul Station day trip Busan",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "庆州站（경주역）储物柜和 ZimCarry 柜台",
+        "address": "80 Gyeongjuyeok-ro, Geoncheon-eup, Gyeongju",
+        "lat": 35.7986381,
+        "lng": 129.1389468
+      },
+      {
+        "name": "庆州高速巴士客运站（경주고속버스터미널）储物柜",
+        "address": "2 Taejong-ro 685beon-gil, Gyeongju",
+        "lat": 35.838677,
+        "lng": 129.2034999
+      },
+      {
+        "name": "Jimbottari（짐보따리）",
+        "address": "693 Taejong-ro, Gyeongju",
+        "lat": 35.8386894,
+        "lng": 129.2039251
+      },
+      {
+        "name": "Jimcare（짐케어）",
+        "address": "710 Taejong-ro, Gyeongju",
+        "lat": 35.8386422,
+        "lng": 129.2056474
+      },
+      {
+        "name": "皇理团路生活文化中心（황리단길 생활문화센터）免费储物柜",
+        "address": "1058-26 Poseok-ro, Gyeongju",
+        "lat": 35.8353419,
+        "lng": 129.2104467
+      },
+      {
+        "name": "皇南市场公营储物柜（황남시장 공영 물품보관함）",
+        "address": "10 Poseok-ro 1068beon-gil, Gyeongju",
+        "lat": 35.8354907,
+        "lng": 129.2102692
+      },
+      {
+        "name": "Ttubeogi 行李寄放处（뚜벅이 물품보관소）",
+        "address": "751 Taejong-ro, Gyeongju",
+        "lat": 35.8398334,
+        "lng": 129.2103503
+      },
+      {
+        "name": "Cafe 242（카페242）",
+        "address": "242 Geumseong-ro, Gyeongju",
+        "lat": 35.8392841,
+        "lng": 129.207358
+      },
+      {
+        "name": "国立庆州博物馆（국립경주박물관）",
+        "address": "186 Iljeong-ro, Gyeongju",
+        "lat": 35.8293965,
+        "lng": 129.2279056
+      }
+    ]
+  },
+  {
+    "title": "在釜山地铁、公交车、出租车上掉了东西？找回失物的方法与失物招领中心",
+    "url": "2026-11-20-busan-subway-lost-items-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/busan-subway-lost-items.jpg",
+    "label": "遗失物 · 已发布",
+    "alt": "釜山地铁、公交车、出租车遗失物招领",
+    "badge": null,
+    "like_id": "getting-around/2026-11-20-busan-subway-lost-items-zh-cn.html",
+    "date": "2026-11-20",
+    "kw": "釜山 釜山地铁 遗失物中心 失物招领 釜山站 西面 警察民愿24 出租车 公交车 Busan subway lost and found lost item lost property Busan Station lost and found left something on the train Seomyeon Station Busan Transportation Corporation Police Minwon24 LOST112 found items search Donghae Line KTX Busan Station bus taxi Busan-Gimhae Light Rail 1330 phone wallet bag",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "西面站遗失物中心（유실물센터）",
+        "address": "B730 Jungang-daero, Busanjin-gu, Busan (Seomyeon Station)",
+        "lat": 35.1569375,
+        "lng": 129.0591875
+      }
+    ]
+  },
+  {
+    "title": "在釜山半夜不舒服时：晚上营业的药店和有急诊室的医院",
+    "url": "2026-11-18-busan-late-night-pharmacy-er-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/busan-late-night-pharmacy-er-guide.jpg",
+    "label": "健康 · 已发布",
+    "alt": "釜山深夜药店和急诊室",
+    "badge": null,
+    "like_id": "getting-around/2026-11-18-busan-late-night-pharmacy-er-guide-zh-cn.html",
+    "date": "2026-11-18",
+    "kw": "釜山 药店 深夜药店 急诊室 医院 海云台 广安里 西面 南浦 札嘎其 Busan pharmacy late-night pharmacy public late-night pharmacy night pharmacy 24 hour pharmacy emergency room ER hospital sick at night Sunday pharmacy holiday Haeundae Gwangalli Seomyeon Nampo Jagalchi Centum City Kyungsung University tertiary hospital referral 119 1330 E-Gen 釜山药店",
+    "city": "busan",
+    "locations": [
+      {
+        "name": "Sejong 药店（세종약국）公共深夜药店",
+        "address": "151 Gwangnam-ro, Suyeong-gu, Busan",
+        "lat": 35.154888,
+        "lng": 129.117766
+      },
+      {
+        "name": "365 Hana 药店（365하나약국）LCT 大楼 2 楼",
+        "address": "30 Dalmaji-gil, Haeundae-gu, Busan",
+        "lat": 35.160738,
+        "lng": 129.167828
+      },
+      {
+        "name": "Centum Hongeun 药店（센텀홍은약국）公共深夜药店",
+        "address": "10 Centum 2-ro, Haeundae-gu, Busan",
+        "lat": 35.167812,
+        "lng": 129.131547
+      },
+      {
+        "name": "Sana 药店（사나약국）公共深夜药店",
+        "address": "701 Jungang-daero, Busanjin-gu, Busan",
+        "lat": 35.155462,
+        "lng": 129.058922
+      },
+      {
+        "name": "Daegyeong 药店（대경약국）公共深夜药店",
+        "address": "10 Jagalchi-ro, Seo-gu, Busan",
+        "lat": 35.096037,
+        "lng": 129.025391
+      },
+      {
+        "name": "Pomi 药店（포미약국）公共深夜药店",
+        "address": "15 Yongso-ro, Nam-gu, Busan",
+        "lat": 35.135937,
+        "lng": 129.100953
+      },
+      {
+        "name": "Marine 药店（마린약국）",
+        "address": "39 Gunam-ro, Haeundae-gu, Busan",
+        "lat": 35.160813,
+        "lng": 129.161516
+      },
+      {
+        "name": "Miyu 药店（미유약국）",
+        "address": "26 Gunam-ro, Haeundae-gu, Busan",
+        "lat": 35.161663,
+        "lng": 129.160203
+      },
+      {
+        "name": "西面 Jjang 药店（서면짱약국）",
+        "address": "694 Jungang-daero, Busanjin-gu, Busan",
+        "lat": 35.154837,
+        "lng": 129.059422
+      },
+      {
+        "name": "Medisquare 药店（메디스퀘어약국）",
+        "address": "25 BIFF Gwangjang-ro, Jung-gu, Busan",
+        "lat": 35.098962,
+        "lng": 129.028016
+      },
+      {
+        "name": "南浦 On 药店（남포온약국）",
+        "address": "66 Gwangbok-ro, Jung-gu, Busan",
+        "lat": 35.098863,
+        "lng": 129.032016
+      },
+      {
+        "name": "东亚大学医院（동아대학교병원）急诊室",
+        "address": "26 Daesingongwon-ro, Seo-gu, Busan",
+        "lat": 35.120288,
+        "lng": 129.017984
+      },
+      {
+        "name": "仁济大学釜山白医院（인제대학교 부산백병원）急诊室",
+        "address": "75 Bokji-ro, Busanjin-gu, Busan",
+        "lat": 35.146137,
+        "lng": 129.020859
+      },
+      {
+        "name": "仁济大学海云台白医院（인제대학교 해운대백병원）急诊室",
+        "address": "875 Haeun-daero, Haeundae-gu, Busan",
+        "lat": 35.173488,
+        "lng": 129.181984
+      },
+      {
+        "name": "釜山大学医院（부산대학교병원）急诊室",
+        "address": "179 Gudeok-ro, Seo-gu, Busan",
+        "lat": 35.100487,
+        "lng": 129.019047
+      },
+      {
+        "name": "高神大学福音医院（고신대학교복음병원）急诊室",
+        "address": "262 Gamcheon-ro, Seo-gu, Busan",
+        "lat": 35.080388,
+        "lng": 129.015922
+      }
+    ]
+  },
+  {
+    "title": "在庆州半夜不舒服时：晚上营业的药店和急诊室",
+    "url": "2026-11-18-gyeongju-late-night-pharmacy-er-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/gyeongju-late-night-pharmacy-er-guide.jpg",
+    "label": "健康 · 已发布",
+    "alt": "庆州晚上营业的药店和急诊室",
+    "badge": null,
+    "like_id": "getting-around/2026-11-18-gyeongju-late-night-pharmacy-er-guide-zh-cn.html",
+    "date": "2026-11-18",
+    "kw": "庆州 庆州旅游 庆州药店 深夜药店 公共深夜药店 急诊室 东国大学庆州医院 周日药店 Gyeongju pharmacy late-night pharmacy public late-night pharmacy night pharmacy Sunday pharmacy holiday emergency room ER hospital sick at night Dongguk University Gyeongju Hospital Keimyung Dongsan Bomun Bulguksa tertiary hospital Ulsan Daegu 119 1330 E-Gen Gyeongju trip",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "Neulbom 药店（늘봄약국）公共深夜药店",
+        "address": "139 Hwarang-ro, Gyeongju",
+        "lat": 35.844612,
+        "lng": 129.216047
+      },
+      {
+        "name": "Jungang 药店（중앙약국）公共深夜药店",
+        "address": "140-1 Hwarang-ro, Gyeongju",
+        "lat": 35.844262,
+        "lng": 129.216234
+      },
+      {
+        "name": "Hansol 药店（한솔약국）公共深夜药店",
+        "address": "32 Yongdam-ro, Gyeongju",
+        "lat": 35.861863,
+        "lng": 129.217766
+      },
+      {
+        "name": "Samgwang 药店（삼광약국）公共深夜药店",
+        "address": "13 Yangjeong-ro 251beon-gil, Gyeongju",
+        "lat": 35.855063,
+        "lng": 129.222797
+      },
+      {
+        "name": "庆州 Plaza 药店（경주프라자약국）公共深夜药店",
+        "address": "25 Hwangseong-ro, Gyeongju",
+        "lat": 35.865488,
+        "lng": 129.214141
+      },
+      {
+        "name": "Hubase Mom 药店（휴베이스맘약국）公共深夜药店",
+        "address": "36 Yonghwang-ro 11-gil, Gyeongju",
+        "lat": 35.885312,
+        "lng": 129.231297
+      },
+      {
+        "name": "东国大学庆州医院（동국대학교 경주병원）急诊室",
+        "address": "87 Dongdae-ro, Gyeongju",
+        "lat": 35.858212,
+        "lng": 129.196891
+      },
+      {
+        "name": "启明大学庆州东山医院（계명대학교 경주동산병원）急诊室",
+        "address": "65 Bonghwang-ro, Gyeongju",
+        "lat": 35.845512,
+        "lng": 129.209328
+      }
+    ]
+  },
+  {
+    "title": "釜山到庆州怎么去：火车、巴士，以及前往佛国寺、皇理团路的市区公交车",
+    "url": "2026-11-17-busan-to-gyeongju-transport-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/busan-to-gyeongju-transport-guide.jpg",
+    "label": "火车、公交车 · 已发布",
+    "alt": "从釜山到庆州的交通方式",
+    "badge": null,
+    "like_id": "getting-around/2026-11-17-busan-to-gyeongju-transport-guide-zh-cn.html",
+    "date": "2026-11-17",
+    "kw": "庆州 庆州交通 釜山到庆州 庆州站 新庆州站 佛国寺 石窟庵 皇理团路 庆州公交车 庆州一日游 Gyeongju busan to gyeongju how to get to gyeongju gyeongju station singyeongju station KTX KTX-Eum ITX-Maeum Bujeon Station Busan Station Haeundae intercity bus stop Nopo Busan Central Bus Terminal Seobu Sasang express bus intercity bus gyeongju bus terminal gyeongju bus city bus 10 11 12 700 Woljeong circular bus Bulguksa Seokguram Hwangnidan-gil Daereungwon Bomun Lake Resort Gimhae Airport day trip T-money",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "釜山站（부산역）",
+        "address": "206 Jungang-daero, Dong-gu, Busan",
+        "lat": 35.115225,
+        "lng": 129.042243
+      },
+      {
+        "name": "釜田站（부전역）",
+        "address": "181 Bujeon-ro, Busanjin-gu, Busan",
+        "lat": 35.1640413,
+        "lng": 129.0604598
+      },
+      {
+        "name": "海云台市外巴士站（해운대 시외버스정류소）",
+        "address": "Near Exit 2, Haeundae Station, Haeundae-gu, Busan",
+        "lat": 35.164737,
+        "lng": 129.160443
+      },
+      {
+        "name": "釜山综合巴士客运站（부산종합버스터미널、老圃）",
+        "address": "133 Nopo-dong, Geumjeong-gu, Busan",
+        "lat": 35.2847494,
+        "lng": 129.0953841
+      },
+      {
+        "name": "西部巴士客运站（서부버스터미널、沙上）",
+        "address": "201 Sasang-ro, Sasang-gu, Busan",
+        "lat": 35.16332,
+        "lng": 128.98232
+      },
+      {
+        "name": "庆州站（경주역、KTX）",
+        "address": "80 Singyeongjuyeok-ro, Geoncheon-eup, Gyeongju",
+        "lat": 35.7986381,
+        "lng": 129.1389468
+      },
+      {
+        "name": "庆州高速巴士客运站、庆州市外巴士客运站（경주고속버스터미널, 경주시외버스터미널）",
+        "address": "243-5 Jungbu-dong, Gyeongju",
+        "lat": 35.838677,
+        "lng": 129.2035
+      },
+      {
+        "name": "佛国寺（불국사）",
+        "address": "385 Bulguk-ro, Gyeongju",
+        "lat": 35.7898804,
+        "lng": 129.3318909
+      },
+      {
+        "name": "石窟庵（석굴암）",
+        "address": "238 Seokgul-ro, Gyeongju",
+        "lat": 35.7951981,
+        "lng": 129.3503599
+      }
+    ]
+  },
+  {
+    "title": "首尔到庆州：KTX 与高速巴士比较，还有途中服务区怎么玩",
+    "url": "2026-11-17-seoul-to-gyeongju-ktx-bus-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/seoul-to-gyeongju-ktx-bus-guide.jpg",
+    "label": "火车、公交车 · 已发布",
+    "alt": "首尔到庆州路线的插画地图",
+    "badge": null,
+    "like_id": "getting-around/2026-11-17-seoul-to-gyeongju-ktx-bus-guide-zh-cn.html",
+    "date": "2026-11-17",
+    "kw": "庆州 首尔 庆州 庆州交通 KTX 高速巴士 庆州站 休息站 香肠年糕串 核桃饼 庆州一日游 仁川机场 庆州 KTX-Eum 庆州旅游 Gyeongju seoul to gyeongju how to get to gyeongju gyeongju station KTX KTX-Eum SRT Seoul Station Suseo Station Cheongnyangni express bus Seoul Express Bus Terminal Gyeongbu Line premium deluxe bus rest stop rest area highway Nakdonggang hodu-gwaja walnut cakes sotteok-sotteok kiosk incheon airport bus incheon airport to gyeongju day trip Bulguksa Hwangnidan-gil Busan",
+    "city": "gyeongju",
+    "locations": [
+      {
+        "name": "首尔站（서울역）",
+        "address": "405 Hangang-daero, Yongsan-gu, Seoul",
+        "lat": 37.555946,
+        "lng": 126.972317
+      },
+      {
+        "name": "水西站（수서역）",
+        "address": "99 Bamgogae-ro, Gangnam-gu, Seoul",
+        "lat": 37.485544,
+        "lng": 127.10438
+      },
+      {
+        "name": "清凉里站（청량리역）",
+        "address": "214 Wangsan-ro, Dongdaemun-gu, Seoul",
+        "lat": 37.5804671,
+        "lng": 127.0462574
+      },
+      {
+        "name": "首尔高速巴士客运站 京釜线（서울고속버스터미널 경부선）",
+        "address": "194 Sinbanpo-ro, Seocho-gu, Seoul",
+        "lat": 37.506572,
+        "lng": 127.006848
+      },
+      {
+        "name": "洛东江义城休息站 往庆州方向（낙동강의성휴게소）",
+        "address": "757-67 Doan-ro, Danmil-myeon, Uiseong-gun",
+        "lat": 36.3457594,
+        "lng": 128.2959912
+      },
+      {
+        "name": "庆州站（경주역、KTX）",
+        "address": "80 Singyeongjuyeok-ro, Geoncheon-eup, Gyeongju",
+        "lat": 35.7986381,
+        "lng": 129.1389468
+      },
+      {
+        "name": "庆州高速巴士客运站、庆州市外巴士客运站（경주고속버스터미널, 경주시외버스터미널）",
+        "address": "243-5 Jungbu-dong, Gyeongju",
+        "lat": 35.838677,
+        "lng": 129.2035
+      }
+    ]
+  },
+  {
+    "title": "首尔到釜山 KTX 订票教程：外国旅客用 Korail 官网、海外信用卡购票",
+    "url": "2026-10-22-korea-ktx-booking-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/korea-ktx-booking-guide.jpg",
+    "label": "火车 · 已发布",
+    "alt": "在春天风景中沿着铁轨行驶的 KTX 列车",
+    "badge": null,
+    "like_id": "getting-around/2026-10-22-korea-ktx-booking-guide-zh-cn.html",
+    "date": "2026-10-22",
+    "kw": "KTX Korail Korail+ Korail Pass 首尔站 水西站 釜山站 火车订票 海外信用卡 SRT KTX Korail Korail+ Korail Pass Seoul Station Suseo Station Busan Station Bujeon Gupo train booking overseas card SRT standing ticket refund high-speed train Seoul Busan",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "外国人也能用的韩国外卖 App：Baemin、Shuttle、Yogiyo 亲自实测",
+    "url": "2026-09-26-korea-delivery-apps-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/korea-delivery-apps-guide.jpg",
+    "label": "外卖 · 已发布",
+    "alt": "外国人也能用的韩国外卖 App：Baemin、Shuttle、Yogiyo 亲自实测",
+    "badge": null,
+    "like_id": "getting-around/2026-09-26-korea-delivery-apps-guide-zh-cn.html",
+    "date": "2026-09-26",
+    "kw": "SIM 卡和 eSIM 信用卡付款 delivery app baemin coupang eats yogiyo shuttle foreigner korea korea food delivery signup foreign card",
+    "city": "korea",
+    "locations": []
+  },
+  {
+    "title": "在韩国生病了怎么办？便利店、药店、医院指南",
+    "url": "2026-09-25-korea-pharmacy-hospital-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/korea-pharmacy-hospital-guide.jpg",
+    "label": "健康 · 已发布",
+    "alt": "在韩国生病了怎么办？便利店、药店、医院指南",
+    "badge": null,
+    "like_id": "getting-around/2026-09-25-korea-pharmacy-hospital-guide-zh-cn.html",
+    "date": "2026-09-25",
+    "kw": "药店 地铁 付款 pharmacy hospital clinic medicine sick emergency korea busan convenience store otc drug referral tertiary hospital department late-night pharmacy emergency room",
+    "city": "korea",
+    "locations": []
+  },
+  {
+    "title": "在韩国为什么刷不了卡？海外信用卡付款实用指南",
+    "url": "2026-09-24-korea-card-payment-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/korea-card-payment-guide.jpg",
+    "label": "付款 · 已发布",
+    "alt": "在韩国为什么刷不了卡？海外信用卡付款实用指南",
+    "badge": null,
+    "like_id": "getting-around/2026-09-24-korea-card-payment-guide-zh-cn.html",
+    "date": "2026-09-24",
+    "kw": "地铁 公交车 机场 card payment korea contactless tap nfc credit card foreign card decline apple pay google pay visa mastercard t-money cash",
+    "city": "korea",
+    "locations": []
+  },
+  {
+    "title": "釜山行李寄存：地铁储物柜大多就能搞定",
+    "url": "2026-09-24-busan-luggage-storage-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/busan-luggage-storage.jpg",
+    "label": "行李寄存 · 已发布",
+    "alt": "釜山行李寄存：地铁储物柜大多就能搞定",
+    "badge": null,
+    "like_id": "getting-around/2026-09-24-busan-luggage-storage-zh-cn.html",
+    "date": "2026-09-24",
+    "kw": "机场 地铁 海云台 luggage storage busan coin locker large suitcase zimcarry delivery gwangalli tourist center free",
+    "city": "busan",
+    "locations": []
+  },
+  {
     "title": "在釜山购物退税全攻略",
     "url": "2026-09-23-busan-tax-refund-zh-cn.html",
     "thumb": "assets/thumbs/getting-around/busan-tax-refund.jpg",
@@ -9,6 +528,19 @@
     "like_id": "getting-around/2026-09-23-busan-tax-refund-zh-cn.html",
     "date": "2026-09-23",
     "kw": "机场 换钱 购物 tax refund tax free duty free VAT shopping busan gimhae airport lotte shinsegae olive young emart daiso department store customs",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "在釜山换钱：ATM 还是换钱所更划算？",
+    "url": "2026-09-17-currency-exchange-atm-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/currency-exchange-atm-guide.jpg",
+    "label": "换汇 · 已发布",
+    "alt": "美元和欧元纸钞混在一起的照片",
+    "badge": null,
+    "like_id": "getting-around/2026-09-17-currency-exchange-atm-guide-zh-cn.html",
+    "date": "2026-09-17",
+    "kw": "换钱 换汇所 ATM 海外信用卡 提款 预借现金 Cash Advance 旅游卡 Wise 韩亚银行 友利银行 新韩银行 国民银行 Naver 地图 釜山 韩元 exchange",
     "city": "busan",
     "locations": []
   },
@@ -26,6 +558,32 @@
     "locations": []
   },
   {
+    "title": "韩国公交车怎么坐：从前门后门到马路中间的车站",
+    "url": "2026-09-13-bus-riding-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/bus-riding-guide.jpg",
+    "label": "公交车 · 已发布",
+    "alt": "韩国公交车怎么搭：从前门后门到马路中间的站牌",
+    "badge": null,
+    "like_id": "getting-around/2026-09-13-bus-riding-guide-zh-cn.html",
+    "date": "2026-09-13",
+    "kw": "T-money 地图 App 出租车 bus stop center lane right-hand traffic front door back door arrival board destination route naver map busan korea",
+    "city": "busan",
+    "locations": []
+  },
+  {
+    "title": "釜山坐出租车，这样最轻松",
+    "url": "2026-09-12-taxi-guide-zh-cn.html",
+    "thumb": "assets/thumbs/getting-around/taxi-guide.jpg",
+    "label": "出租车 · 已发布",
+    "alt": "出租车 App、付款和车资的图标插图",
+    "badge": null,
+    "like_id": "getting-around/2026-09-12-taxi-guide-zh-cn.html",
+    "date": "2026-09-12",
+    "kw": "出租车 k.ride Kakao T Uber 车资 夜间加成 付款 信用卡 现金 绕路 釜山 taxi",
+    "city": "busan",
+    "locations": []
+  },
+  {
     "title": "坐釜山地铁不迷路的方法",
     "url": "2026-09-11-subway-navigation-guide-zh-cn.html",
     "thumb": "assets/thumbs/getting-around/subway-navigation-guide.jpg",
@@ -34,7 +592,7 @@
     "badge": null,
     "like_id": "getting-around/2026-09-11-subway-navigation-guide-zh-cn.html",
     "date": "2026-09-11",
-    "kw": "釜山 地铁 方向 转乘 出口 西面 站台 标示 路线图 厕所 电梯 转乘优惠 Kakao Metro subway 换乘 检票口",
+    "kw": "釜山 地铁 方向 换乘 出口 西面 站台 标示 路线图 厕所 电梯 换乘优惠 Kakao Metro subway 换乘 检票口 西面站",
     "city": "busan",
     "locations": []
   },
@@ -73,7 +631,7 @@
     "badge": null,
     "like_id": "getting-around/2026-09-02-tmoney-explained-zh-cn.html",
     "date": "2026-09-02",
-    "kw": "T-money 交通卡 充值 退款 转乘优惠 换乘 换乘优惠 便利店 地铁 公交车 釜山 tmoney",
+    "kw": "T-money 交通卡 充值 退款 换乘优惠 换乘 换乘优惠 便利店 地铁 公交车 釜山 tmoney",
     "city": "busan",
     "locations": []
   }
