@@ -11,7 +11,7 @@
    "ko": "갈비찜",
    "vi": "Galbi-jjim",
    "th": "คัลบีจิม"
-  }
+  , "ja": "カルビチム", "zh-tw": "燉排骨", "zh-cn": "炖排骨"}
  },
  {
   "slug": "gj-deunggalbi-jjim",
@@ -25,7 +25,7 @@
    "ko": "등갈비찜",
    "vi": "Deunggalbi-jjim",
    "th": "ทึงคัลบีจิม"
-  }
+  , "ja": "トゥンカルビチム", "zh-tw": "燉豬背肋排", "zh-cn": "炖猪背肋排"}
  },
  {
   "slug": "gj-hanwoo-gui",
@@ -39,7 +39,7 @@
    "ko": "한우 구이",
    "vi": "Bò hanwoo nướng",
    "th": "เนื้อฮันอูย่าง"
-  }
+  , "ja": "韓牛焼肉", "zh-tw": "烤韓牛", "zh-cn": "烤韩牛"}
  },
  {
   "slug": "gj-samgyeopsal",
@@ -53,7 +53,7 @@
    "ko": "삼겹살",
    "vi": "Samgyeopsal",
    "th": "ซัมกยอบซัล"
-  }
+  , "ja": "サムギョプサル", "zh-tw": "五花肉", "zh-cn": "五花肉"}
  },
  {
   "slug": "gj-seokswe-bulgogi",
@@ -67,7 +67,7 @@
    "ko": "석쇠불고기",
    "vi": "Seoksoe bulgogi",
    "th": "ซ็อกเซพุลโกกี"
-  },
+  , "ja": "網焼きプルコギ", "zh-tw": "鐵網烤肉", "zh-cn": "铁网烤肉"},
   "crop": 0.1
  },
  {
@@ -82,7 +82,7 @@
    "ko": "쌈밥",
    "vi": "Ssambap",
    "th": "ซัมบับ"
-  }
+  , "ja": "サムパプ", "zh-tw": "包飯", "zh-cn": "包饭"}
  },
  {
   "slug": "gj-sundubu-jjigae",
@@ -96,7 +96,7 @@
    "ko": "순두부찌개",
    "vi": "Sundubu-jjigae",
    "th": "ซุนดูบูจีแก"
-  }
+  , "ja": "スンドゥブチゲ", "zh-tw": "嫩豆腐鍋", "zh-cn": "嫩豆腐锅"}
  },
  {
   "slug": "gj-kongguk",
@@ -110,7 +110,7 @@
    "ko": "콩국",
    "vi": "Kongguk",
    "th": "คงกุก"
-  }
+  , "ja": "コングク", "zh-tw": "韓式熱豆漿", "zh-cn": "韩式热豆浆"}
  },
  {
   "slug": "gj-kkomak-bibimbap",
@@ -124,7 +124,7 @@
    "ko": "꼬막비빔밥",
    "vi": "Bibimbap sò huyết",
    "th": "บิบิมบับหอยแครง"
-  }
+  , "ja": "コマクビビンバ", "zh-tw": "血蚶拌飯", "zh-cn": "血蚶拌饭"}
  },
  {
   "slug": "gj-yukhoe-bibimbap",
@@ -138,7 +138,7 @@
    "ko": "육회비빔밥",
    "vi": "Bibimbap yukhoe",
    "th": "ยุกฮเวบิบิมบับ"
-  }
+  , "ja": "ユッケビビンバ", "zh-tw": "生牛肉拌飯", "zh-cn": "生牛肉拌饭"}
  },
  {
   "slug": "gj-sonmari-gogi",
@@ -152,7 +152,7 @@
    "ko": "손말이고기",
    "vi": "Thịt bò cuộn tay",
    "th": "เนื้อม้วนมือ"
-  }
+  , "ja": "ソンマリコギ", "zh-tw": "手捲牛肉", "zh-cn": "手卷牛肉"}
  },
  {
   "slug": "gj-tteokgalbi",
@@ -166,7 +166,7 @@
    "ko": "떡갈비",
    "vi": "Tteokgalbi",
    "th": "ต็อกกัลบี"
-  }
+  , "ja": "トッカルビ", "zh-tw": "韓式排骨肉餅", "zh-cn": "韩式排骨肉饼"}
  },
  {
   "slug": "gj-gyori-gimbap",
@@ -180,7 +180,7 @@
    "ko": "교리김밥",
    "vi": "Gimbap Gyori",
    "th": "คิมบับคโยรี"
-  },
+  , "ja": "キョリキムパプ", "zh-tw": "Gyori 飯捲", "zh-cn": "Gyori 饭卷"},
   "crop": 0.95
  },
  {
@@ -195,7 +195,7 @@
    "ko": "우엉김밥",
    "vi": "Gimbap ngưu bàng",
    "th": "คิมบับโกโบ"
-  }
+  , "ja": "ゴボウキムパプ", "zh-tw": "牛蒡飯捲", "zh-cn": "牛蒡饭卷"}
  },
  {
   "slug": "banana-milk",
@@ -209,7 +209,7 @@
    "ko": "바나나맛우유",
    "vi": "Sữa chuối",
    "th": "นมกล้วย"
-  }
+  , "ja": "バナナ牛乳", "zh-tw": "香蕉牛奶", "zh-cn": "香蕉牛奶"}
  },
  {
   "slug": "greek-yogurt",
@@ -223,7 +223,7 @@
    "ko": "그릭요거트",
    "vi": "Sữa chua Hy Lạp",
    "th": "กรีกโยเกิร์ต"
-  }
+  , "ja": "ギリシャヨーグルト", "zh-tw": "希臘優格", "zh-cn": "希腊酸奶"}
  },
  {
   "slug": "gamdongran",
@@ -237,7 +237,7 @@
    "ko": "감동란",
    "vi": "Trứng Gamdongran",
    "th": "ไข่คัมดงรัน"
-  }
+  , "ja": "カムドンラン", "zh-tw": "感動蛋", "zh-cn": "感动蛋"}
  },
  {
   "slug": "samgak-gimbap",
@@ -251,7 +251,7 @@
    "ko": "삼각김밥",
    "vi": "Gimbap tam giác",
    "th": "คิมบับสามเหลี่ยม"
-  }
+  , "ja": "三角キンパ", "zh-tw": "三角飯糰", "zh-cn": "三角饭团"}
  },
  {
   "slug": "roasted-sweet-potato",
@@ -265,7 +265,7 @@
    "ko": "군고구마",
    "vi": "Khoai lang nướng",
    "th": "มันหวานเผา"
-  }
+  , "ja": "焼き芋", "zh-tw": "烤地瓜", "zh-cn": "烤红薯"}
  },
  {
   "slug": "convenience-store-cold-ramen",
@@ -279,7 +279,7 @@
    "ko": "편의점 냉라면",
    "vi": "Mì lạnh cửa hàng tiện lợi",
    "th": "รามยอนเย็นร้านสะดวกซื้อ"
-  }
+  , "ja": "コンビニの冷やしラーメン", "zh-tw": "便利商店冷泡麵", "zh-cn": "便利店冷方便面"}
  },
  {
   "slug": "haemul-ramyeon",
@@ -293,7 +293,7 @@
    "ko": "해물라면",
    "vi": "Mì hải sản (haemul-ramyeon)",
    "th": "รามยอนทะเล"
-  }
+  , "ja": "海鮮ラーメン", "zh-tw": "海鮮泡麵", "zh-cn": "海鲜方便面"}
  },
  {
   "slug": "convenience-store-ramyeon",
@@ -307,7 +307,7 @@
    "ko": "편의점 라면",
    "vi": "Mì nấu ở cửa hàng tiện lợi",
    "th": "รามยอนร้านสะดวกซื้อ"
-  }
+  , "ja": "コンビニのラーメン", "zh-tw": "便利商店泡麵", "zh-cn": "便利店方便面"}
  },
  {
   "slug": "convenience-store-gimbap",
@@ -321,7 +321,7 @@
    "ko": "편의점 김밥",
    "vi": "Gimbap cửa hàng tiện lợi",
    "th": "คิมบับร้านสะดวกซื้อ"
-  }
+  , "ja": "コンビニのキンパ", "zh-tw": "便利商店飯捲", "zh-cn": "便利店紫菜包饭"}
  },
  {
   "slug": "dongnae-pajeon",
@@ -400,7 +400,7 @@
    "ko": "해녀촌 해산물",
    "vi": "Hải sản sống của haenyeo",
    "th": "อาหารทะเลสดของแฮนยอ"
-  }
+  , "ja": "海女村の海鮮", "zh-tw": "海女村海鮮", "zh-cn": "海女村海鲜"}
  },
  {
   "slug": "ganjang-gejang",
@@ -414,7 +414,7 @@
    "ko": "간장게장",
    "vi": "Ganjang-gejang",
    "th": "กันจังเกจัง"
-  }
+  , "ja": "カンジャンケジャン", "zh-tw": "醬油醃蟹", "zh-cn": "酱油腌蟹"}
  },
  {
   "slug": "yangnyeom-gejang",
@@ -428,7 +428,7 @@
    "ko": "양념게장",
    "vi": "Yangnyeom-gejang",
    "th": "ยังนยอมเกจัง"
-  }
+  , "ja": "ヤンニョムケジャン", "zh-tw": "辣醬醃蟹", "zh-cn": "辣酱腌蟹"}
  },
  {
   "slug": "kkotgetang",
@@ -442,7 +442,7 @@
    "ko": "꽃게탕",
    "vi": "Kkotgetang",
    "th": "กกเกทัง"
-  }
+  , "ja": "コッケタン", "zh-tw": "梭子蟹湯", "zh-cn": "梭子蟹汤"}
  },
  {
   "slug": "nakji-bokkeum",
@@ -456,7 +456,7 @@
    "ko": "낙지볶음",
    "vi": "Nakji-bokkeum",
    "th": "นักจีโบกกึม"
-  }
+  , "ja": "ナクチポックム", "zh-tw": "辣炒長腕章魚", "zh-cn": "辣炒长腕章鱼"}
  },
  {
   "slug": "yeonpotang",
@@ -470,7 +470,7 @@
    "ko": "연포탕",
    "vi": "Yeonpotang",
    "th": "ยอนโพทัง"
-  }
+  , "ja": "ヨンポタン", "zh-tw": "長腕章魚清湯", "zh-cn": "长腕章鱼清汤"}
  },
  {
   "slug": "nakji-horonggui",
@@ -484,7 +484,7 @@
    "ko": "낙지호롱구이",
    "vi": "Nakji-horonggui",
    "th": "นักจีโฮรงกูอี"
-  }
+  , "ja": "ナクチホロングイ", "zh-tw": "串烤長腕章魚", "zh-cn": "串烤长腕章鱼"}
  },
  {
   "slug": "jjukkumi",
@@ -498,7 +498,7 @@
    "ko": "주꾸미볶음",
    "vi": "Jjukkumi-bokkeum",
    "th": "จูกกูมีโบกกึม"
-  }
+  , "ja": "チュクミポックム", "zh-tw": "辣炒短爪章魚", "zh-cn": "辣炒短爪章鱼"}
  },
  {
   "slug": "sannakji",
@@ -512,7 +512,7 @@
    "ko": "산낙지",
    "vi": "Sannakji",
    "th": "ซันนักจี"
-  }
+  , "ja": "サンナクチ", "zh-tw": "活章魚", "zh-cn": "活章鱼"}
  },
  {
   "slug": "haemultang",
@@ -526,7 +526,7 @@
    "ko": "해물탕",
    "vi": "Haemultang",
    "th": "แฮมุลทัง"
-  }
+  , "ja": "ヘムルタン", "zh-tw": "海鮮湯", "zh-cn": "海鲜汤"}
  },
  {
   "slug": "jaecheopguk",
@@ -540,7 +540,7 @@
    "ko": "재첩국",
    "vi": "Jaecheopguk",
    "th": "แจชอบกุก"
-  }
+  , "ja": "チェチョプクッ", "zh-tw": "蜆湯", "zh-cn": "蚬汤"}
  },
  {
   "slug": "gomjangeo",
@@ -554,7 +554,7 @@
    "ko": "곰장어",
    "vi": "Gomjangeo, cá mút đá",
    "th": "โกมจังออ"
-  }
+  , "ja": "コムジャンオ", "zh-tw": "盲鰻", "zh-cn": "盲鳗"}
  },
  {
   "slug": "jipbul-gomjangeo",
@@ -568,7 +568,7 @@
    "ko": "짚불곰장어",
    "vi": "Gomjangeo nướng rơm",
    "th": "ชิบบุลโกมจังออ"
-  }
+  , "ja": "わら焼きコムジャンオ", "zh-tw": "稻草烤盲鰻", "zh-cn": "稻草烤盲鳗"}
  },
  {
   "slug": "conger-eel",
@@ -582,7 +582,7 @@
    "ko": "붕장어",
    "vi": "Bungjangeo, lươn biển",
    "th": "ปุงจังออ"
-  }
+  , "ja": "プンジャンオ（アナゴ）", "zh-tw": "星鰻", "zh-cn": "星鳗"}
  },
  {
   "slug": "freshwater-eel",
@@ -596,7 +596,7 @@
    "ko": "민물장어",
    "vi": "Lươn nước ngọt",
    "th": "มินมุลจังออ"
-  }
+  , "ja": "淡水ウナギ", "zh-tw": "淡水鰻", "zh-cn": "淡水鳗"}
  },
  {
   "slug": "bokguk",
@@ -610,7 +610,7 @@
    "ko": "복국",
    "vi": "Bokguk, canh cá nóc",
    "th": "พกกุก ซุปปลาปักเป้า"
-  }
+  , "ja": "ポックク", "zh-tw": "河豚湯", "zh-cn": "河豚汤"}
  },
  {
   "slug": "agujjim",
@@ -624,7 +624,7 @@
    "ko": "아구찜",
    "vi": "Agujjim, cá monkfish om cay",
    "th": "อากูจิม"
-  }
+  , "ja": "アグチム", "zh-tw": "辣燉鮟鱇魚", "zh-cn": "辣炖安康鱼"}
  },
  {
   "slug": "dwaeji-gukbap",
@@ -655,7 +655,7 @@
    "ko": "냉채족발",
    "vi": "Naengchae jokbal",
    "th": "เนงแชชกบัล"
-  }
+  , "ja": "ネンチェチョッパル", "zh-tw": "涼拌豬腳", "zh-cn": "凉拌猪脚"}
  },
  {
   "slug": "samgyeopsal",
@@ -669,7 +669,7 @@
    "ko": "삼겹살",
    "vi": "Samgyeopsal",
    "th": "ซัมกยอบซัล"
-  }
+  , "ja": "サムギョプサル", "zh-tw": "五花肉", "zh-cn": "五花肉"}
  },
  {
   "slug": "moksal",
@@ -683,7 +683,7 @@
    "ko": "목살, 껍데기, 항정살",
    "vi": "Moksal và các phần khác",
    "th": "โมกซัลและส่วนอื่น"
-  }
+  , "ja": "モクサルなどの部位", "zh-tw": "梅花肉等部位", "zh-cn": "梅花肉等部位"}
  },
  {
   "slug": "dwaeji-galbi",
@@ -697,7 +697,7 @@
    "ko": "돼지갈비",
    "vi": "Dwaeji-galbi",
    "th": "ทเวจีคัลบี"
-  }
+  , "ja": "豚カルビ", "zh-tw": "豬排骨", "zh-cn": "猪排骨"}
  },
  {
   "slug": "deung-galbi",
@@ -711,7 +711,7 @@
    "ko": "등갈비",
    "vi": "Deung-galbi",
    "th": "ทึงคัลบี"
-  }
+  , "ja": "トゥンカルビ", "zh-tw": "豬背肋排", "zh-cn": "猪背肋排"}
  },
  {
   "slug": "gamjatang",
@@ -725,7 +725,7 @@
    "ko": "감자탕",
    "vi": "Gamjatang",
    "th": "คัมจาทัง"
-  }
+  , "ja": "カムジャタン", "zh-tw": "馬鈴薯排骨湯", "zh-cn": "土豆排骨汤"}
  },
  {
   "slug": "ppyeo-haejangguk",
@@ -739,7 +739,7 @@
    "ko": "뼈해장국",
    "vi": "Ppyeo-haejangguk",
    "th": "ปยอแฮจังกุก"
-  }
+  , "ja": "ピョヘジャンクッ", "zh-tw": "豬骨解酒湯", "zh-cn": "猪骨解酒汤"}
  },
  {
   "slug": "jeyuk-bokkeum",
@@ -753,7 +753,7 @@
    "ko": "제육볶음",
    "vi": "Jeyuk-bokkeum",
    "th": "เจยุกบกกึม"
-  }
+  , "ja": "チェユクポックム", "zh-tw": "辣炒豬肉", "zh-cn": "辣炒猪肉"}
  },
  {
   "slug": "dwaeji-bulbaek",
@@ -767,7 +767,7 @@
    "ko": "돼지불백",
    "vi": "Dwaeji-bulbaek",
    "th": "ทเวจีบุลแบก"
-  }
+  , "ja": "テジプルベク", "zh-tw": "豬肉烤肉套餐", "zh-cn": "猪肉烤肉套餐"}
  },
  {
   "slug": "kimchi-jjigae",
@@ -781,7 +781,7 @@
    "ko": "돼지고기 김치찌개",
    "vi": "Kimchi-jjigae thịt heo",
    "th": "คิมจีจจีเกหมู"
-  }
+  , "ja": "豚肉のキムチチゲ", "zh-tw": "豬肉泡菜鍋", "zh-cn": "猪肉泡菜锅"}
  },
  {
   "slug": "kimchi-jjim",
@@ -795,7 +795,7 @@
    "ko": "김치찜",
    "vi": "Kimchi-jjim",
    "th": "คิมจีจจิม"
-  }
+  , "ja": "キムチチム", "zh-tw": "燉泡菜", "zh-cn": "炖泡菜"}
  },
  {
   "slug": "fried-chicken",
@@ -809,7 +809,7 @@
    "ko": "후라이드 치킨, 통닭",
    "vi": "Gà rán, tongdak",
    "th": "ไก่ทอด ทงตั๊ก"
-  }
+  , "ja": "フライドチキン、トンダク", "zh-tw": "炸雞、炸全雞", "zh-cn": "炸鸡、炸全鸡"}
  },
  {
   "slug": "dakgalbi",
@@ -823,7 +823,7 @@
    "ko": "닭갈비",
    "vi": "Dakgalbi",
    "th": "ตั๊กคัลบี"
-  }
+  , "ja": "タッカルビ", "zh-tw": "辣炒雞排", "zh-cn": "辣炒鸡排"}
  },
  {
   "slug": "dakbal",
@@ -837,7 +837,7 @@
    "ko": "닭발",
    "vi": "Dakbal",
    "th": "ตั๊กบัล"
-  }
+  , "ja": "タッパル", "zh-tw": "雞腳", "zh-cn": "鸡脚"}
  },
  {
   "slug": "dakbokkeumtang",
@@ -851,7 +851,7 @@
    "ko": "닭볶음탕",
    "vi": "Dakbokkeumtang",
    "th": "ตั๊กบกกึมทัง"
-  }
+  , "ja": "タッポックムタン", "zh-tw": "辣燉雞", "zh-cn": "辣炖鸡"}
  },
  {
   "slug": "samgyetang",
@@ -865,7 +865,7 @@
    "ko": "삼계탕",
    "vi": "Samgyetang",
    "th": "ซัมเกทัง"
-  }
+  , "ja": "サムゲタン", "zh-tw": "人蔘雞湯", "zh-cn": "人参鸡汤"}
  },
  {
   "slug": "dakgomtang",
@@ -879,7 +879,7 @@
    "ko": "닭곰탕",
    "vi": "Dakgomtang",
    "th": "ตั๊กคมทัง"
-  }
+  , "ja": "タッコムタン", "zh-tw": "雞湯飯", "zh-cn": "鸡汤饭"}
  },
  {
   "slug": "dakhanmari",
@@ -893,7 +893,7 @@
    "ko": "닭한마리",
    "vi": "Dakhanmari",
    "th": "ตั๊กฮันมารี"
-  }
+  , "ja": "タッカンマリ", "zh-tw": "一隻雞火鍋", "zh-cn": "一只鸡火锅"}
  },
  {
   "slug": "milmyeon",
