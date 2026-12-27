@@ -8,7 +8,8 @@ BASE = "https://k-rambles.com"
 SECTIONS = [("trip-planner", "Trip planning"), ("getting-around", "Getting around Busan"),
             ("taste", "Food"), ("long-stay", "Long-stay living")]
 LANGS = [("en", "English", ""), ("ko", "Korean (한국어)", "ko/"), ("vi", "Vietnamese (Tiếng Việt)", "vi/"), ("th", "Thai (ภาษาไทย)", "th/"),
-         ("ja", "Japanese (日本語)", "ja/"), ("zh-tw", "Traditional Chinese (繁體中文)", "zh-tw/")]
+         ("ja", "Japanese (日本語)", "ja/"), ("zh-tw", "Traditional Chinese (繁體中文)", "zh-tw/"),
+         ("zh-cn", "Simplified Chinese (简体中文)", "zh-cn/")]
 # 아직 페이지가 없는 언어는 건너뜀(일본어, 번체는 글을 차례로 옮기는 중)
 LANGS = [l for l in LANGS if l[2] == "" or os.path.exists(os.path.join(ROOT, l[2], "index.html"))]
 
@@ -16,7 +17,7 @@ def clean(s): return re.sub(r"\s+", " ", s or "").strip()
 
 out = ["""# K-Rambles
 
-> Busan travel and long-stay information for visitors and foreign residents, checked against official sources (operator websites and official blogs, app-store listings tested by the author, Naver Map and Google Maps for transport, Busan local-government sites). Written by a Korean who has lived in Busan for decades. Available in English, Korean, Vietnamese and Thai, with a growing set of articles in Japanese and Traditional Chinese (Taiwan). Each article shows its date; fares, schedules and opening details can change.
+> Busan travel and long-stay information for visitors and foreign residents, checked against official sources (operator websites and official blogs, app-store listings tested by the author, Naver Map and Google Maps for transport, Busan local-government sites). Written by a Korean who has lived in Busan for decades. Available in English, Korean, Vietnamese and Thai, with a growing set of articles in Japanese and Traditional Chinese (Taiwan), and a first set in Simplified Chinese. Each article shows its date; fares, schedules and opening details can change.
 
 - About and method: %s/about.html
 - Sitemap: %s/sitemap.xml

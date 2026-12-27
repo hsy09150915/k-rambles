@@ -22,6 +22,7 @@ LIKE = {
     "th": ("บันทึกบทความนี้", "บันทึกไว้ในอุปกรณ์นี้เท่านั้น — หากเปลี่ยนโทรศัพท์หรือเบราว์เซอร์ ข้อมูลจะหายไป นอกจากนี้ยังช่วยให้เรารู้ว่าบทความไหนได้รับความนิยม"),
     "ja": ("この記事を保存", "この端末にだけ保存されます。スマホやブラウザを変えると消えます。人気の記事を知る手がかりにもなります。"),
     "zh-tw": ("收藏這篇文章", "只會存在這台裝置上，換手機或瀏覽器就會消失。也能幫我們了解哪些文章比較受歡迎。"),
+    "zh-cn": ("收藏这篇文章", "只会保存在这台设备上，换手机或浏览器就会消失。也能帮我们了解哪些文章比较受欢迎。"),
     "en": ("Save this piece", "Saved on this device only — switch phones or browsers and it’s gone. Also helps us see what’s popular."),
 }
 
@@ -33,11 +34,12 @@ def esc(s):
 def lang_of(text, rel):
     m = re.search(r'<html\b[^>]*\blang="([^"]+)"', text, re.I)
     l = (m.group(1) if m else "").lower()
+    if l.startswith(("zh-hans", "zh-cn", "zh-sg")): return "zh-cn"
     if l.startswith("zh"): return "zh-tw"
     for k in ("ko", "vi", "th", "ja", "en"):
         if l.startswith(k): return k
     first = rel.split("/")[0]
-    return first if first in ("ko", "vi", "th", "ja", "zh-tw") else "en"
+    return first if first in ("ko", "vi", "th", "ja", "zh-tw", "zh-cn") else "en"
 
 def tile(item, asset_base, lang, article_base=""):
     label, title = LIKE[lang]
@@ -59,6 +61,7 @@ DISH_TXT = {
     "vi": ("Chọn theo món", "Bấm vào ảnh để đến đúng phần nói về món đó trong bài.", ["Tất cả", "Hải sản", "Thịt", "Khác"], "Các món trong mục này", "Lọc theo loại", "Cuộn sang trái", "Cuộn sang phải"),
     "ja": ("料理から選ぶ", "写真を押すと、その料理を紹介している記事の該当部分に移動します。", ["すべて", "海鮮", "肉料理", "その他"], "このボードで紹介している料理", "種類で絞り込む", "左へスクロール", "右へスクロール"),
     "zh-tw": ("依料理挑選", "點照片就會跳到介紹這道料理的文章段落。", ["全部", "海鮮", "肉類", "其他"], "這個分類介紹的料理", "依類型篩選", "向左捲動", "向右捲動"),
+    "zh-cn": ("按菜品挑选", "点击照片，即可跳转到文章中介绍这道菜的段落。", ["全部", "海鲜", "肉类", "其他"], "这个分类介绍的菜品", "按类型筛选", "向左滚动", "向右滚动"),
     "th": ("เลือกตามเมนู", "แตะรูปเพื่อไปยังส่วนของเมนูนั้นในบทความ", ["ทั้งหมด", "อาหารทะเล", "เนื้อสัตว์", "อื่น ๆ"], "เมนูที่มีในบอร์ดนี้", "กรองตามประเภท", "เลื่อนไปทางซ้าย", "เลื่อนไปทางขวา"),
 }
 CATS = ["all", "seafood", "meat", "other"]

@@ -28,7 +28,8 @@
       vi: 'am thuc mon an nha hang an o dau',
       th: 'อาหาร ร้านอาหาร กินที่ไหน เมนูอาหาร',
       ja: 'グルメ 食べ物 レストラン 食事 どこで食べる',
-      'zh-tw': '美食 餐廳 吃什麼 在哪吃 料理'
+      'zh-tw': '美食 餐廳 吃什麼 在哪吃 料理',
+      'zh-cn': '美食 餐厅 吃什么 在哪吃 料理'
     },
     'getting-around': {
       en: 'transport transportation getting around how to get',
@@ -36,7 +37,8 @@
       vi: 'giao thong di chuyen phuong tien cong cong cach di',
       th: 'การเดินทาง ขนส่ง วิธีไป รถสาธารณะ',
       ja: '交通 移動 公共交通 行き方 アクセス',
-      'zh-tw': '交通 移動 大眾運輸 怎麼去 交通方式'
+      'zh-tw': '交通 移動 大眾運輸 怎麼去 交通方式',
+      'zh-cn': '交通 移动 公共交通 怎么去 交通方式'
     },
     'trip-planner': {
       en: 'things to do attraction sightseeing itinerary',
@@ -44,7 +46,8 @@
       vi: 'du lich diem tham quan lich trinh cho di choi',
       th: 'ที่เที่ยว จุดท่องเที่ยว แผนการเดินทาง กิจกรรม',
       ja: '観光 観光スポット 見どころ 旅程 モデルコース',
-      'zh-tw': '旅遊 景點 觀光 行程 自由行'
+      'zh-tw': '旅遊 景點 觀光 行程 自由行',
+      'zh-cn': '旅游 景点 观光 行程 自由行'
     },
     'long-stay': {
       en: 'living in korea expat resident long stay',
@@ -52,12 +55,13 @@
       vi: 'song o han quoc dinh cu cu tru dai han sinh hoat',
       th: 'การใช้ชีวิตในเกาหลี พำนักระยะยาว ผู้พำนัก',
       ja: '韓国生活 長期滞在 在住 暮らし',
-      'zh-tw': '韓國生活 長期居留 長住 居住'
+      'zh-tw': '韓國生活 長期居留 長住 居住',
+      'zh-cn': '韩国生活 长期居留 长住 居住'
     }
   };
 
   function boardBaseKw(jsonUrl) {
-    var m = /([a-z-]+)-(en|ko|vi|th|ja|zh-tw)\.json(?:$|\?)/.exec(jsonUrl || '');
+    var m = /([a-z-]+)-(en|ko|vi|th|ja|zh-tw|zh-cn)\.json(?:$|\?)/.exec(jsonUrl || '');
     if (!m) { return ''; }
     var entry = BOARD_BASE_KW[m[1]];
     return entry ? (entry[m[2]] || '') : '';
@@ -110,6 +114,7 @@
     if (lang.indexOf('vi') === 0) { return 'vi'; }
     if (lang.indexOf('th') === 0) { return 'th'; }
     if (lang.indexOf('ja') === 0) { return 'ja'; }
+    if (/^zh-(hans|cn|sg)/.test(lang)) { return 'zh-cn'; }
     if (lang.indexOf('zh') === 0) { return 'zh-tw'; }
     if (lang.indexOf('en') === 0) { return 'en'; }
     if (/(^|\/)ko(\/|$)/.test(location.pathname)) { return 'ko'; }
@@ -117,6 +122,7 @@
     if (/(^|\/)th(\/|$)/.test(location.pathname)) { return 'th'; }
     if (/(^|\/)ja(\/|$)/.test(location.pathname)) { return 'ja'; }
     if (/(^|\/)zh-tw(\/|$)/.test(location.pathname)) { return 'zh-tw'; }
+    if (/(^|\/)zh-cn(\/|$)/.test(location.pathname)) { return 'zh-cn'; }
     return 'en';
   }
 
@@ -131,8 +137,8 @@
    * new language going forward = add one column of URLs to
    * data/translations.json. No existing page ever needs to be touched again.
    */
-  var LANG_ORDER = ['en', 'ja', 'zh-tw', 'vi', 'th', 'ko'];
-  var LANG_LABEL = { en: 'EN', ko: '한글', vi: 'VI', th: 'TH', ja: '日本語', 'zh-tw': '繁中' };
+  var LANG_ORDER = ['en', 'ja', 'zh-tw', 'zh-cn', 'vi', 'th', 'ko'];
+  var LANG_LABEL = { en: 'EN', ko: '한글', vi: 'VI', th: 'TH', ja: '日本語', 'zh-tw': '繁中', 'zh-cn': '简中' };
 
   // With six languages the switch no longer fits on one line on a phone (more so at the
   // largest text size), so let it wrap and let the header's right side shrink.
@@ -183,7 +189,7 @@
       : lang === 'vi' ? 'Lưu bài này'
       : lang === 'th' ? 'บันทึกบทความนี้'
       : lang === 'ja' ? 'この記事を保存'
-      : lang === 'zh-tw' ? '收藏這篇文章'
+      : lang === 'zh-cn' ? '收藏这篇文章' : lang === 'zh-tw' ? '收藏這篇文章'
       : 'Save this piece';
     var likeTitle = lang === 'ko'
       ? '이 기기에만 저장돼요 — 다른 폰·브라우저로 바꾸면 사라져요. 인기 있는 글을 파악하는 데도 도움돼요.'
@@ -193,6 +199,8 @@
       ? 'บันทึกไว้ในอุปกรณ์นี้เท่านั้น — หากเปลี่ยนโทรศัพท์หรือเบราว์เซอร์ ข้อมูลจะหายไป นอกจากนี้ยังช่วยให้เรารู้ว่าบทความไหนได้รับความนิยม'
       : lang === 'ja'
       ? 'この端末にだけ保存されます。スマホやブラウザを変えると消えます。人気の記事を知る手がかりにもなります。'
+      : lang === 'zh-cn'
+      ? '只会保存在这台设备上，换手机或浏览器就会消失。也能帮我们了解哪些文章比较受欢迎。'
       : lang === 'zh-tw'
       ? '只會存在這台裝置上，換手機或瀏覽器就會消失。也能幫我們了解哪些文章比較受歡迎。'
       : 'Saved on this device only — switch phones or browsers and it’s gone. Also helps us see what’s popular.';
@@ -248,6 +256,8 @@
       ? 'บทความที่บันทึกไว้จะถูกเก็บในเบราว์เซอร์นี้เท่านั้น — หากเปลี่ยนเบราว์เซอร์ รายการจะไม่ถูกย้ายตามไป ดูอีกครั้งได้ที่ “แผนเที่ยวของฉัน” ด้านบน'
       : lang === 'ja'
       ? '保存した記事はこのブラウザにだけ残ります。ブラウザを変えるとリストは引き継がれません。上部の「マイ旅行プランナー」でもう一度見られます。'
+      : lang === 'zh-cn'
+      ? '收藏的文章只会保存在这个浏览器里，换了浏览器，收藏列表不会跟着转过去。可以在上方“我的旅行规划”中再次查看。'
       : lang === 'zh-tw'
       ? '收藏的文章只會留在這個瀏覽器，換瀏覽器清單不會跟著轉移。可以在上方「我的旅行規劃」再次查看。'
       : 'Saved pieces stay in this browser only — switch browsers and the list won’t carry over. You can find them again under “My Trip Planner” at the top.';
@@ -261,7 +271,7 @@
     var closeBtn = document.createElement('button');
     closeBtn.type = 'button';
     closeBtn.className = 'kr-like-toast-close';
-    closeBtn.setAttribute('aria-label', lang === 'ko' ? '닫기' : lang === 'vi' ? 'Đóng' : lang === 'th' ? 'ปิด' : lang === 'ja' ? '閉じる' : lang === 'zh-tw' ? '關閉' : 'Close');
+    closeBtn.setAttribute('aria-label', lang === 'ko' ? '닫기' : lang === 'vi' ? 'Đóng' : lang === 'th' ? 'ปิด' : lang === 'ja' ? '閉じる' : lang === 'zh-cn' ? '关闭' : lang === 'zh-tw' ? '關閉' : 'Close');
     closeBtn.textContent = '×';
     closeBtn.addEventListener('click', function () {
       toast.classList.remove('is-visible');
@@ -654,6 +664,38 @@
       totalSomeDriving: '（部分路段以開車計算）',
       combineNote: '把所有地點放進同一個連結，交通方式會被固定成一種，只要有一段沒有大眾運輸，整條路線就會失敗。所以下面每一段都分開放了適合的按鈕。'
     },
+    'zh-cn': {
+      shareBtn: '分享这条路线',
+      linkCopied: '已复制链接',
+      shareTitle: '我的釜山路线 — K-Rambles',
+      sharedTitle: '朋友分享给你的路线',
+      sharedMeta: '{n} 个地点 · 总共约 {t} · 仅供浏览',
+      saveToLikes: '♡ 加入我的规划',
+      savedToLikes: '✓ 已加入我的规划',
+      recalcBtn: '按我的顺序重新计算',
+      title: '挑选想去的地方，按日期安排路线',
+      calcBtn: '计算路线',
+      calculating: '正在查找公共交通时间…',
+      fillingGaps: '正在补上部分路段的开车时间…',
+      failed: '无法获取交通时间：',
+      done: '计算完成',
+      someDriving: '部分路段没有公共交通，改用开车时间显示。',
+      toNextTransit: '乘坐公共交通到下一个地点约 ',
+      toNextDriving: '没有公共交通 · 开车约 ',
+      googleTransit: 'Google 地图（公共交通） →',
+      googleDriving: 'Google 地图（开车） →',
+      naverTransit: 'Naver 地图（公共交通） →',
+      naverDriving: 'Naver 地图（开车） →',
+      thNo: '编号', thPlace: '地点', thMove: '移动',
+      legTransit: '移动约 ', legDriving: '开车约 ', legG: 'Google', legN: 'Naver',
+      memoPh: '备注（选填）', affTitle: '票券与预订（联盟营销链接）',
+      viewBtn: '查看简易行程表', viewTitle: '我的行程表', viewPdf: '保存为 PDF', viewClose: '关闭', viewPdfNote: '如需保存为 PDF，请在打印窗口中选择“另存为 PDF”。', thNext: '到下一个地点',
+      affiliateTag: '（联盟营销链接）',
+      totalPrefix: '总交通时间：约 ',
+      totalAllTransit: '',
+      totalSomeDriving: '（部分路段以开车计算）',
+      combineNote: '把所有地点放进同一个链接，交通方式会被固定成一种，只要有一段没有公共交通，整条路线就会失败。所以下面每一段都分开放了适合的按钮。'
+    },
     en: {
       shareBtn: 'Share this route',
       linkCopied: 'Link copied',
@@ -806,6 +848,11 @@
       var hJ = Math.floor(mins / 60), mJ = mins % 60;
       return hJ + '時間' + (mJ ? mJ + '分' : '');
     }
+    if (lang === 'zh-cn') {
+      if (mins < 60) { return mins + ' 分钟'; }
+      var hC = Math.floor(mins / 60), mC = mins % 60;
+      return hC + ' 小时' + (mC ? ' ' + mC + ' 分钟' : '');
+    }
     if (lang === 'zh-tw') {
       if (mins < 60) { return mins + ' 分鐘'; }
       var hZ = Math.floor(mins / 60), mZ = mins % 60;
@@ -886,7 +933,7 @@
   // server is involved, and the link works in whichever language the page is.
   function shareArticleKey(item) {
     var f = String(item.like_id || '').split('/').pop().replace(/\.html$/i, '');
-    return f.replace(/-(en|ko|vi|th|ja|zh-tw)$/i, '');
+    return f.replace(/-(en|ko|vi|th|ja|zh-tw|zh-cn)$/i, '');
   }
   function shareHash(str) {
     var h = 0x811c9dc5;
@@ -1005,6 +1052,36 @@
       tooManyDay: '每天最多只能計算 10 個地點。',
       pickOne: '請至少勾選一個地點。',
       tipActive: '點地圖上的圖釘或清單中的名稱，同一個地點會在地圖和清單中一起標示出來。<br>選擇旅行日期，就能依日期安排路線。',
+      sharedLabel: '分享'
+    },
+    'zh-cn': {
+      addTitle: '自行添加地点',
+      addHint: '',
+      searchPh: '搜索韩国境内的地点（名称或地址）',
+      searching: '搜索中…',
+      noResults: '找不到地点',
+      searchFailed: '目前无法搜索地点。',
+      added: '已添加：',
+      already: '已在列表中：',
+      tooManyPlaces: '最多可自行添加 40 个地点。',
+      myPlace: '我的地点',
+      remove: '删除',
+      dateLabel: '日期',
+      undated: '尚未选择日期',
+      saveFile: '把行程保存为文件',
+      loadFile: '打开已保存的行程',
+      fileSaved: '已创建行程文件',
+      fileInvalid: '这不是 K-Rambles 的行程文件。',
+      fileLoaded: '已打开行程：{n} 个地点',
+      linkTooLong: '已复制链接。链接较长，行程内容多时，保存为文件更稳妥。',
+      importShared: '加入我的行程',
+      sharedPlanNote: '喜欢的话，点击下方按钮保存到你的规划。<br>点击之前不会保存在这台设备上。',
+      toolsNote: '行程文件适合在自己的手机和电脑之间转移或备份。要发给朋友时，请点击“分享这条路线”并发送链接。',
+      importedShared: '✓ 已加入你的行程',
+      sharedPlanTitle: '朋友分享给你的行程',
+      tooManyDay: '每天最多只能计算 10 个地点。',
+      pickOne: '请至少勾选一个地点。',
+      tipActive: '点击地图上的图钉或列表中的名称，同一个地点会在地图和列表中同时高亮显示。<br>选择旅行日期后，就能按日期安排路线。',
       sharedLabel: '分享'
     },
     en: {
@@ -1278,7 +1355,7 @@
   function formatPlanDate(lang, iso) {
     var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
     if (!m) { return ''; }
-    var loc = lang === 'ko' ? 'ko-KR' : lang === 'vi' ? 'vi-VN' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang === 'ja' ? 'ja-JP' : lang === 'zh-tw' ? 'zh-TW' : 'en-US';
+    var loc = lang === 'ko' ? 'ko-KR' : lang === 'vi' ? 'vi-VN' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang === 'ja' ? 'ja-JP' : lang === 'zh-cn' ? 'zh-CN' : lang === 'zh-tw' ? 'zh-TW' : 'en-US';
     try {
       return new Intl.DateTimeFormat(loc, { month: 'long', day: 'numeric', weekday: 'short' }).format(new Date(+m[1], +m[2] - 1, +m[3]));
     } catch (e) { return iso; }
@@ -2260,7 +2337,7 @@
     var toast = document.createElement('div');
     toast.className = 'kr-mailto-toast';
     var lang = getLang();
-    var mailtoPrefix = lang === 'ko' ? '복사됨: ' : lang === 'vi' ? 'Đã sao chép: ' : lang === 'th' ? 'คัดลอกแล้ว: ' : lang === 'ja' ? 'コピーしました: ' : lang === 'zh-tw' ? '已複製：' : 'Copied: ';
+    var mailtoPrefix = lang === 'ko' ? '복사됨: ' : lang === 'vi' ? 'Đã sao chép: ' : lang === 'th' ? 'คัดลอกแล้ว: ' : lang === 'ja' ? 'コピーしました: ' : lang === 'zh-cn' ? '已复制：' : lang === 'zh-tw' ? '已複製：' : 'Copied: ';
     toast.textContent = mailtoPrefix + email;
     document.body.appendChild(toast);
     requestAnimationFrame(function () { toast.classList.add('is-visible'); });
@@ -2313,7 +2390,7 @@
     var toast = document.createElement('div');
     toast.className = 'kr-mailto-toast';
     var copyLang = getLang();
-    var prefix = copyLang === 'ko' ? '복사됨: ' : copyLang === 'vi' ? 'Đã sao chép: ' : copyLang === 'th' ? 'คัดลอกแล้ว: ' : copyLang === 'ja' ? 'コピーしました: ' : copyLang === 'zh-tw' ? '已複製：' : 'Copied: ';
+    var prefix = copyLang === 'ko' ? '복사됨: ' : copyLang === 'vi' ? 'Đã sao chép: ' : copyLang === 'th' ? 'คัดลอกแล้ว: ' : copyLang === 'ja' ? 'コピーしました: ' : copyLang === 'zh-cn' ? '已复制：' : copyLang === 'zh-tw' ? '已複製：' : 'Copied: ';
     toast.textContent = prefix + text;
     document.body.appendChild(toast);
     requestAnimationFrame(function () { toast.classList.add('is-visible'); });
@@ -2343,6 +2420,8 @@
         ? 'บทความที่กดหัวใจและเส้นทางของคุณอยู่ที่นี่'
         : hintLang === 'ja'
         ? 'ハートを押した記事と旅のルートはここで見られます。'
+        : hintLang === 'zh-cn'
+        ? '点过爱心的文章和旅行路线都在这里。'
         : hintLang === 'zh-tw'
         ? '按過愛心的文章和旅遊路線都在這裡。'
         : 'Your hearted pieces and trip routes are here.';
@@ -2373,7 +2452,7 @@
       var closeBtn = document.createElement('button');
       closeBtn.type = 'button';
       closeBtn.className = 'kr-header-hint-close';
-      closeBtn.setAttribute('aria-label', hintLang === 'ko' ? '닫기' : hintLang === 'vi' ? 'Đóng' : hintLang === 'th' ? 'ปิด' : hintLang === 'ja' ? '閉じる' : hintLang === 'zh-tw' ? '關閉' : 'Close');
+      closeBtn.setAttribute('aria-label', hintLang === 'ko' ? '닫기' : hintLang === 'vi' ? 'Đóng' : hintLang === 'th' ? 'ปิด' : hintLang === 'ja' ? '閉じる' : hintLang === 'zh-cn' ? '关闭' : hintLang === 'zh-tw' ? '關閉' : 'Close');
       closeBtn.textContent = '\u00d7';
       closeBtn.addEventListener('click', function () {
         bubble.classList.remove('is-visible');
@@ -2417,18 +2496,20 @@
       : htmlLang.indexOf('vi') === 0 ? 'vi'
       : htmlLang.indexOf('th') === 0 ? 'th'
       : htmlLang.indexOf('ja') === 0 ? 'ja'
+      : /^zh-(hans|cn|sg)/.test(htmlLang) ? 'zh-cn'
       : htmlLang.indexOf('zh') === 0 ? 'zh-tw'
       : /(^|\/)ko(\/|$)/.test(location.pathname) ? 'ko'
       : /(^|\/)vi(\/|$)/.test(location.pathname) ? 'vi'
       : /(^|\/)th(\/|$)/.test(location.pathname) ? 'th'
       : /(^|\/)ja(\/|$)/.test(location.pathname) ? 'ja'
       : /(^|\/)zh-tw(\/|$)/.test(location.pathname) ? 'zh-tw'
+      : /(^|\/)zh-cn(\/|$)/.test(location.pathname) ? 'zh-cn'
       : 'en';
     var label = lang === 'ko' ? '맨 위로 이동'
       : lang === 'vi' ? 'Lên đầu trang'
       : lang === 'th' ? 'กลับไปด้านบน'
       : lang === 'ja' ? 'ページの先頭へ'
-      : lang === 'zh-tw' ? '回到頁首'
+      : lang === 'zh-cn' ? '回到顶部' : lang === 'zh-tw' ? '回到頁首'
       : 'Back to top';
 
     var btn = document.createElement('button');
@@ -2643,7 +2724,7 @@
     try { sessionStorage.setItem(KEY, pageCity); } catch (e) {}
   }
   var city = pageCity === 'korea' ? (remembered || 'busan') : pageCity;
-  var m = location.pathname.match(/^\/(ko|vi|th|ja|zh-tw)\//);
+  var m = location.pathname.match(/^\/(ko|vi|th|ja|zh-tw|zh-cn)\//);
   var lang = m ? m[1] : 'en';
   var langPrefix = m ? '/' + m[1] + '/' : '/';
 
@@ -2651,7 +2732,7 @@
   function cityPath(c) { return c === 'busan' ? '' : c + '/'; }
 
   if (pageCity === 'korea' && city !== 'busan') {
-    var re = /^\/((?:ko|vi|th|ja|zh-tw)\/)?(?:(trip-planner|getting-around|taste|long-stay)\/)?(index\.html)?$/;
+    var re = /^\/((?:ko|vi|th|ja|zh-tw|zh-cn)\/)?(?:(trip-planner|getting-around|taste|long-stay)\/)?(index\.html)?$/;
     Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
       var u;
       try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { return; }
@@ -2666,7 +2747,7 @@
   var slot = document.querySelector('[data-kr-cities]');
   if (!slot) { return; }
   fetch('/data/cities.json').then(function (r) { return r.json(); }).then(function (cities) {
-    var label = { en: 'Cities', ko: '도시', vi: 'Thành phố', th: 'เมือง', ja: '都市', 'zh-tw': '城市' }[lang] || 'Cities';
+    var label = { en: 'Cities', ko: '도시', vi: 'Thành phố', th: 'เมือง', ja: '都市', 'zh-tw': '城市', 'zh-cn': '城市' }[lang] || 'Cities';
     // A city may list "langs" in cities.json: it is only offered in those languages.
     var links = cities.filter(function (c) { return c.id !== city && (!c.langs || c.langs.indexOf(lang) !== -1); }).map(function (c) {
       var name = (c.name && (c.name[lang] || c.name.en)) || c.id;
@@ -2720,14 +2801,19 @@
           card: '♥ 收藏並排路線', sub: '收藏的文章會集中在同一張地圖上。按天分組，排出你的旅行路線。',
           subOn: '已收藏這篇。打開地圖，按天排出路線吧。', link: '排我的旅行路線',
           toastOn: '已收藏', toastOff: '已取消收藏', toastLink: '去排路線',
-          share: '分享給朋友', shareSub: '把這篇傳給要一起旅行的人。', copied: '已複製連結', liked: '/zh-tw/liked.html' }
+          share: '分享給朋友', shareSub: '把這篇傳給要一起旅行的人。', copied: '已複製連結', liked: '/zh-tw/liked.html' },
+    'zh-cn': { save: '收藏', saved: '已收藏', hint: '用 ♥ 收藏文章，规划自己的路线吧',
+          card: '♥ 收藏并规划路线', sub: '收藏的文章会集中在同一张地图上。按天分组，规划你的旅行路线。',
+          subOn: '已收藏这篇。打开地图，按天规划路线吧。', link: '规划我的旅行路线',
+          toastOn: '已收藏', toastOff: '已取消收藏', toastLink: '去规划路线',
+          share: '分享给朋友', shareSub: '把这篇文章发给一起旅行的人吧。', copied: '已复制链接', liked: '/zh-cn/liked.html' }
   };
 
   var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.2-4.6-9.1-9.1C1.5 7.9 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.5 3.4 4.1 6.7-1.9 4.5-9.1 9.1-9.1 9.1z"/></svg>';
   var SHARE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/></svg>';
 
   function getLang() {
-    var m = location.pathname.match(/^\/(ko|vi|th|ja|zh-tw)\//);
+    var m = location.pathname.match(/^\/(ko|vi|th|ja|zh-tw|zh-cn)\//);
     return m ? m[1] : 'en';
   }
   function getLikes() { try { return JSON.parse(localStorage.getItem(LIKE_KEY) || '[]'); } catch (e) { return []; } }
@@ -2782,7 +2868,7 @@
     if (!key || key === 'liked' || key === 'about' || key === 'split-calculator') { return; }
     /* like_id convention (same as data/*.json and the hub tiles): the page path without the
        language folder, e.g. /ko/taste/x-ko.html -> taste/x-ko.html, /taste/x-en.html -> taste/x-en.html */
-    var pm = location.pathname.match(/^\/(?:(?:ko|vi|th|ja|zh-tw)\/)?((?:trip-planner|getting-around|taste|long-stay)\/[^/]+\.html)$/);
+    var pm = location.pathname.match(/^\/(?:(?:ko|vi|th|ja|zh-tw|zh-cn)\/)?((?:trip-planner|getting-around|taste|long-stay)\/[^/]+\.html)$/);
     if (!pm) { return; }
     var id = pm[1];
     var t = T[getLang()] || T.en;

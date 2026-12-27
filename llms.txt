@@ -1,6 +1,6 @@
 # K-Rambles
 
-> Busan travel and long-stay information for visitors and foreign residents, checked against official sources (operator websites and official blogs, app-store listings tested by the author, Naver Map and Google Maps for transport, Busan local-government sites). Written by a Korean who has lived in Busan for decades. Available in English, Korean, Vietnamese and Thai, with a growing set of articles in Japanese and Traditional Chinese (Taiwan). Each article shows its date; fares, schedules and opening details can change.
+> Busan travel and long-stay information for visitors and foreign residents, checked against official sources (operator websites and official blogs, app-store listings tested by the author, Naver Map and Google Maps for transport, Busan local-government sites). Written by a Korean who has lived in Busan for decades. Available in English, Korean, Vietnamese and Thai, with a growing set of articles in Japanese and Traditional Chinese (Taiwan), and a first set in Simplified Chinese. Each article shows its date; fares, schedules and opening details can change.
 
 - About and method: https://k-rambles.com/about.html
 - Sitemap: https://k-rambles.com/sitemap.xml
@@ -623,3 +623,29 @@
 - [長期居留外國人的韓國銀行開戶指南](https://k-rambles.com/zh-tw/long-stay/2026-09-20-korea-bank-account-guide-zh-tw.html) — 2026-09-20
 - [韓國外國人登錄證（ARC），我也需要辦嗎？](https://k-rambles.com/zh-tw/long-stay/2026-09-19-korea-arc-foreign-registration-guide-zh-tw.html) — 2026-09-19
 - [釜山的自來水，真的可以直接喝嗎？](https://k-rambles.com/zh-tw/long-stay/2026-09-02-tap-water-safety-zh-tw.html) — 2026-09-02
+
+## Simplified Chinese (简体中文)
+
+- Category pages: [Trip planning](https://k-rambles.com/zh-cn/trip-planner/), [Getting around Busan](https://k-rambles.com/zh-cn/getting-around/), [Food](https://k-rambles.com/zh-cn/taste/), [Long-stay living](https://k-rambles.com/zh-cn/long-stay/)
+
+### Trip planning
+
+- [釜山住哪一区？西面、海云台、广安里、南浦洞、釜山站比较](https://k-rambles.com/zh-cn/trip-planner/2026-11-22-busan-where-to-stay-areas-zh-cn.html) — 2026-11-22
+- [釜山一日、两日、三日行程：按自己的时间安排路线](https://k-rambles.com/zh-cn/trip-planner/2026-11-06-busan-itinerary-builder-guide-zh-cn.html) — 2026-11-06
+
+### Getting around Busan
+
+- [在釜山购物退税全攻略](https://k-rambles.com/zh-cn/getting-around/2026-09-23-busan-tax-refund-zh-cn.html) — 2026-09-23
+- [釜山 SIM 卡与 eSIM 总整理：从三大运营商到更便宜的买法](https://k-rambles.com/zh-cn/getting-around/2026-09-13-korea-sim-esim-guide-zh-cn.html) — 2026-09-13
+- [坐釜山地铁不迷路的方法](https://k-rambles.com/zh-cn/getting-around/2026-09-11-subway-navigation-guide-zh-cn.html) — 2026-09-11
+- [在韩国用 Google 地图？Naver 地图与 Kakao 地图使用教程](https://k-rambles.com/zh-cn/getting-around/2026-09-07-naver-map-app-guide-zh-cn.html) — 2026-09-07
+- [金海机场到海云台怎么去：3 种方式比较](https://k-rambles.com/zh-cn/getting-around/2026-09-02-airport-to-haeundae-zh-cn.html) — 2026-09-02
+- [釜山交通卡指南：T-money 在哪买、怎么充值、退款与换乘优惠](https://k-rambles.com/zh-cn/getting-around/2026-09-02-tmoney-explained-zh-cn.html) — 2026-09-02
+
+### Food
+
+- [釜山 5 大代表美食：东莱葱饼、鱼板、章鱼牛肠鲜虾锅、猪肉汤饭和小麦冷面](https://k-rambles.com/zh-cn/taste/2026-10-23-busan-signature-foods-guide-zh-cn.html) — 2026-10-23
+
+### Long-stay living
+
+- [外国人在韩国可以用的移动支付：韩国支付 App 与自己国家的支付 App](https://k-rambles.com/zh-cn/long-stay/2026-11-26-korea-mobile-payments-foreigners-zh-cn.html) — 2026-11-26
