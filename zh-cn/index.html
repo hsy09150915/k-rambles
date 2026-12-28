@@ -849,6 +849,15 @@
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="kr-city" content="busan">
+<style>
+  :root { --berry: #5a7d4c; --shelf-beauty: #e3eadb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --berry: #9cc28a; --shelf-beauty: #1f2a1c; } }
+  :root[data-theme="dark"] { --berry: #9cc28a; --shelf-beauty: #1f2a1c; }
+  .board-shelf--beauty { background: var(--shelf-beauty); }
+  .tile--berry .tile-more { background: var(--berry); color: #f6faf3; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tile--berry .tile-more { color: #142010; } }
+  :root[data-theme="dark"] .tile--berry .tile-more { color: #142010; }
+</style>
 </head>
 <body>
 
@@ -860,6 +869,7 @@
       <a href="#trip-planner">旅游规划</a>
       <a href="#getting-around">交通与贴士</a>
       <a href="#food-stories">美食</a>
+      <a href="#beauty">韩国美妆</a>
       <a href="#long-stay">长期居留</a>
       <div class="menu-cities" data-kr-cities></div>
     </nav>
@@ -957,7 +967,7 @@
 
 <section class="board" id="boards">
   <div class="board-head">
-    <h2 class="board-title">四大分类</h2>
+    <h2 class="board-title">五大分类</h2>
     <p>点击分类浏览全部文章，点击文章直接阅读。</p>
 
   <div class="search-wrap">
@@ -1014,6 +1024,19 @@
       </div>
     </div>
 
+    <div class="board-shelf board-shelf--beauty">
+      <div class="board-row" data-count="1" id="row-beauty">
+      <a class="tile tile--cover tile--berry reveal" id="beauty" href="/zh-cn/beauty/">
+        <div class="tile-cover-frame"><img src="/assets/img/inl/eaeb19ad0605.png" alt="韩国美妆分类图标 — 乳霜软管与罐子"></div>
+        <div class="tile-cover-body">
+          <span class="tile-label">2 篇</span>
+          <h3 class="tile-name">韩国美妆</h3>
+          <span class="tile-more">查看全部 2 篇<svg><use href="#i-arrow-right"/></svg></span>
+        </div>
+      </a>
+      </div>
+    </div>
+
     <div class="board-shelf board-shelf--stay">
       <div class="board-row" data-count="1" id="row-long-stay">
       <a class="tile tile--cover tile--marigold reveal" id="long-stay" href="/zh-cn/long-stay/">
@@ -1056,7 +1079,10 @@
         countMoreSelector: '#getting-around .tile-more', countMoreTemplate: '查看全部 {n} 篇' },
       { key: 'long-stay', jsonUrl: '/data/long-stay-zh-cn.json', label: '长期居留', containerSelector: '#row-long-stay', limit: 3,
         countLabelSelector: '#long-stay .tile-label', countLabelTemplate: '{n} 篇',
-        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: '查看全部 {n} 篇' }
+        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: '查看全部 {n} 篇' },
+      { key: 'beauty', jsonUrl: '/data/beauty-zh-cn.json', label: '韩国美妆', containerSelector: '#row-beauty', limit: 3,
+        countLabelSelector: '#beauty .tile-label', countLabelTemplate: '{n} 篇',
+        countMoreSelector: '#beauty .tile-more', countMoreTemplate: '查看全部 {n} 篇' }
     ],
     searchInputId: 'site-search',
     searchPanelId: 'site-search-results',

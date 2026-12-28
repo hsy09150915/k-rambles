@@ -849,6 +849,15 @@
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="kr-city" content="busan">
+<style>
+  :root { --berry: #5a7d4c; --shelf-beauty: #e3eadb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --berry: #9cc28a; --shelf-beauty: #1f2a1c; } }
+  :root[data-theme="dark"] { --berry: #9cc28a; --shelf-beauty: #1f2a1c; }
+  .board-shelf--beauty { background: var(--shelf-beauty); }
+  .tile--berry .tile-more { background: var(--berry); color: #f6faf3; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tile--berry .tile-more { color: #142010; } }
+  :root[data-theme="dark"] .tile--berry .tile-more { color: #142010; }
+</style>
 </head>
 <body>
 
@@ -860,6 +869,7 @@
       <a href="#trip-planner">旅遊規劃</a>
       <a href="#getting-around">交通與小撇步</a>
       <a href="#food-stories">美食</a>
+      <a href="#beauty">韓國美妝</a>
       <a href="#long-stay">長期居留</a>
       <div class="menu-cities" data-kr-cities></div>
     </nav>
@@ -1014,6 +1024,19 @@
       </div>
     </div>
 
+    <div class="board-shelf board-shelf--beauty">
+      <div class="board-row" data-count="1" id="row-beauty">
+      <a class="tile tile--cover tile--berry reveal" id="beauty" href="/zh-tw/beauty/">
+        <div class="tile-cover-frame"><img src="/assets/img/inl/eaeb19ad0605.png" alt="韓國美妝分類圖示 — 乳霜軟管與罐子"></div>
+        <div class="tile-cover-body">
+          <span class="tile-label">2 篇</span>
+          <h3 class="tile-name">韓國美妝</h3>
+          <span class="tile-more">看全部 2 篇<svg><use href="#i-arrow-right"/></svg></span>
+        </div>
+      </a>
+      </div>
+    </div>
+
     <div class="board-shelf board-shelf--stay">
       <div class="board-row" data-count="1" id="row-long-stay">
       <a class="tile tile--cover tile--marigold reveal" id="long-stay" href="/zh-tw/long-stay/">
@@ -1056,7 +1079,10 @@
         countMoreSelector: '#getting-around .tile-more', countMoreTemplate: '看全部 {n} 篇' },
       { key: 'long-stay', jsonUrl: '/data/long-stay-zh-tw.json', label: '長期居留', containerSelector: '#row-long-stay', limit: 3,
         countLabelSelector: '#long-stay .tile-label', countLabelTemplate: '{n} 篇',
-        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: '看全部 {n} 篇' }
+        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: '看全部 {n} 篇' },
+      { key: 'beauty', jsonUrl: '/data/beauty-zh-tw.json', label: '韓國美妝', containerSelector: '#row-beauty', limit: 3,
+        countLabelSelector: '#beauty .tile-label', countLabelTemplate: '{n} 篇',
+        countMoreSelector: '#beauty .tile-more', countMoreTemplate: '看全部 {n} 篇' }
     ],
     searchInputId: 'site-search',
     searchPanelId: 'site-search-results',

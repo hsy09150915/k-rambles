@@ -909,9 +909,21 @@
     "zh-cn": "/zh-cn/trip-planner/2026-12-10-busan-experience-classes-compare-zh-cn.html"
   },
   "beauty/index": {
-    "ko": "/ko/beauty/"
+    "en": "/beauty/",
+    "ko": "/ko/beauty/",
+    "vi": "/vi/beauty/",
+    "th": "/th/beauty/",
+    "ja": "/ja/beauty/",
+    "zh-tw": "/zh-tw/beauty/",
+    "zh-cn": "/zh-cn/beauty/"
   },
   "beauty/2026-12-28-busan-pharmacy-shopping-guide-en": {
-    "ko": "/ko/beauty/2026-12-28-busan-pharmacy-shopping-guide-ko.html"
+    "en": "/beauty/2026-12-28-busan-pharmacy-shopping-guide-en.html",
+    "ko": "/ko/beauty/2026-12-28-busan-pharmacy-shopping-guide-ko.html",
+    "vi": "/vi/beauty/2026-12-28-busan-pharmacy-shopping-guide-vi.html",
+    "th": "/th/beauty/2026-12-28-busan-pharmacy-shopping-guide-th.html",
+    "ja": "/ja/beauty/2026-12-28-busan-pharmacy-shopping-guide-ja.html",
+    "zh-tw": "/zh-tw/beauty/2026-12-28-busan-pharmacy-shopping-guide-zh-tw.html",
+    "zh-cn": "/zh-cn/beauty/2026-12-28-busan-pharmacy-shopping-guide-zh-cn.html"
   }
 }

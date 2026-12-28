@@ -8,7 +8,7 @@
 
 ## English
 
-- Category pages: [Trip planning](https://k-rambles.com/trip-planner/), [Getting around Busan](https://k-rambles.com/getting-around/), [Food](https://k-rambles.com/taste/), [Long-stay living](https://k-rambles.com/long-stay/)
+- Category pages: [Trip planning](https://k-rambles.com/trip-planner/), [Getting around Busan](https://k-rambles.com/getting-around/), [Food](https://k-rambles.com/taste/), [K-beauty](https://k-rambles.com/beauty/), [Long-stay living](https://k-rambles.com/long-stay/)
 
 ### Trip planning
 
@@ -42,7 +42,6 @@
 
 ### Getting around Busan
 
-- [Busan Skin Clinics for Foreigners: How to Choose a Clinic, Prices, English Consultations and the End of the Tax Refund](https://k-rambles.com/getting-around/2026-12-07-busan-skin-clinic-guide-en.html) — 2026-12-07
 - [How to Ride Busan Buses and the Subway Without Cash: Payment App QR, Foreign Cards, Cashless Buses](https://k-rambles.com/getting-around/2026-11-27-busan-transit-without-cash-en.html) — 2026-11-27
 - [Bike Rental in Gyeongju: Where Travelers Can Rent, Prices and the Best Routes](https://k-rambles.com/getting-around/2026-11-23-gyeongju-bike-rental-en.html) — 2026-11-23
 - [Luggage Storage in Gyeongju: Station Lockers, Bus Terminal Storage and Hotel Delivery](https://k-rambles.com/getting-around/2026-11-22-gyeongju-luggage-storage-en.html) — 2026-11-22
@@ -88,6 +87,11 @@
 - [Women Divers' Raw Seafood at Taejongdae, Busan: Still Sliced in a Basin by the Sea?](https://k-rambles.com/taste/2026-09-21-taejongdae-haenyeo-raw-seafood-en.html) — 2026-09-21
 - [Milmyeon vs Naengmyeon: Busan's Cold Noodles and Six Places to Try Them](https://k-rambles.com/taste/2026-09-06-milmyeon-guide.html) — 2026-09-06
 - [How to Eat Raw Fish (Hoe) at Jagalchi Market, Busan](https://k-rambles.com/taste/2026-09-04-jagalchi-hoe-guide.html) — 2026-09-04
+
+### K-beauty
+
+- [Korean Pharmacy Must-Buys in Busan: What to Buy, Tax Refund and Customs Limits](https://k-rambles.com/beauty/2026-12-28-busan-pharmacy-shopping-guide-en.html) — 2026-12-28
+- [Busan Skin Clinics for Foreigners: How to Choose a Clinic, Prices, English Consultations and the End of the Tax Refund](https://k-rambles.com/getting-around/2026-12-07-busan-skin-clinic-guide-en.html) — 2026-12-07
 
 ### Long-stay living
 
@@ -218,7 +222,7 @@
 
 ## Vietnamese (Tiếng Việt)
 
-- Category pages: [Trip planning](https://k-rambles.com/vi/trip-planner/), [Getting around Busan](https://k-rambles.com/vi/getting-around/), [Food](https://k-rambles.com/vi/taste/), [Long-stay living](https://k-rambles.com/vi/long-stay/)
+- Category pages: [Trip planning](https://k-rambles.com/vi/trip-planner/), [Getting around Busan](https://k-rambles.com/vi/getting-around/), [Food](https://k-rambles.com/vi/taste/), [K-beauty](https://k-rambles.com/vi/beauty/), [Long-stay living](https://k-rambles.com/vi/long-stay/)
 
 ### Trip planning
 
@@ -252,7 +256,6 @@
 
 ### Getting around Busan
 
-- [Phòng khám da liễu ở Busan cho người nước ngoài: cách chọn phòng khám, giá và tư vấn tiếng Anh, hoàn thuế đã kết thúc](https://k-rambles.com/vi/getting-around/2026-12-07-busan-skin-clinic-guide-vi.html) — 2026-12-07
 - [Đi xe buýt và tàu điện ngầm ở Busan không cần tiền mặt: QR bằng ví điện tử, thẻ nước ngoài, xe buýt không tiền mặt](https://k-rambles.com/vi/getting-around/2026-11-27-busan-transit-without-cash-vi.html) — 2026-11-27
 - [Thuê xe đạp ở Gyeongju: thuê ở đâu, giá bao nhiêu và đi cung đường nào](https://k-rambles.com/vi/getting-around/2026-11-23-gyeongju-bike-rental-vi.html) — 2026-11-23
 - [Gửi hành lý ở Gyeongju: tủ đồ ở ga KTX, bến xe buýt và dịch vụ chuyển đồ về chỗ ở](https://k-rambles.com/vi/getting-around/2026-11-22-gyeongju-luggage-storage-vi.html) — 2026-11-22
@@ -299,6 +302,11 @@
 - [Milmyeon, mì lạnh làm từ bột mì của Busan: khác gì naengmyeon?](https://k-rambles.com/vi/taste/2026-09-06-milmyeon-guide-vi.html) — 2026-09-06
 - [Cách ăn cá sống (hoe) đúng điệu ở chợ Jagalchi, Busan](https://k-rambles.com/vi/taste/2026-09-04-jagalchi-hoe-guide-vi.html) — 2026-09-04
 
+### K-beauty
+
+- [Mua gì ở nhà thuốc Hàn Quốc tại Busan: sản phẩm nên mua, hoàn thuế và giới hạn mang về nước](https://k-rambles.com/vi/beauty/2026-12-28-busan-pharmacy-shopping-guide-vi.html) — 2026-12-28
+- [Phòng khám da liễu ở Busan cho người nước ngoài: cách chọn phòng khám, giá và tư vấn tiếng Anh, hoàn thuế đã kết thúc](https://k-rambles.com/vi/getting-around/2026-12-07-busan-skin-clinic-guide-vi.html) — 2026-12-07
+
 ### Long-stay living
 
 - [Thanh toán di động ở Hàn Quốc cho người nước ngoài: ứng dụng thanh toán Hàn Quốc và ví điện tử của nước bạn](https://k-rambles.com/vi/long-stay/2026-11-26-korea-mobile-payments-foreigners-vi.html) — 2026-11-26
@@ -321,7 +329,7 @@
 
 ## Thai (ภาษาไทย)
 
-- Category pages: [Trip planning](https://k-rambles.com/th/trip-planner/), [Getting around Busan](https://k-rambles.com/th/getting-around/), [Food](https://k-rambles.com/th/taste/), [Long-stay living](https://k-rambles.com/th/long-stay/)
+- Category pages: [Trip planning](https://k-rambles.com/th/trip-planner/), [Getting around Busan](https://k-rambles.com/th/getting-around/), [Food](https://k-rambles.com/th/taste/), [K-beauty](https://k-rambles.com/th/beauty/), [Long-stay living](https://k-rambles.com/th/long-stay/)
 
 ### Trip planning
 
@@ -355,7 +363,6 @@
 
 ### Getting around Busan
 
-- [คลินิกผิวหนังในปูซานสำหรับชาวต่างชาติ: วิธีเลือกคลินิก ราคาและการปรึกษาภาษาอังกฤษ และการคืนภาษีที่สิ้นสุดแล้ว](https://k-rambles.com/th/getting-around/2026-12-07-busan-skin-clinic-guide-th.html) — 2026-12-07
 - [ขึ้นรถเมล์และรถไฟใต้ดินปูซานโดยไม่ใช้เงินสด: สแกน QR ด้วยแอปจ่ายเงิน, บัตรต่างประเทศ, รถเมล์ไม่รับเงินสด](https://k-rambles.com/th/getting-around/2026-11-27-busan-transit-without-cash-th.html) — 2026-11-27
 - [เช่าจักรยานในคย็องจู: เช่าที่ไหน ราคาเท่าไร และเส้นทางปั่นที่น่าไป](https://k-rambles.com/th/getting-around/2026-11-23-gyeongju-bike-rental-th.html) — 2026-11-23
 - [ฝากกระเป๋าในคย็องจู: ล็อกเกอร์สถานี KTX ท่ารถบัส และบริการส่งกระเป๋าไปที่พัก](https://k-rambles.com/th/getting-around/2026-11-22-gyeongju-luggage-storage-th.html) — 2026-11-22
@@ -402,6 +409,11 @@
 - [มิลมยอน เส้นแป้งสาลีเย็นของปูซาน: ต่างจากเนงมยอนอย่างไร](https://k-rambles.com/th/taste/2026-09-06-milmyeon-guide-th.html) — 2026-09-06
 - [วิธีกินปลาดิบ (ฮเว) ที่ตลาดจากัลชี ปูซาน ให้ถูกวิธี](https://k-rambles.com/th/taste/2026-09-04-jagalchi-hoe-guide-th.html) — 2026-09-04
 
+### K-beauty
+
+- [ซื้ออะไรดีที่ร้านขายยาเกาหลีในปูซาน: สินค้ายอดนิยม คืนภาษี และปริมาณที่นำกลับประเทศได้](https://k-rambles.com/th/beauty/2026-12-28-busan-pharmacy-shopping-guide-th.html) — 2026-12-28
+- [คลินิกผิวหนังในปูซานสำหรับชาวต่างชาติ: วิธีเลือกคลินิก ราคาและการปรึกษาภาษาอังกฤษ และการคืนภาษีที่สิ้นสุดแล้ว](https://k-rambles.com/th/getting-around/2026-12-07-busan-skin-clinic-guide-th.html) — 2026-12-07
+
 ### Long-stay living
 
 - [จ่ายเงินผ่านมือถือในเกาหลีสำหรับชาวต่างชาติ: แอปเพย์ของเกาหลีและแอปกระเป๋าเงินจากประเทศของคุณ](https://k-rambles.com/th/long-stay/2026-11-26-korea-mobile-payments-foreigners-th.html) — 2026-11-26
@@ -424,7 +436,7 @@
 
 ## Japanese (日本語)
 
-- Category pages: [Trip planning](https://k-rambles.com/ja/trip-planner/), [Getting around Busan](https://k-rambles.com/ja/getting-around/), [Food](https://k-rambles.com/ja/taste/), [Long-stay living](https://k-rambles.com/ja/long-stay/)
+- Category pages: [Trip planning](https://k-rambles.com/ja/trip-planner/), [Getting around Busan](https://k-rambles.com/ja/getting-around/), [Food](https://k-rambles.com/ja/taste/), [K-beauty](https://k-rambles.com/ja/beauty/), [Long-stay living](https://k-rambles.com/ja/long-stay/)
 
 ### Trip planning
 
@@ -458,7 +470,6 @@
 
 ### Getting around Busan
 
-- [外国人のための釜山の皮膚科ガイド：クリニックの選び方、料金と英語の相談、施術費の税金還付終了](https://k-rambles.com/ja/getting-around/2026-12-07-busan-skin-clinic-guide-ja.html) — 2026-12-07
 - [釜山のバスと地下鉄に現金なしで乗る方法：決済アプリのQR、海外カード、現金が使えないバス](https://k-rambles.com/ja/getting-around/2026-11-27-busan-transit-without-cash-ja.html) — 2026-11-27
 - [慶州のレンタサイクル：旅行者が借りられる場所、料金、おすすめコース](https://k-rambles.com/ja/getting-around/2026-11-23-gyeongju-bike-rental-ja.html) — 2026-11-23
 - [慶州で荷物を預けるには：駅のコインロッカー、バスターミナル周辺の預かり所、宿への荷物配送](https://k-rambles.com/ja/getting-around/2026-11-22-gyeongju-luggage-storage-ja.html) — 2026-11-22
@@ -505,6 +516,11 @@
 - [釜山の小麦粉の冷たい麺「ミルミョン」：冷麺とどう違う？](https://k-rambles.com/ja/taste/2026-09-06-milmyeon-guide-ja.html) — 2026-09-06
 - [釜山・チャガルチ市場で刺身（フェ）を食べる方法](https://k-rambles.com/ja/taste/2026-09-04-jagalchi-hoe-guide-ja.html) — 2026-09-04
 
+### K-beauty
+
+- [釜山の韓国薬局で買うべきもの：人気商品、免税、国別の持ち帰り制限](https://k-rambles.com/ja/beauty/2026-12-28-busan-pharmacy-shopping-guide-ja.html) — 2026-12-28
+- [外国人のための釜山の皮膚科ガイド：クリニックの選び方、料金と英語の相談、施術費の税金還付終了](https://k-rambles.com/ja/getting-around/2026-12-07-busan-skin-clinic-guide-ja.html) — 2026-12-07
+
 ### Long-stay living
 
 - [外国人が韓国で使えるモバイル決済：韓国の決済アプリと自国の決済アプリ](https://k-rambles.com/ja/long-stay/2026-11-26-korea-mobile-payments-foreigners-ja.html) — 2026-11-26
@@ -527,7 +543,7 @@
 
 ## Traditional Chinese (繁體中文)
 
-- Category pages: [Trip planning](https://k-rambles.com/zh-tw/trip-planner/), [Getting around Busan](https://k-rambles.com/zh-tw/getting-around/), [Food](https://k-rambles.com/zh-tw/taste/), [Long-stay living](https://k-rambles.com/zh-tw/long-stay/)
+- Category pages: [Trip planning](https://k-rambles.com/zh-tw/trip-planner/), [Getting around Busan](https://k-rambles.com/zh-tw/getting-around/), [Food](https://k-rambles.com/zh-tw/taste/), [K-beauty](https://k-rambles.com/zh-tw/beauty/), [Long-stay living](https://k-rambles.com/zh-tw/long-stay/)
 
 ### Trip planning
 
@@ -561,7 +577,6 @@
 
 ### Getting around Busan
 
-- [外國人的釜山皮膚科指南：怎麼選診所、價格與英文諮詢、已結束的退稅](https://k-rambles.com/zh-tw/getting-around/2026-12-07-busan-skin-clinic-guide-zh-tw.html) — 2026-12-07
 - [釜山公車、地鐵不用現金怎麼搭：行動支付 App 掃 QR、海外信用卡、不收現金公車](https://k-rambles.com/zh-tw/getting-around/2026-11-27-busan-transit-without-cash-zh-tw.html) — 2026-11-27
 - [慶州自行車租借：旅客可以在哪裡租、價格與推薦路線](https://k-rambles.com/zh-tw/getting-around/2026-11-23-gyeongju-bike-rental-zh-tw.html) — 2026-11-23
 - [慶州行李寄放：車站置物櫃、客運站周邊寄放處、行李送到住宿](https://k-rambles.com/zh-tw/getting-around/2026-11-22-gyeongju-luggage-storage-zh-tw.html) — 2026-11-22
@@ -608,6 +623,11 @@
 - [釜山的麵粉冷麵「小麥冷麵」：和冷麵有什麼不同？](https://k-rambles.com/zh-tw/taste/2026-09-06-milmyeon-guide-zh-tw.html) — 2026-09-06
 - [釜山札嘎其市場生魚片怎麼吃](https://k-rambles.com/zh-tw/taste/2026-09-04-jagalchi-hoe-guide-zh-tw.html) — 2026-09-04
 
+### K-beauty
+
+- [釜山韓國藥局必買：熱門商品、退稅與各國攜帶限制](https://k-rambles.com/zh-tw/beauty/2026-12-28-busan-pharmacy-shopping-guide-zh-tw.html) — 2026-12-28
+- [外國人的釜山皮膚科指南：怎麼選診所、價格與英文諮詢、已結束的退稅](https://k-rambles.com/zh-tw/getting-around/2026-12-07-busan-skin-clinic-guide-zh-tw.html) — 2026-12-07
+
 ### Long-stay living
 
 - [外國人在韓國可以用的行動支付：韓國支付 App 與自己國家的支付 App](https://k-rambles.com/zh-tw/long-stay/2026-11-26-korea-mobile-payments-foreigners-zh-tw.html) — 2026-11-26
@@ -630,7 +650,7 @@
 
 ## Simplified Chinese (简体中文)
 
-- Category pages: [Trip planning](https://k-rambles.com/zh-cn/trip-planner/), [Getting around Busan](https://k-rambles.com/zh-cn/getting-around/), [Food](https://k-rambles.com/zh-cn/taste/), [Long-stay living](https://k-rambles.com/zh-cn/long-stay/)
+- Category pages: [Trip planning](https://k-rambles.com/zh-cn/trip-planner/), [Getting around Busan](https://k-rambles.com/zh-cn/getting-around/), [Food](https://k-rambles.com/zh-cn/taste/), [K-beauty](https://k-rambles.com/zh-cn/beauty/), [Long-stay living](https://k-rambles.com/zh-cn/long-stay/)
 
 ### Trip planning
 
@@ -664,7 +684,6 @@
 
 ### Getting around Busan
 
-- [外国人的釜山皮肤科指南：怎么选诊所、价格与英语咨询、已结束的退税](https://k-rambles.com/zh-cn/getting-around/2026-12-07-busan-skin-clinic-guide-zh-cn.html) — 2026-12-07
 - [釜山公交车、地铁不用现金怎么坐：移动支付 App 扫 QR、海外信用卡、不收现金公交车](https://k-rambles.com/zh-cn/getting-around/2026-11-27-busan-transit-without-cash-zh-cn.html) — 2026-11-27
 - [庆州自行车租赁：旅客可以在哪里租、价格与推荐路线](https://k-rambles.com/zh-cn/getting-around/2026-11-23-gyeongju-bike-rental-zh-cn.html) — 2026-11-23
 - [庆州行李寄存：车站储物柜、客运站周边寄存处、行李送到住宿](https://k-rambles.com/zh-cn/getting-around/2026-11-22-gyeongju-luggage-storage-zh-cn.html) — 2026-11-22
@@ -710,6 +729,11 @@
 - [釜山太宗台海女村：在海边吃生鱼片，现在还在大脸盆里现切吗？](https://k-rambles.com/zh-cn/taste/2026-09-21-taejongdae-haenyeo-raw-seafood-zh-cn.html) — 2026-09-21
 - [釜山的面粉冷面「小麦冷面」：和冷面有什么不同？](https://k-rambles.com/zh-cn/taste/2026-09-06-milmyeon-guide-zh-cn.html) — 2026-09-06
 - [釜山札嘎其市场生鱼片怎么吃](https://k-rambles.com/zh-cn/taste/2026-09-04-jagalchi-hoe-guide-zh-cn.html) — 2026-09-04
+
+### K-beauty
+
+- [釜山韩国药房必买：热门商品、退税与各国携带限制](https://k-rambles.com/zh-cn/beauty/2026-12-28-busan-pharmacy-shopping-guide-zh-cn.html) — 2026-12-28
+- [外国人的釜山皮肤科指南：怎么选诊所、价格与英语咨询、已结束的退税](https://k-rambles.com/zh-cn/getting-around/2026-12-07-busan-skin-clinic-guide-zh-cn.html) — 2026-12-07
 
 ### Long-stay living
 

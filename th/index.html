@@ -850,6 +850,15 @@
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="kr-city" content="busan">
+<style>
+  :root { --berry: #5a7d4c; --shelf-beauty: #e3eadb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --berry: #9cc28a; --shelf-beauty: #1f2a1c; } }
+  :root[data-theme="dark"] { --berry: #9cc28a; --shelf-beauty: #1f2a1c; }
+  .board-shelf--beauty { background: var(--shelf-beauty); }
+  .tile--berry .tile-more { background: var(--berry); color: #f6faf3; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tile--berry .tile-more { color: #142010; } }
+  :root[data-theme="dark"] .tile--berry .tile-more { color: #142010; }
+</style>
 </head>
 <body>
 
@@ -861,6 +870,7 @@
       <a href="#trip-planner">วางแผนเที่ยว</a>
       <a href="#getting-around">การเดินทาง, เคล็ดลับ</a>
       <a href="#food-stories">อาหาร</a>
+      <a href="#beauty">K-Beauty</a>
       <a href="#long-stay">พำนักระยะยาว</a>
       <div class="menu-cities" data-kr-cities></div>
     </nav>
@@ -1012,7 +1022,7 @@
 
 <section class="board" id="boards">
   <div class="board-head">
-    <h2 class="board-title">4 หมวดหมู่</h2>
+    <h2 class="board-title">5 หมวดหมู่</h2>
     <p>แตะหมวดหมู่เพื่อเปิดดู หรือแตะบทความเพื่อเข้าไปอ่านได้เลย</p>
 
   <div class="search-wrap">
@@ -1069,6 +1079,19 @@
       </div>
     </div>
 
+    <div class="board-shelf board-shelf--beauty">
+      <div class="board-row" data-count="1" id="row-beauty">
+      <a class="tile tile--cover tile--berry reveal" id="beauty" href="/th/beauty/">
+        <div class="tile-cover-frame"><img src="/assets/img/inl/eaeb19ad0605.png" alt="ไอคอนหมวด K-Beauty — หลอดครีมและกระปุกครีม"></div>
+        <div class="tile-cover-body">
+          <span class="tile-label">2 บทความ</span>
+          <h3 class="tile-name">K-Beauty</h3>
+          <span class="tile-more">ดูทั้งหมด 2 บทความ<svg><use href="#i-arrow-right"/></svg></span>
+        </div>
+      </a>
+      </div>
+    </div>
+
     <div class="board-shelf board-shelf--stay">
       <div class="board-row" data-count="1" id="row-long-stay">
       <a class="tile tile--cover tile--marigold reveal" id="long-stay" href="/th/long-stay/">
@@ -1112,7 +1135,10 @@
         countMoreSelector: '#getting-around .tile-more', countMoreTemplate: 'ดูทั้งหมด {n} บทความ' },
       { key: 'long-stay', jsonUrl: '/data/long-stay-th.json', label: 'พำนักระยะยาว', containerSelector: '#row-long-stay', limit: 3,
         countLabelSelector: '#long-stay .tile-label', countLabelTemplate: '{n} บทความ',
-        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: 'ดูทั้งหมด {n} บทความ' }
+        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: 'ดูทั้งหมด {n} บทความ' },
+      { key: 'beauty', jsonUrl: '/data/beauty-th.json', label: 'K-Beauty', containerSelector: '#row-beauty', limit: 3,
+        countLabelSelector: '#beauty .tile-label', countLabelTemplate: '{n} บทความ',
+        countMoreSelector: '#beauty .tile-more', countMoreTemplate: 'ดูทั้งหมด {n} บทความ' }
     ],
     searchInputId: 'site-search',
     searchPanelId: 'site-search-results',

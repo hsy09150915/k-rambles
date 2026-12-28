@@ -849,6 +849,15 @@
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="kr-city" content="busan">
+<style>
+  :root { --berry: #5a7d4c; --shelf-beauty: #e3eadb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --berry: #9cc28a; --shelf-beauty: #1f2a1c; } }
+  :root[data-theme="dark"] { --berry: #9cc28a; --shelf-beauty: #1f2a1c; }
+  .board-shelf--beauty { background: var(--shelf-beauty); }
+  .tile--berry .tile-more { background: var(--berry); color: #f6faf3; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tile--berry .tile-more { color: #142010; } }
+  :root[data-theme="dark"] .tile--berry .tile-more { color: #142010; }
+</style>
 </head>
 <body>
 
@@ -860,6 +869,7 @@
       <a href="#trip-planner">Lên kế hoạch</a>
       <a href="#getting-around">Di chuyển, Mẹo</a>
       <a href="#food-stories">Ẩm thực</a>
+      <a href="#beauty">K-Beauty</a>
       <a href="#long-stay">Lưu trú dài hạn</a>
       <div class="menu-cities" data-kr-cities></div>
     </nav>
@@ -957,7 +967,7 @@
 
 <section class="board" id="boards">
   <div class="board-head">
-    <h2 class="board-title">Bốn chuyên mục</h2>
+    <h2 class="board-title">Năm chuyên mục</h2>
     <p>Nhấn vào chuyên mục để xem, hoặc chọn bài viết để vào thẳng.</p>
 
   <div class="search-wrap">
@@ -1014,6 +1024,19 @@
       </div>
     </div>
 
+    <div class="board-shelf board-shelf--beauty">
+      <div class="board-row" data-count="1" id="row-beauty">
+      <a class="tile tile--cover tile--berry reveal" id="beauty" href="/vi/beauty/">
+        <div class="tile-cover-frame"><img src="/assets/img/inl/eaeb19ad0605.png" alt="Biểu tượng chuyên mục K-Beauty — tuýp kem và hũ kem"></div>
+        <div class="tile-cover-body">
+          <span class="tile-label">2 bài viết</span>
+          <h3 class="tile-name">K-Beauty</h3>
+          <span class="tile-more">Xem tất cả 2 bài viết<svg><use href="#i-arrow-right"/></svg></span>
+        </div>
+      </a>
+      </div>
+    </div>
+
     <div class="board-shelf board-shelf--stay">
       <div class="board-row" data-count="1" id="row-long-stay">
       <a class="tile tile--cover tile--marigold reveal" id="long-stay" href="/vi/long-stay/">
@@ -1056,7 +1079,10 @@
         countMoreSelector: '#getting-around .tile-more', countMoreTemplate: 'Xem tất cả {n} bài viết' },
       { key: 'long-stay', jsonUrl: '/data/long-stay-vi.json', label: 'Lưu trú dài hạn', containerSelector: '#row-long-stay', limit: 3,
         countLabelSelector: '#long-stay .tile-label', countLabelTemplate: '{n} bài viết',
-        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: 'Xem tất cả {n} bài viết' }
+        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: 'Xem tất cả {n} bài viết' },
+      { key: 'beauty', jsonUrl: '/data/beauty-vi.json', label: 'K-Beauty', containerSelector: '#row-beauty', limit: 3,
+        countLabelSelector: '#beauty .tile-label', countLabelTemplate: '{n} bài viết',
+        countMoreSelector: '#beauty .tile-more', countMoreTemplate: 'Xem tất cả {n} bài viết' }
     ],
     searchInputId: 'site-search',
     searchPanelId: 'site-search-results',
