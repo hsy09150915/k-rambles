@@ -111,7 +111,7 @@
 
 ## Korean (한국어)
 
-- Category pages: [Trip planning](https://k-rambles.com/ko/trip-planner/), [Getting around Busan](https://k-rambles.com/ko/getting-around/), [Food](https://k-rambles.com/ko/taste/), [Long-stay living](https://k-rambles.com/ko/long-stay/)
+- Category pages: [Trip planning](https://k-rambles.com/ko/trip-planner/), [Getting around Busan](https://k-rambles.com/ko/getting-around/), [Food](https://k-rambles.com/ko/taste/), [K-beauty](https://k-rambles.com/ko/beauty/), [Long-stay living](https://k-rambles.com/ko/long-stay/)
 
 ### Trip planning
 
@@ -145,7 +145,6 @@
 
 ### Getting around Busan
 
-- [부산 피부과, 외국인이 가기 전에 알아둘 것: 병원 고르는 법, 가격과 영어 상담, 세금 환급 종료](https://k-rambles.com/ko/getting-around/2026-12-07-busan-skin-clinic-guide-ko.html) — 2026-12-07
 - [부산 버스와 지하철, 현금 없이 타는 법: 해외 결제 앱 QR, 해외 카드, 현금 없는 버스](https://k-rambles.com/ko/getting-around/2026-11-27-busan-transit-without-cash-ko.html) — 2026-11-27
 - [경주 자전거 대여, 여행자는 어디서 빌릴까? 대여점 요금과 달리기 좋은 길](https://k-rambles.com/ko/getting-around/2026-11-23-gyeongju-bike-rental-ko.html) — 2026-11-23
 - [경주 짐 보관, 경주역과 버스터미널 어디에 맡길까? 보관함부터 숙소 짐 배송까지](https://k-rambles.com/ko/getting-around/2026-11-22-gyeongju-luggage-storage-ko.html) — 2026-11-22
@@ -191,6 +190,11 @@
 - [태종대 해녀촌: 바닷가에서 먹는 회, 아직도 대야에서 썰어줄까?](https://k-rambles.com/ko/taste/2026-09-21-taejongdae-haenyeo-raw-seafood-ko.html) — 2026-09-21
 - [부산 밀면, 냉면과는 다른 이야기](https://k-rambles.com/ko/taste/2026-09-06-milmyeon-guide.html) — 2026-09-06
 - [자갈치시장에서 회 제대로 먹는 법](https://k-rambles.com/ko/taste/2026-09-04-jagalchi-hoe-guide.html) — 2026-09-04
+
+### K-beauty
+
+- [부산 약국 쇼핑 가이드: 외국인이 많이 사는 제품, 세금 환급, 나라별 반입 한도](https://k-rambles.com/ko/beauty/2026-12-28-busan-pharmacy-shopping-guide-ko.html) — 2026-12-28
+- [부산 피부과, 외국인이 가기 전에 알아둘 것: 병원 고르는 법, 가격과 영어 상담, 세금 환급 종료](https://k-rambles.com/ko/getting-around/2026-12-07-busan-skin-clinic-guide-ko.html) — 2026-12-07
 
 ### Long-stay living
 

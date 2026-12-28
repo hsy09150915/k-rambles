@@ -6,7 +6,7 @@ import json, os, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BASE = "https://k-rambles.com"
 SECTIONS = [("trip-planner", "Trip planning"), ("getting-around", "Getting around Busan"),
-            ("taste", "Food"), ("long-stay", "Long-stay living")]
+            ("taste", "Food"), ("beauty", "K-beauty"), ("long-stay", "Long-stay living")]
 LANGS = [("en", "English", ""), ("ko", "Korean (한국어)", "ko/"), ("vi", "Vietnamese (Tiếng Việt)", "vi/"), ("th", "Thai (ภาษาไทย)", "th/"),
          ("ja", "Japanese (日本語)", "ja/"), ("zh-tw", "Traditional Chinese (繁體中文)", "zh-tw/"),
          ("zh-cn", "Simplified Chinese (简体中文)", "zh-cn/")]
@@ -38,7 +38,7 @@ for code, label, prefix in LANGS:
         items = sorted(items, key=lambda i: i.get("date") or "0000-00-00", reverse=True)
         out.append("### %s\n" % name)
         for i in items:
-            rel = "%s%s/%s" % (prefix, sec, i["url"])
+            rel = os.path.normpath("%s%s/%s" % (prefix, sec, i["url"])).replace(os.sep, "/")  # "../다른게시판/글" 처럼 다른 게시판에 있는 글도 허용
             assert os.path.exists(os.path.join(ROOT, rel)), "파일 없음: " + rel
             assert canon(rel) == "%s/%s" % (BASE, rel), "canonical 불일치: %s -> %s" % (rel, canon(rel))
             out.append("- [%s](%s/%s)%s" % (clean(i["title"]).replace("[", "(").replace("]", ")"), BASE, rel,

@@ -849,6 +849,15 @@
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="kr-city" content="busan">
+<style>
+  :root { --berry: #5a7d4c; --shelf-beauty: #e3eadb; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --berry: #9cc28a; --shelf-beauty: #1f2a1c; } }
+  :root[data-theme="dark"] { --berry: #9cc28a; --shelf-beauty: #1f2a1c; }
+  .board-shelf--beauty { background: var(--shelf-beauty); }
+  .tile--berry .tile-more { background: var(--berry); color: #f6faf3; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tile--berry .tile-more { color: #142010; } }
+  :root[data-theme="dark"] .tile--berry .tile-more { color: #142010; }
+</style>
 </head>
 <body>
 
@@ -860,6 +869,7 @@
       <a href="#trip-planner">여행 계획</a>
       <a href="#getting-around">이동, 팁</a>
       <a href="#food-stories">미식</a>
+      <a href="#beauty">K-뷰티</a>
       <a href="#long-stay">장기체류</a>
       <div class="menu-cities" data-kr-cities></div>
     </nav>
@@ -1011,7 +1021,7 @@
 
 <section class="board" id="boards">
   <div class="board-head">
-    <h2 class="board-title">네 개의 카테고리</h2>
+    <h2 class="board-title">다섯 개의 카테고리</h2>
     <p>카테고리를 눌러 열람하거나, 핀을 눌러 바로 이동하세요.</p>
 
   <div class="search-wrap">
@@ -1068,6 +1078,19 @@
       </div>
     </div>
 
+    <div class="board-shelf board-shelf--beauty">
+      <div class="board-row" data-count="1" id="row-beauty">
+      <a class="tile tile--cover tile--berry reveal" id="beauty" href="/ko/beauty/">
+        <div class="tile-cover-frame"><img src="/assets/img/inl/eaeb19ad0605.png" alt="K-뷰티 보드 아이콘 — 크림 튜브와 화장품 통"></div>
+        <div class="tile-cover-body">
+          <span class="tile-label">핀 2개</span>
+          <h3 class="tile-name">K-뷰티</h3>
+          <span class="tile-more">핀 2개 모두 보기<svg><use href="#i-arrow-right"/></svg></span>
+        </div>
+      </a>
+      </div>
+    </div>
+
     <div class="board-shelf board-shelf--stay">
       <div class="board-row" data-count="1" id="row-long-stay">
       <a class="tile tile--cover tile--marigold reveal" id="long-stay" href="/ko/long-stay/">
@@ -1080,6 +1103,7 @@
       </a>
       </div>
     </div>
+
   </div>
 </section>
 
@@ -1111,7 +1135,10 @@
         countMoreSelector: '#getting-around .tile-more', countMoreTemplate: '핀 {n}개 모두 보기' },
       { key: 'long-stay', jsonUrl: '/data/long-stay-ko.json', label: '장기체류', containerSelector: '#row-long-stay', limit: 3,
         countLabelSelector: '#long-stay .tile-label', countLabelTemplate: '핀 {n}개',
-        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: '핀 {n}개 모두 보기' }
+        countMoreSelector: '#long-stay .tile-more', countMoreTemplate: '핀 {n}개 모두 보기' },
+      { key: 'beauty', jsonUrl: '/data/beauty-ko.json', label: 'K-뷰티', containerSelector: '#row-beauty', limit: 3,
+        countLabelSelector: '#beauty .tile-label', countLabelTemplate: '핀 {n}개',
+        countMoreSelector: '#beauty .tile-more', countMoreTemplate: '핀 {n}개 모두 보기' }
     ],
     searchInputId: 'site-search',
     searchPanelId: 'site-search-results',

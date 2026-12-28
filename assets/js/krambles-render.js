@@ -49,6 +49,15 @@
       'zh-tw': '旅遊 景點 觀光 行程 自由行',
       'zh-cn': '旅游 景点 观光 行程 自由行'
     },
+    'beauty': {
+      en: 'k-beauty skincare pharmacy cosmetics dermatology beauty',
+      ko: 'K-뷰티 뷰티 피부 화장품 약국 피부과',
+      vi: 'lam dep k-beauty my pham cham soc da hieu thuoc da lieu',
+      th: 'ความงาม เคบิวตี้ สกินแคร์ เครื่องสำอาง ร้านขายยา คลินิกผิวหนัง',
+      ja: 'Kビューティー 美容 スキンケア コスメ 薬局 皮膚科',
+      'zh-tw': '韓國美妝 美容 保養 藥妝 藥局 皮膚科',
+      'zh-cn': '韩国美妆 美容 护肤 药妆 药房 皮肤科'
+    },
     'long-stay': {
       en: 'living in korea expat resident long stay',
       ko: '한국 거주 체류 장기체류 생활',
@@ -2732,7 +2741,7 @@
   function cityPath(c) { return c === 'busan' ? '' : c + '/'; }
 
   if (pageCity === 'korea' && city !== 'busan') {
-    var re = /^\/((?:ko|vi|th|ja|zh-tw|zh-cn)\/)?(?:(trip-planner|getting-around|taste|long-stay)\/)?(index\.html)?$/;
+    var re = /^\/((?:ko|vi|th|ja|zh-tw|zh-cn)\/)?(?:(trip-planner|getting-around|taste|long-stay|beauty)\/)?(index\.html)?$/;
     Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
       var u;
       try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { return; }
@@ -2868,7 +2877,7 @@
     if (!key || key === 'liked' || key === 'about' || key === 'split-calculator') { return; }
     /* like_id convention (same as data/*.json and the hub tiles): the page path without the
        language folder, e.g. /ko/taste/x-ko.html -> taste/x-ko.html, /taste/x-en.html -> taste/x-en.html */
-    var pm = location.pathname.match(/^\/(?:(?:ko|vi|th|ja|zh-tw|zh-cn)\/)?((?:trip-planner|getting-around|taste|long-stay)\/[^/]+\.html)$/);
+    var pm = location.pathname.match(/^\/(?:(?:ko|vi|th|ja|zh-tw|zh-cn)\/)?((?:trip-planner|getting-around|taste|long-stay|beauty)\/[^/]+\.html)$/);
     if (!pm) { return; }
     var id = pm[1];
     var t = T[getLang()] || T.en;
