@@ -48,10 +48,10 @@ def tile(item, asset_base, lang, article_base=""):
     return ('<div class="tile tile--photo reveal">'
             '<a class="tile-photo-link" href="%s"><div class="tile-photo-frame"><img src="%s" alt="%s" loading="lazy">%s</div>'
             '<div class="tile-photo-body"><span class="tile-photo-label">%s</span><h3 class="tile-photo-title">%s</h3></div></a>'
-            '<button class="tile-like-btn" data-like-id="%s" data-goatcounter-click="like:%s" aria-label="%s" aria-pressed="false" title="%s">'
+            '<button class="tile-like-btn" data-like-id="%s" aria-label="%s" aria-pressed="false" title="%s">'
             '<svg><use href="#i-heart"/></svg></button></div>') % (
         esc(article_base + item["url"]), esc(asset_base + item["thumb"]), esc(alt), badge, esc(item.get("label") or ""),
-        esc(item["title"]), esc(item["like_id"]), esc(item["like_id"]), esc(label), esc(title))
+        esc(item["title"]), esc(item["like_id"]), esc(label), esc(title))
 
 # ---- 음식 띠(Pick a dish): data/dishes.json → 맛 허브 4개 페이지 ----
 DSTART, DEND = "<!-- dishes:start -->", "<!-- dishes:end -->"

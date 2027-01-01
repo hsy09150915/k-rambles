@@ -225,7 +225,7 @@
             '<h3 class="tile-photo-title">' + esc(item.title) + '</h3>' +
           '</div>' +
         '</a>' +
-        '<button class="tile-like-btn" data-like-id="' + esc(item.like_id) + '" data-goatcounter-click="like:' + esc(item.like_id) + '" aria-label="' + esc(likeLabel) + '" aria-pressed="false" title="' + esc(likeTitle) + '"><svg><use href="#i-heart"/></svg></button>' +
+        '<button class="tile-like-btn" data-like-id="' + esc(item.like_id) + '" aria-label="' + esc(likeLabel) + '" aria-pressed="false" title="' + esc(likeTitle) + '"><svg><use href="#i-heart"/></svg></button>' +
       '</div>'
     );
   }
@@ -294,6 +294,17 @@
     try { localStorage.setItem(TOAST_SEEN_KEY, '1'); } catch (e) {}
   }
 
+  // GoatCounter only binds data-goatcounter-click on elements present when count.js runs,
+  // so buttons created later by this script never sent events. Send them explicitly instead.
+  function gcEvent(name) {
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({ path: name, title: name, event: true });
+      }
+    } catch (e) {}
+  }
+  window.__krGcEvent = gcEvent;
+
   // Event-delegated so tiles injected after fetch still get like behavior.
   function wireLikes(root) {
     var LIKE_KEY = 'krambles-likes';
@@ -317,6 +328,7 @@
       if (idx === -1) {
         current.push(id); btn.classList.add('is-liked'); btn.setAttribute('aria-pressed', 'true');
         showLikeToast();
+        gcEvent('like:' + id);
       } else {
         current.splice(idx, 1); btn.classList.remove('is-liked'); btn.setAttribute('aria-pressed', 'false');
       }
@@ -2902,6 +2914,7 @@
       if (i === -1) { arr.push(id); } else { arr.splice(i, 1); }
       setLikes(arr);
       paint();
+      if (i === -1 && window.__krGcEvent) { window.__krGcEvent('like:' + id); }
       if (i === -1) { toast(t.toastOn, t.liked, t.toastLink); } else { toast(t.toastOff); }
       hideHint();
     }
@@ -2909,7 +2922,6 @@
     /* header heart, right before the language switch */
     var top = document.createElement('button');
     top.type = 'button'; top.className = 'kr-like-top';
-    top.setAttribute('data-goatcounter-click', 'like:' + id);
     top.innerHTML = HEART;
     ls.parentNode.insertBefore(top, ls);
     buttons.push(top);
@@ -2932,19 +2944,20 @@
       card.className = 'kr-act-card';
       card.innerHTML =
         '<div class="kr-act-row">' +
-          '<button type="button" class="kr-act-btn kr-like-card-btn" data-goatcounter-click="like:' + esc(id) + '">' + HEART + '</button>' +
+          '<button type="button" class="kr-act-btn kr-like-card-btn">' + HEART + '</button>' +
           '<div class="kr-act-txt"><p class="kr-act-title">' + esc(t.card) + '</p>' +
           '<p class="kr-act-sub" data-role="like-sub">' + esc(t.sub) + '</p>' +
           '<a class="kr-act-link" href="' + esc(t.liked) + '">' + esc(t.link) + ' →</a></div>' +
         '</div>' +
         '<div class="kr-act-row">' +
-          '<button type="button" class="kr-act-btn kr-share-card-btn" data-share="link" data-goatcounter-click="share:bottom-card" aria-label="' + esc(t.share) + '">' + SHARE + '</button>' +
+          '<button type="button" class="kr-act-btn kr-share-card-btn" data-share="link" aria-label="' + esc(t.share) + '">' + SHARE + '</button>' +
           '<div class="kr-act-txt"><p class="kr-act-title">' + esc(t.share) + '</p>' +
           '<p class="kr-act-sub">' + esc(t.shareSub) + '</p></div>' +
         '</div>';
       var wrap = document.createElement('section'); wrap.className = 'block section-gap'; wrap.appendChild(card);
       sec.parentNode.insertBefore(wrap, sec);
       buttons.push(card.querySelector('.kr-like-card-btn'));
+      card.querySelector('.kr-share-card-btn').addEventListener('click', function () { if (window.__krGcEvent) { window.__krGcEvent('share:bottom-card'); } });
       subEl = card.querySelector('[data-role=like-sub]');
       /* Pages with a header share button already handle data-share="link" (phone: share sheet, PC: copy link).
          Older pages without one get the same behavior here. */
