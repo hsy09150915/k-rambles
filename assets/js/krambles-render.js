@@ -304,6 +304,12 @@
     } catch (e) {}
   }
   window.__krGcEvent = gcEvent;
+  // Buttons this script builds later carry data-kr-gc="<event name>" instead of
+  // data-goatcounter-click; one capture-phase listener sends their events.
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('[data-kr-gc]') : null;
+    if (el) { gcEvent(el.getAttribute('data-kr-gc')); }
+  }, true);
 
   // Event-delegated so tiles injected after fetch still get like behavior.
   function wireLikes(root) {
@@ -1571,7 +1577,7 @@
       shareBtn.className = 'kr-share-btn';
       shareBtn.textContent = STR.shareBtn;
       shareBtn.hidden = true;
-      shareBtn.setAttribute('data-goatcounter-click', 'share-route');
+      shareBtn.setAttribute('data-kr-gc', 'share-route');
       calcBtn.parentNode.insertBefore(shareBtn, statusEl);
 
       function planUrl(groups) {
@@ -1647,7 +1653,7 @@
       viewBtn.type = 'button';
       viewBtn.className = 'kr-view-btn';
       viewBtn.textContent = STR.viewBtn;
-      viewBtn.setAttribute('data-goatcounter-click', 'route-table-view');
+      viewBtn.setAttribute('data-kr-gc', 'route-table-view');
       totalEl.parentNode.insertBefore(viewBtn, totalEl.nextSibling);
       var affEl = document.createElement('div');
       affEl.className = 'kr-affbox';
@@ -1717,7 +1723,7 @@
         var logoA = document.querySelector('a.logo');
         var homeHref = (logoA && logoA.getAttribute('href')) || '/';
         viewEl.innerHTML = '<div class="kr-view-in"><div class="kr-view-head"><a class="kr-view-logo" href="' + escapeHtml(homeHref) + '" target="_blank" rel="noopener">K-<span>Rambles</span></a><span class="kr-view-acts no-print">'
-          + '<button type="button" class="kr-vpdf" data-goatcounter-click="route-table-pdf">' + escapeHtml(STR.viewPdf) + '</button>'
+          + '<button type="button" class="kr-vpdf" data-kr-gc="route-table-pdf">' + escapeHtml(STR.viewPdf) + '</button>'
           + '<button type="button" class="kr-vclose">' + escapeHtml(STR.viewClose) + '</button></span></div>'
           + '<h2 class="kr-view-title">' + escapeHtml(STR.viewTitle) + '</h2>'
           + '<p class="kr-view-note no-print">' + escapeHtml(STR.viewPdfNote) + '</p>'
@@ -1934,8 +1940,8 @@
       // --- save / open a plan file ---
       var tools = document.createElement('div');
       tools.className = 'kr-plan-tools';
-      tools.innerHTML = '<button type="button" class="kr-tool-btn" data-act="save" data-goatcounter-click="plan-save-file">' + escapeHtml(PS.saveFile) + '</button>'
-        + '<button type="button" class="kr-tool-btn" data-act="load" data-goatcounter-click="plan-load-file">' + escapeHtml(PS.loadFile) + '</button>'
+      tools.innerHTML = '<button type="button" class="kr-tool-btn" data-act="save" data-kr-gc="plan-save-file">' + escapeHtml(PS.saveFile) + '</button>'
+        + '<button type="button" class="kr-tool-btn" data-act="load" data-kr-gc="plan-load-file">' + escapeHtml(PS.loadFile) + '</button>'
         + '<input type="file" accept=".json,application/json" hidden>';
       tools.insertBefore(shareBtn, tools.firstChild);
       shareBtn.className = 'kr-share-btn';
@@ -2135,7 +2141,7 @@
         banner.innerHTML = '<div class="kr-shared-banner-in"><div><b>' + escapeHtml(PS.sharedPlanTitle) + '</b>'
           + '<span class="kr-shared-meta">' + escapeHtml(STR.sharedMeta.replace('{n}', String(pins.length)).replace('{t}', total ? formatRouteDuration(lang, total) : '–').replace(/\s*·\s*[^·]*$/, '')) + '</span>'
           + '<span class="kr-shared-meta kr-shared-note">' + escapeHtml(PS.sharedPlanNote).replace(/&lt;br&gt;/g, '<br>') + '</span></div>'
-          + '<button type="button" class="kr-save-btn" data-goatcounter-click="save-shared-plan">' + escapeHtml(PS.importShared) + '</button></div>';
+          + '<button type="button" class="kr-save-btn" data-kr-gc="save-shared-plan">' + escapeHtml(PS.importShared) + '</button></div>';
         wrap.parentNode.insertBefore(banner, wrap);
         var saveBtn = banner.querySelector('.kr-save-btn');
         saveBtn.addEventListener('click', function () {
@@ -2192,7 +2198,7 @@
         banner.className = 'kr-shared-banner';
         banner.innerHTML = '<div class="kr-shared-banner-in"><div><b>' + escapeHtml(STR.sharedTitle) + '</b>'
           + '<span class="kr-shared-meta">' + escapeHtml(STR.sharedMeta.replace('{n}', String(n)).replace('{t}', formatRouteDuration(lang, total))) + '</span></div>'
-          + '<button type="button" class="kr-save-btn" data-goatcounter-click="save-shared-route">' + escapeHtml(STR.saveToLikes) + '</button></div>';
+          + '<button type="button" class="kr-save-btn" data-kr-gc="save-shared-route">' + escapeHtml(STR.saveToLikes) + '</button></div>';
         wrap.parentNode.insertBefore(banner, wrap);
         var saveBtn = banner.querySelector('.kr-save-btn');
         saveBtn.addEventListener('click', function () {
